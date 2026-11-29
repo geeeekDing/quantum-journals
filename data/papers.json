@@ -1,6 +1,24 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "papers": [
+    {
+      "journal": "prresearch",
+      "doi": "10.1103/grw9-8tjd",
+      "title": "Quantum fluctuations and the emergence of in-gap Higgs mode in superconductors",
+      "authors": [
+        "S. Tian",
+        "N. Tsuji",
+        "D. Manske"
+      ],
+      "url": "https://doi.org/10.1103/grw9-8tjd",
+      "status": "published",
+      "date": "2026-11-28",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/grw9-8tjd",
+      "tags": [
+        "量子物理"
+      ]
+    },
     {
       "journal": "npjqi",
       "doi": "10.1038/s41534-026-01422-9",
@@ -19360,7 +19378,9 @@
       ],
       "abstract": "Quantum data re-uploading has proved powerful for classical inputs, where repeatedly encoding features into a small circuit yields universal function approximation. Extending this idea to quantum inputs remains underexplored, as the information contained in a quantum state is not directly accessible in classical form. We propose and analyze a quantum data re-uploading architecture in which a qubit interacts sequentially with fresh copies of an arbitrary input state. The circuit can approximate any bounded continuous function using only one ancilla qubit and single-qubit measurements, provided that sufficiently many copies of the input state and, in general, sufficiently many layers are available. By alternating entangling unitaries with mid-circuit resets of the input register, the architecture realizes a discrete cascade of completely positive and trace-preserving maps, analogous to collision models in open quantum system dynamics. Our framework provides a space-efficient and expressive approach to designing quantum machine learning models that operate directly on quantum data.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "02723902815e59944bb0ca81022acd347be1fac795013b295d133d048ce5bf16",
+      "abstract_zh": "量子数据重上传已被证明对经典输入十分有效，其中将特征反复编码到小型电路中可实现通用函数逼近。将这一思想扩展到量子输入仍研究不足，因为量子态中包含的信息无法以经典形式直接获取。我们提出并分析了一种量子数据重上传架构，其中量子比特依次与任意输入态的新鲜副本相互作用。该电路仅使用一个辅助量子比特和单量子比特测量即可逼近任意有界连续函数，前提是输入态具有足够多的副本，且一般而言具有足够多的层。通过将纠缠酉操作与输入寄存器的中电路重置交替进行，该架构实现了完全正且保迹映射的离散级联，类似于开放量子系统动力学中的碰撞模型。我们的框架为设计直接作用于量子数据的量子机器学习模型提供了一种空间高效且具有表达力的方法。"
     },
     {
       "journal": "acm-tqc",
@@ -19437,7 +19457,9 @@
       ],
       "abstract": "Quantum key distribution (QKD) is a fundamental functionality of quantum networks. Extending its range requires quantum repeaters, a technology still under development and not yet demonstrated in combination with quantum cryptographic protocols. Here, we address the elementary operation of a viable quantum repeater scheme by evaluating whether correlated photons distributed via entanglement swapping can support secret key distribution. We employ a state-of-the-art deterministic photon source based on a strain-tuned GaAs quantum dot embedded in a photonic cavity and implement a source-independent QKD protocol between two nodes using entanglement-swapped photons. We benchmark the system and present how high-resolution temporal postselection can enable secure key exchange, with further rate improvements expected through realistic device and protocol optimizations. Due to its compatibility with a wide range of quantum memory platforms, our approach represents a significant step toward long-distance quantum-safe communication.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "00c48d22bd38d234ffbbc14403595ceb807f5fccae7114ce84186d0a68159b1d",
+      "abstract_zh": "量子密钥分发（QKD）是量子网络的一项基本功能。扩展其范围需要量子中继器，这是一种仍在开发中的技术，尚未与量子密码协议结合演示。在此，我们通过评估经由纠缠交换分布的相关光子是否能支持秘密密钥分发，来处理一种可行的量子中继器方案的基本操作。我们采用基于嵌入光子腔中的应变调谐GaAs量子点的最先进确定性光子源，并在两个节点之间使用纠缠交换光子实现与源无关的QKD协议。我们对系统进行基准测试，并展示高分辨率时间后选择如何能够实现安全密钥交换，同时通过现实的设备和协议优化预期速率的进一步提高。由于其与广泛的量子存储器平台的兼容性，我们的方法代表了向长距离量子安全通信迈出的重要一步。"
     },
     {
       "journal": "prl",
@@ -19499,7 +19521,9 @@
       ],
       "abstract": "The Gottesman-Kitaev-Preskill (GKP) code is an exciting route to fault-tolerant quantum computing since Gaussian resources and GKP Pauli-eigenstate preparation are sufficient to achieve universal quantum computing. However, there is a disconnect between the noise model that GKP qubits are in theory designed to correct—uniform random displacement errors—and the conditions that affect GKP qubits in superconducting devices in practice: realistic noise channels, logical gates, and inefficient measurements. In this work we bridge this gap in three ways. First, we approximate the effect loss and dephasing on approximate GKP codestates using a random displacement channel, and show that this approximation matches well with numerics. Second, we analyze the error-spreading properties of GKP Clifford gates and describe how a modification in the decoder following the implementation of each gate can reduce the gate infidelity by multiple orders of magnitude. Finally, we consider the effect of homodyne measurement inefficiencies on logical state readout and analyze a scheme to improve the measurement efficiency using the theory of quantum trajectories.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "bff5afaa087664f551c8cde6c161385029a18cfb3833011a06729e6d87cfd521",
+      "abstract_zh": "Gottesman-Kitaev-Preskill（GKP）码是实现容错量子计算的一条激动人心的途径，因为高斯资源和GKP泡利本征态的制备足以实现通用量子计算。然而，GKP量子比特在理论上设计用来纠正的噪声模型——均匀随机位移误差——与实际超导器件中影响GKP量子比特的条件之间存在脱节： realistic噪声通道、逻辑门和低效测量。在这项工作中，我们通过三种方式弥合这一差距。首先，我们使用随机位移通道近似损耗和退相位对近似GKP码态的影响，并表明这种近似与数值结果吻合良好。其次，我们分析了GKP Clifford门的错误传播特性，并描述了在每个门实现后修改解码器如何能将门不保真度降低多个数量级。最后，我们考虑了零差测量低效对逻辑态读出的影响，并分析了利用量子轨迹理论提高测量效率的方案。"
     },
     {
       "journal": "aqt",
@@ -19608,7 +19632,9 @@
       ],
       "abstract": "Group‐equivariant quantum models are designed to exploit symmetry and can improve trainability, but it remains unclear how symmetry constraints shape their adversarial robustness. We study this question through a feature‐level analysis of equivariant quantum models in a classical‐to‐quantum transfer attack setting. Under equivariance with an invariant readout, predictions depend only on the group‐twirled input, which identifies the symmetry‐invariant information accessible to the model together with a complementary uninformative subspace. Specializing this framework to a rotationally equivariant quantum model, we derive an explicit characterization of the accessible information in terms of rotation‐invariant image statistics distributed across distinct symmetry sectors. Using targeted input transformations, we identify which of these statistics are actually relied upon for classification across several datasets. Our numerical results show that equivariance alone does not guarantee transfer robustness: even within the restricted invariant feature space, the model can rely on brittle statistics, particularly ring‐averaged intensities in the rotationally equivariant model, that remain vulnerable to classical transfer attacks. Guided by this analysis, we numerically demonstrate that suppressing the symmetry sector associated with the brittle feature substantially improves transfer robustness. Together, our analytical framework and numerical results provide a systematic approach for investigating how symmetry‐dependent features relate to adversarial transfer robustness in equivariant quantum machine learning models.",
       "abstract_source": "Crossref",
-      "license": "http://creativecommons.org/licenses/by/4.0/"
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "cfcecc3e8dcbd3613d021487051ec14c18d0e24206c75004f211f198df73bb63",
+      "abstract_zh": "群等变量子模型旨在利用对称性并提升可训练性，但对称性约束如何塑造其对抗鲁棒性仍不明确。我们通过在经典到量子迁移攻击设置中对等变量子模型进行特征级分析来研究这一问题。在具有不变读出的等变性下，预测仅依赖于群旋转后的输入，这识别出模型可访问的对称不变信息以及一个互补的无信息子空间。将该框架具体应用于旋转等变量子模型，我们以分布于不同对称扇区的旋转不变图像统计量为基础，推导出可访问信息的显式刻画。利用有针对性的输入变换，我们识别出这些统计量中哪些在多个数据集上实际被用于分类。我们的数值结果表明，仅凭等变性并不能保证迁移鲁棒性：即使在受限的不变特征空间内，模型也可能依赖脆弱的统计量，特别是旋转等变模型中的环平均强度，这些统计量仍然容易受到经典迁移攻击的影响。在此分析的指导下，我们通过数值演示表明，抑制与脆弱特征相关的对称扇区可显著提升迁移鲁棒性。总之，我们的分析框架和数值结果为研究等变量子机器学习模型中对称相关特征与对抗迁移鲁棒性的关系提供了系统性方法。"
     },
     {
       "journal": "npjqi",
@@ -19633,7 +19659,9 @@
       ],
       "abstract": "We report the first experimental realization and comprehensive characterization of a system consisting of two spatially separated superconducting waveguides coupled via a single transmon qubit. Since this system enables coherent control and the exchange of microwave photons between waveguides, and also holds the potential to serve as a scalable basic unit in quantum routing architectures, we will henceforth refer to it as a basic cell. The cell was characterized at 10 mK with an average input signal of ≈1 photon at ≈6 GHz, and with the qubit biased to its optimal point to minimize sensitivity to external magnetic fluctuations. By combining steady-state and time-domain measurements, we reconstructed the key parameters of the system, including qubit relaxation and dephasing, waveguide-qubit couplings, and cross-waveguide photon transfer efficiency. The observed performance is consistent with a non-Hermitian Hamiltonian formalism and demonstrates clear limits set by flux bias, temperature, and photon number, in agreement with flux- and temperature-induced dephasing models. Crucially, the cell operates reliably at the low-photon level, and in the high-photon regime we directly observe photon dressing induced by the qubit. These results establish a versatile platform for studying open quantum system phenomena and pave the way for scalable implementations of quantum routing and network nodes.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "ae572dcbc440ba07a274d74eb38b5718ba2e1b318e773a2b13ae9d26df74c72f",
+      "abstract_zh": "我们报道了由两个空间分离的超导波导通过单个transmon量子比特耦合而成的系统的首次实验实现与全面表征。由于该系统能够实现相干控制和波导间微波光子的交换，并且有潜力作为量子路由架构中的可扩展基本单元，我们将其称为基本单元。该单元在10 mK下表征，平均输入信号约为1个光子在约6 GHz，且量子比特偏置在其最佳点以最小化对外部磁波动的敏感性。通过结合稳态和时域测量，我们重建了系统的关键参数，包括量子比特弛豫和退相位、波导-量子比特耦合以及跨波导光子转移效率。观测到的性能与非厄米哈密顿量形式一致，并展示了由通量偏置、温度和光子数设定的明确限制，与通量和温度诱导的退相位模型相符。关键的是，该单元在低光子水平下可靠运行，而在高光子区域，我们直接观测到由量子比特诱导的光子缀饰。这些结果建立了一个用于研究开放量子系统现象的多功能平台，并为量子路由和网络节点的可扩展实现铺平了道路。"
     },
     {
       "journal": "aplq",
@@ -19654,7 +19682,9 @@
       ],
       "abstract": "Phase-space and quasiprobability methods now play operational roles in quantum technologies, characterizing localization, non-Gaussianity, nonclassical resources, and coarse-graining. We develop an exact, representation-consistent analysis of the lowest quasi-exact ground state of the symmetric double-Morse oscillator. In the double-Morse potential, the dimensionless parameter A controls the separation of the minima and the central barrier, thereby changing the physical ground state. At fixed A, the Cahill–Glauber parameter s labels the quasiprobability WA(s)(q,p): s = 0, −1, and 1 give the Wigner, Husimi Q, and Glauber–Sudarshan P representations, respectively. Although the potential is double-welled for 0 < A < 1, the exact ground-state amplitude is single-peaked at the origin and lies above the barrier; as A approaches unity, the merged well remains locally quartic rather than harmonic. Closed analytical expressions are obtained for the Wigner function and Weyl characteristic function. The Wigner function displays the A-dependent exchange between position and momentum localization and retains negative regions, certifying nonclassicality and, for this pure state, non-Gaussianity. The Weyl function is its Fourier dual, generates symmetrically ordered moments and cumulants, and yields the full s-ordered hierarchy. For s < 0, isotropic Gaussian smoothing suppresses fine sign-changing structure while preserving the large-scale localization envelope. The Husimi end point is non-negative without implying classicality, whereas the P representation remains distributional. Thus, A controls the physical phase-space geometry, while s controls how the same non-Gaussian and nonclassical state is resolved across complementary representations.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "3d40659eb2863483aa948d1b1c1a3b673d1fd7b6d5eafeb45c5abe7bb8820221",
+      "abstract_zh": "相空间与准概率方法如今在量子技术中发挥着操作层面的作用，用于刻画局域化、非高斯性、非经典资源以及粗粒化。我们对对称双Morse振子的最低准精确基态进行了精确且与表示一致的分析。在双Morse势中，无量纲参数A控制极小值间距与中心势垒，从而改变物理基态。在固定A下，Cahill–Glauber参数s标记准概率W_A^(s)(q,p)：s = 0、−1和1分别给出Wigner、Husimi Q和Glauber–Sudarshan P表示。尽管当0 < A < 1时势为双阱，精确基态振幅在原点处为单峰并位于势垒之上；当A趋近于1时，合并后的阱仍为局部四次型而非谐振型。我们获得了Wigner函数和Weyl特征函数的闭式解析表达式。Wigner函数显示出位置与动量局域化之间随A变化的交换，并保留负值区域，从而证明非经典性，并且对于该纯态而言，证明非高斯性。Weyl函数是其傅里叶对偶，生成对称排序矩和累积量，并给出完整的s排序层级。对于s < 0，各向同性高斯平滑抑制精细的变号结构，同时保留大尺度局域化包络。Husimi端点非负，但这并不意味着经典性，而P表示仍为分布意义下的表示。因此，A控制物理相空间几何，而s控制同一非高斯、非经典态如何在互补表示之间被分辨。"
     },
     {
       "journal": "aqt",
@@ -19737,7 +19767,9 @@
       ],
       "abstract": "We show that recent experiments in hybrid qubit-oscillator devices that measure the phase-space characteristic function of the oscillator via the qubit can be seen through the lens of functional calculus and path integrals, drawing a clear analogy with the generating functional of a quantum field theory. This connection suggests an expansion of the characteristic function in terms of Feynman diagrams, exposing the role of the real-time bosonic propagator, and identifying the external source functions with certain time-dependent couplings that can be controlled experimentally. By applying maximum-likelihood techniques, we show that the “measurement'' of these Feynman diagrams can be reformulated as a problem of multi-parameter point estimation that takes as input a set of Ramsey-type measurements of the qubit. By numerical simulations that consider leading imperfections in trapped-ion devices, we identify the optimal regimes in which Feynman diagrams could be reconstructed from measured data with low systematic and stochastic errors. We discuss how these ideas can be generalized to finite temperatures via the Schwinger-Keldysh formalism, contributing to a bottom-up approach to probe quantum simulators of lattice field theories by systematically increasing the qubit-oscillator number.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "72d7490cae60870dff10a6db43a96846308b703e5fc1e7cb4e6ea0031773f405",
+      "abstract_zh": "我们展示，近期在混合量子比特-振荡器装置中通过量子比特测量振子相空间特征函数的实验，可以通过泛函演算和路径积分的视角来理解，这与量子场论的生成泛函形成清晰的类比。这一联系提示了特征函数按费曼图展开的可能性，揭示了实时玻色子传播子的作用，并将外部源函数与某些可实验控制的时间依赖耦合相对应。通过应用最大似然技术，我们表明这些费曼图的“测量”可以重新表述为多参数点估计问题，其输入是一组量子比特的拉姆齐型测量结果。通过考虑陷阱离子装置中主要不完美因素的数值模拟，我们确定了能够以较低的系统误差和随机误差从测量数据中重建费曼图的最佳区域。我们讨论了如何通过Schwinger-Keldysh形式将这些思想推广到有限温度，从而有助于通过系统地增加量子比特-振荡器数量，以自下而上的方式探测晶格场论的量子模拟器。"
     },
     {
       "journal": "npjqi",
@@ -19805,7 +19837,9 @@
       ],
       "abstract": "Data privacy and authentication are two main security requirements for remote access and cloud services. While QKD has been explored to address data privacy concerns, oftentimes its use is separate from the client authentication protocol despite implicitly providing authentication. Here, we present a quantum authentication key expansion (QAKE) protocol that (1) integrates both authentication and key expansion within a single protocol, and (2) provides key recycling property – allowing all authentication keys to be reused. We analyse the security of the protocol in a QAKE framework adapted from a classical authentication key exchange (AKE) framework, providing separate security conditions for authentication and data privacy. We experimentally implemented the protocol with appropriate post-selection. Additional results on the security of pseudorandom basis generation in QAKE and decoy state BB84 are provided.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "a5a4e5e91bf4834f1a270bbad89b26da35c1e7a36655bfa1fa186cb83690e373",
+      "abstract_zh": "数据隐私和认证是远程访问和云服务的两个主要安全需求。尽管量子密钥分发（QKD）已被探索用于解决数据隐私问题，但其使用往往与客户端认证协议分开，尽管它隐含地提供了认证。在此，我们提出了一种量子认证密钥扩展（QAKE）协议，该协议（1）在单一协议内整合了认证和密钥扩展，（2）提供了密钥回收特性——允许所有认证密钥被重复使用。我们在一个改编自经典认证密钥交换（AKE）框架的QAKE框架中分析了该协议的安全性，为认证和数据隐私提供了单独的安全条件。我们通过适当的后选择实验实现了该协议。还提供了关于QAKE中伪随机基生成和诱骗态BB84安全性的额外结果。"
     },
     {
       "journal": "quantum",
@@ -19827,7 +19861,9 @@
       ],
       "abstract": "We investigate optimal metrological protocols for phase estimation in the presence of correlated dephasing noise, including spin-squeezed state sensing strategies as well as parallel and adaptive protocols optimized using tensor-network-based numerical methods. The results are benchmarked against fundamental bounds obtained either via the latest quantum comb extension method or an optimized classical simulation method. We find that the spin-squeezed states offer practically optimal performance in the regime where phase fluctuations are positively correlated but can be outperformed by tensor-network-optimized strategies for negatively correlated fluctuations.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "5b30025bf9f55e4c691ba444c09516991870f3150b80f549360ca0f9b8bef167",
+      "abstract_zh": "我们研究了在存在相关退相噪声情况下的相位估计最优计量协议，包括自旋压缩态传感策略以及利用基于张量网络的数值方法优化的并行和自适应协议。研究结果与通过最新量子梳扩展方法或优化经典模拟方法获得的基本界限进行了基准比较。我们发现，在相位波动呈正相关的区域，自旋压缩态提供了实际上的最优性能，但在负相关波动的情况下，可能被张量网络优化的策略所超越。"
     },
     {
       "journal": "prapplied",
@@ -19892,7 +19928,9 @@
       ],
       "abstract": "Adiabatic quantum computing is a general framework for preparing eigenstates of Hamiltonians on quantum devices. However, its digital implementation requires an efficient Hamiltonian simulation subroutine, which may introduce extra computational overhead or complicated quantum control logic. In this work, we show that the time-step sizes in time discretization can be much larger than expected, and the overall complexity is greatly reduced. Remarkably, regardless of the general convergence order of the numerical method, we can choose a uniform time-step size independent of tolerated error and evolution time for sufficiently accurate simulation. Furthermore, with the boundary cancellation condition where the continuous diabatic errors are exponentially suppressed, we provide strong evidence for a superpolynomial convergence of first-order Trotter with uniform time-step size. We apply our analysis to the example of adiabatic unstructured search and show several preferable features of the Trotterized adiabatic approach: It can match the Grover lower bound, it does not require knowledge of the number of marked states, and its performance can be asymptotically comparable with that of the quantum approximate optimization algorithm.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "4ba10b3e27dac2262ef4a7d091a0f1f178fc22e6d35bedfd2272535dd288d3ca",
+      "abstract_zh": "绝热量子计算是在量子设备上制备哈密顿量本征态的一般框架。然而，其数字化实现需要高效的哈密顿量模拟子程序，这可能引入额外的计算开销或复杂的量子控制逻辑。在本工作中，我们表明时间离散化中的时间步长可以远大于预期，整体复杂度大大降低。值得注意的是，无论数值方法的一般收敛阶如何，我们都可以选择与容忍误差和演化时间无关的均匀时间步长，以实现足够精确的模拟。此外，在连续透热误差被指数抑制的边界抵消条件下，我们为一阶Trotter方法在均匀时间步长下的超多项式收敛提供了有力证据。我们将分析应用于绝热无结构搜索的例子，并展示了Trotter化绝热方法的若干优选特征：它可以匹配Grover下界，不需要知道标记态的数量，并且其性能可以渐近地与量子近似优化算法相当。"
     },
     {
       "journal": "ncomms",
@@ -30166,24 +30204,6 @@
       "evidence": "https://feeds.aps.org/rss/accepted/prxquantum.xml",
       "tags": [
         "量子研究"
-      ]
-    },
-    {
-      "journal": "prxquantum",
-      "doi": "10.1103/r78y-3q89",
-      "title": "Fast Design and Scaling of Multiqubit Gates in Large-Scale Trapped-Ion Quantum Computers",
-      "authors": [
-        "Lee Peleg, David Schwerdt, Jonathan Nemirovsky, Yotam Shapira, Nitzan Akerman, Ady Stern, Amit Ben Kish, and Roee Ozeri"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/r78y-3q89",
-      "status": "published",
-      "date": "2026-07-31",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/prxquantum.xml",
-      "tags": [
-        "量子算法",
-        "量子硬件",
-        "量子信息与基础"
       ]
     }
   ],
