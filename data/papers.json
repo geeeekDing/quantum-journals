@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "papers": [
     {
       "journal": "qst",
@@ -185,6 +185,26 @@
       ]
     },
     {
+      "journal": "prl",
+      "doi": "10.1103/33g5-123c",
+      "title": "Quantum interference between spectral bandwidth mismatched photons",
+      "authors": [
+        "Jan Krzyżanowski",
+        "Jerzy Szuniewicz",
+        "Sanjay Kapoor",
+        "Filip Sośnicki",
+        "Michał Karpiński"
+      ],
+      "url": "https://doi.org/10.1103/33g5-123c",
+      "status": "published",
+      "date": "2026-12-04",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/33g5-123c",
+      "tags": [
+        "量子信息与基础"
+      ]
+    },
+    {
       "journal": "pra",
       "doi": "10.1103/b745-kkcx",
       "title": "Quantum breathing of a trapped bright soliton in continuous space",
@@ -298,6 +318,25 @@
     },
     {
       "journal": "pra",
+      "doi": "10.1103/ftlk-3h8q",
+      "title": "Optical quantum walk platforms for interpretable quantum machine learning",
+      "authors": [
+        "Xing Tang",
+        "Jiameng Tian",
+        "Tian Chen",
+        "Xiangdong Zhang"
+      ],
+      "url": "https://doi.org/10.1103/ftlk-3h8q",
+      "status": "published",
+      "date": "2026-12-04",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/ftlk-3h8q",
+      "tags": [
+        "量子算法"
+      ]
+    },
+    {
+      "journal": "pra",
       "doi": "10.1103/p41p-29mm",
       "title": "One-sided device-independent quantum key distribution with a heralding setup",
       "authors": [
@@ -339,6 +378,23 @@
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "abstract_hash": "0cb97aed813dd09d3e0dea98b01cd122ac2573731cf0c38b31a1c26cb6cd2309",
       "abstract_zh": "著名的是，量子费舍尔信息——在所有物理测量上的最大费舍尔信息——对于系统的独立副本是可加的，且最优测量是局域的。我们不禁要问：当可访问测量的集合受到约束时，是否也是如此？此类约束对于考虑现实实验限制是必要的。在此，我们考虑一个完全高斯场景，仅关注高斯测量。对于单模系统以及任何多模等温系统，我们证明，如果信息编码在位移或协方差矩阵中，最优高斯测量协议在副本之间仍然是局域的。然而，当信息同时印刻在两者上时，这不再成立：我们给出了高斯费舍尔信息超可加性的必要充分条件，并且当条件满足时，我们构造了一个简单的全局高斯测量，其中费舍尔信息变得超可加。这些结果可以通过可行的工具改进参数估计任务。也就是说，在量子光学平台中，我们提出的全局操作仅需要被动全局操作和单模高斯测量。我们在两个示例中演示了这一点，其中我们估计压缩和损耗。在前一种情况下，虽然单副本的最优高斯测量的费舍尔信息与量子费舍尔信息之间存在显著差距，但这一差距可以通过联合高斯测量减小，并在多副本的渐近极限下闭合。"
+    },
+    {
+      "journal": "prapplied",
+      "doi": "10.1103/ygy7-q86j",
+      "title": "Mitigating dynamic crosstalk with optimal control",
+      "authors": [
+        "Matthias G. Krauss, Luise C. Butzke, and Christiane P. Koch"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/ygy7-q86j",
+      "status": "published",
+      "date": "2026-12-04",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/prapplied.xml",
+      "tags": [
+        "量子硬件",
+        "量子信息与基础"
+      ]
     },
     {
       "journal": "pra",
@@ -399,6 +455,23 @@
       "abstract_zh": "在噪声量子器件中可扩展地生成多体纠缠是量子技术的一项关键挑战。受光子忆阻器在纠缠生成方面已确立的实验能力启发，我们引入了一个无监督优化框架，该框架实现了一种量子变换器架构，并对输入进行非线性参数化，以制备高度纠缠的多体态。该架构的构建模块是模拟的、具有波输入的噪声二能级光子量子忆阻器动力学；该架构已在实现量子视觉变换器方面得到应用。与先前的视觉变换器不同，我们通过加入正弦型函数在流形空间内部添加了非线性。通过重塑流形空间，我们表明该架构相比其线性对应物改进了优化并增强了纠缠生成。随后我们处理现实噪声设置，其中优化由实验上可获得的Meyer-Wallach全局纠缠度量驱动，该度量被用作可扩展的代价函数。所生成的态通过二分负性独立认证，并通过正部分转置–混合半定规划准则检验真正的多体纠缠。我们的结果表明，非线性参数化的量子变换器架构为噪声多体纠缠生成提供了一条稳健且可扩展的途径。"
     },
     {
+      "journal": "pra",
+      "doi": "10.1103/sw9t-kfcl",
+      "title": "Generalized protocol for the preparation of bright Schrödinger cat states via degenerate spontaneous parametric down-conversion with photon-number measurement",
+      "authors": [
+        "V. L. Gorshenin"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/sw9t-kfcl",
+      "status": "published",
+      "date": "2026-12-04",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/pra.xml",
+      "tags": [
+        "量子算法",
+        "量子测量"
+      ]
+    },
+    {
       "journal": "prb",
       "doi": "10.1103/gs7s-dh62",
       "title": "Entropy-driven structural phase transition in ${\\mathrm{Nb}}_{3}{\\mathrm{Cl}}_{8}$ via DFT and an effective model",
@@ -412,6 +485,22 @@
       "evidence": "https://feeds.aps.org/rss/recent/prb.xml",
       "tags": [
         "量子模拟与多体"
+      ]
+    },
+    {
+      "journal": "sciadv",
+      "doi": "10.1126/sciadv.aeh0530",
+      "title": "Entanglement distillation rates exceeding the direct transmission bound",
+      "authors": [
+        "Farzad Ghafari, Josephine Dias, L. Krister Shalm, Varun B. Verma, Sergei Slussarenko, Timothy C. Ralph, Geoff J. Pryde"
+      ],
+      "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh0530?af=R",
+      "status": "published",
+      "date": "2026-12-04",
+      "date_kind": "publisher_feed",
+      "evidence": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
+      "tags": [
+        "量子信息与基础"
       ]
     },
     {
@@ -446,6 +535,22 @@
       "evidence": "https://api.crossref.org/works/10.1103/7vnj-j6mg",
       "tags": [
         "量子物理"
+      ]
+    },
+    {
+      "journal": "prapplied",
+      "doi": "10.1103/6px2-hgr4",
+      "title": "Electrically detected magnetic resonance of $^{75}\\mathrm{As}$ magnetic clock transitions in silicon",
+      "authors": [
+        "Ravi Acharya, Shao Qi Lim, Brett C. Johnson, Nicholas Gillespie, Christopher T.-K. Lew, Alexander M. Jakob, Daniel L. Creedon, Gus O. Bonin, Dane R. McCamey, Richard J. Curry, Jeffrey C. McCallum, and David N. Jamieson"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/6px2-hgr4",
+      "status": "published",
+      "date": "2026-12-04",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/prapplied.xml",
+      "tags": [
+        "量子硬件"
       ]
     },
     {
@@ -15485,22 +15590,6 @@
       ]
     },
     {
-      "journal": "prapplied",
-      "doi": "10.1103/ygy7-q86j",
-      "title": "Mitigating dynamic crosstalk with optimal control",
-      "authors": [
-        "Matthias G. Krauss, Luise C. Butzke, and Christiane P. Koch"
-      ],
-      "url": "https://journals.aps.org/prapplied/accepted/84072Y74C4910399954210c4c5f7dba3dc5645a19",
-      "status": "accepted",
-      "date": "2026-11-16",
-      "date_kind": "accepted_feed",
-      "evidence": "https://feeds.aps.org/rss/accepted/prapplied.xml",
-      "tags": [
-        "量子硬件"
-      ]
-    },
-    {
       "journal": "prx",
       "doi": "10.1103/2tlc-bvw4",
       "title": "Measuring spectral functions of doped magnets with Rydberg tweezer arrays",
@@ -24318,7 +24407,9 @@
       ],
       "abstract": "Gaussian boson sampling (GBS) is a promising protocol for demonstrating quantum computational advantage. One of the key steps in the argument for classical hardness of GBS is the so-called “hiding conjecture'', which asserts that one can “hide'' a complex Gaussian matrix as a submatrix of the symmetric product of Haar unitary submatrices in total variation distance. In this paper, we prove the hiding conjecture for input states with all input modes squeezed, which is a setup that has recently been realized experimentally \\cite{madsen2022}. In this setting, the hiding conjecture states that a o ( M ) × o ( M ) submatrix of an M × M circular orthogonal ensemble (COE) random matrix can be well-approximated by a complex symmetric Gaussian matrix in total variation distance as M → ∞ . This is the first rigorous proof of the hiding property for GBS in the experimentally relevant regime, and puts the argument for hardness of classically simulating GBS with the maximum number of squeezed input modes on a comparable level to that of the conventional boson sampling of [Aaronson and Arkhipov, Theory Comput. 9, 143 (2013)] \\cite{aa}.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "2c7b8143220a441346723ca2b1cd6b1013bf6544b98f6ae6b63430f703853f22",
+      "abstract_zh": "高斯玻色采样（GBS）是展示量子计算优越性的一种有前景的协议。GBS经典硬度论证的关键步骤之一是所谓的“隐藏猜想”，该猜想断言，可以以全变差距离将一个复杂高斯矩阵“隐藏”为Haar酉子矩阵对称积的子矩阵。在本文中，我们证明了所有输入模式均被压缩的输入态的隐藏猜想，这是最近已在实验上实现的设置\\cite{madsen2022}。在此设置下，隐藏猜想表明，当M → ∞时，一个M × M循环正交系综（COE）随机矩阵的o ( M ) × o ( M )子矩阵可以在全变差距离上由复杂对称高斯矩阵很好地近似。这是GBS在实验相关区域中隐藏性质的首次严格证明，并将具有最大压缩输入模式数的GBS经典模拟硬度论证置于与[Aaronson and Arkhipov, Theory Comput. 9, 143 (2013)] \\cite{aa}的传统玻色采样相当的水平。"
     },
     {
       "journal": "nphys",
@@ -24357,7 +24448,9 @@
       ],
       "abstract": "We provide the first systematic technique for deriving witnesses of contextuality in prepare-transform-measure scenarios. More specifically, we show how linear quantifier elimination can be used to compute a polytope of correlations consistent with generalized noncontextuality in such scenarios. This polytope is specified as a set of noncontextuality inequalities that are necessary and sufficient conditions for observed data in the scenario to admit of a classical explanation relative to any linear operational identities, if one ignores some constraints from diagram preservation. While including these latter constraints generally leads to tighter inequalities, it seems that nonlinear quantifier elimination would be required to systematically include them. We also provide a linear program which can certify the nonclassicality of a set of numerical data arising in a prepare-transform-measure experiment. We apply our results to get a robust noncontextuality inequality for transformations that can be violated within the stabilizer subtheory. Finally, we give a simple algorithm for computing all the linear operational identities holding among a given set of states, of transformations, or of measurements.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "a995719a8337c1f6e248c8d7c82cd55a631a920d6b4f23289ba7d4007fff68a9",
+      "abstract_zh": "我们提供了首个系统化技术，用于在准备-变换-测量场景中推导出上下文性见证。更具体地说，我们展示了如何利用线性量词消去法来计算此类场景中与广义非上下文性一致的相关性多面体。该多面体被指定为一组非上下文性不等式，这些不等式是在忽略某些图保持约束的情况下，观测数据在该场景中相对于任何线性操作恒等式承认经典解释的必要且充分条件。尽管包含这些后续约束通常会导致更紧的不等式，但似乎需要非线性量词消去法才能系统地包含它们。我们还提供了一个线性程序，能够证明准备-变换-测量实验中出现的数值数据的非经典性。我们将结果应用于获得一个稳健的非上下文性不等式，该不等式适用于稳定子子理论中可被违反的变换。最后，我们给出了一个简单的算法，用于计算给定状态集、变换集或测量集之间成立的所有线性操作恒等式。"
     },
     {
       "journal": "prxquantum",
@@ -24381,7 +24474,9 @@
       ],
       "abstract": "The Ising model serves as a canonical platform for exploring emergent symmetry in quantum critical systems. The critical point of the 1D Ising chain is described by a conformal Ising field theory, which remains integrable in the presence of a magnetic perturbation, leading to massive particles associated with the exceptional Lie algebra E 8 . Weakly coupling two Ising chains into a ladder breaks this integrability and is predicted to bind the elementary kink excitations of the decoupled chains, giving rise to a richer spectrum of excitations described by the D 8 ( 1 ) theory. Experimental signatures of E 8 excitations have arguably been observed in scattering studies of the spin chain material CoNb 2 O 6 , but direct observation of the bound-state spectrum emerging from interchain coupling has remained elusive. Here, we probe these emergent symmetries in a Rydberg atom quantum processing unit, leveraging its tunable geometry to realize both chain and ladder configurations. We identify mass spectra consistent with E 8 at the single-chain critical point and, in the weakly coupled ladder, report the first signatures of the reorganization of Ising excitations into the bound-state spectrum predicted by D 8 ( 1 ) symmetry. Our results demonstrate the power of Rydberg platforms for investigating symmetry emergence in quantum many-body systems and provide a direct window into the interplay of quasiparticle interactions, geometry, and criticality.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "df0869cf9d3b60a87daffc5e0f48c9b875ea4fcb5a9fb283a01048fa85707002",
+      "abstract_zh": "Ising模型是探索量子临界系统中涌现对称性的典范平台。一维Ising链的临界点由共形Ising场论描述，该场论在存在磁微扰时仍保持可积性，从而产生与例外李代数E8相伴的大质量粒子。将两条Ising链弱耦合为梯子结构会破坏这种可积性，并预测会束缚解耦链中的基本扭结激发，从而产生由D8(1)理论描述的更丰富的激发谱。E8激发的实验特征据称已在自旋链材料CoNb2O6的散射研究中被观察到，但链间耦合所产生束缚态谱的直接观测仍然难以实现。在此，我们在里德堡原子量子处理单元中探测这些涌现对称性，利用其可调几何结构来实现链构型和梯子构型。我们识别出与单链临界点处E8一致的质量谱，并在弱耦合梯子中首次报道了Ising激发重组为由D8(1)对称性预测的束缚态谱的特征。我们的结果展示了里德堡平台在研究量子多体系统中对称性涌现方面的能力，并为准粒子相互作用、几何结构与临界性之间的相互影响提供了直接窗口。"
     },
     {
       "journal": "prl",
@@ -24529,7 +24624,9 @@
       ],
       "abstract": "Characterizing increasingly complex quantum systems is a central task in quantum information science, yet experimental costs often scale prohibitively with system size. Certifying key properties using simple local measurements is highly desirable but challenging. In this work, we introduce a highly general certification framework based on a physical phenomenon that we call localizable quantumness: for generic many-body states, essential quantum properties are robustly preserved within the projected ensembles on small subsystems after performing local projective measurements on the rest of the system. Leveraging this insight, we develop protocols to certify global properties—including multipartite entanglement, circuit complexity, and quantum magic—by witnessing them on a small, accessible subsystem. Remarkably, randomizing the local measurement bases extends this capability to certify state fidelity. Relying solely on local Pauli measurements, these protocols achieve constant sample complexity and robustness for almost all quantum states, including a wide range of physically relevant states. For certifying the fidelity of n -qubit states, this O ( 1 ) scaling dramatically improves upon state-of-the-art protocols requiring O ( n 4 ) samples. Our unified framework provides both a practical toolkit for large-scale quantum certification and a novel lens into complex many-body systems.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "623797099050eb4d2e87d864bf21c29c59faec6fb73c07879d6562501504f566",
+      "abstract_zh": "表征日益复杂的量子系统是量子信息科学的核心任务，然而实验成本往往随系统规模以令人望而却步的方式增长。利用简单的局部测量来认证关键性质极为可取，却颇具挑战性。在本工作中，我们引入了一个高度通用的认证框架，其基础是我们称之为局域化量子性的物理现象：对于一般多体态，在对系统其余部分执行局部投影测量之后，基本量子性质在小子系统上的投影系综内被稳健地保留。借助这一洞见，我们开发了协议，通过在一个小而可访问的子系统上见证全局性质——包括多分体纠缠、电路复杂度和量子魔力——来认证这些全局性质。值得注意的是，随机化局部测量基将这一能力扩展到认证态保真度。这些协议仅依赖局部泡利测量，对几乎所有量子态（包括广泛物理上相关的态）实现了常数采样复杂度和鲁棒性。对于认证n量子比特态的保真度，这一O(1)标度显著优于需要O(n^4)样本的最先进协议。我们的统一框架既为大规模量子认证提供了实用工具包，也为复杂多体系统提供了一个新颖的透镜。"
     },
     {
       "journal": "epjqt",
@@ -24574,7 +24671,9 @@
       ],
       "abstract": "Engineering the Hamiltonian of a quantum system is fundamental to the design of quantum systems. Automating Hamiltonian design through gradient-based optimization can dramatically accelerate this process. However, computing the gradients of eigenvalues and eigenvectors of a Hamiltonian–a large, sparse matrix–relative to system properties poses a significant challenge, especially for arbitrary systems. Superconducting quantum circuits offer substantial flexibility in Hamiltonian design, making them an ideal platform for this task. In this work, we present a comprehensive framework for the gradient-based optimization of superconducting quantum circuits, leveraging the SQcircuit software package. By addressing the challenge of calculating the gradient of the eigensystem for large, sparse Hamiltonians and integrating automatic differentiation within SQcircuit, our framework enables efficient and precise computation of gradients for various circuit properties or custom-defined metrics, streamlining the optimization process. We apply this framework to the qubit discovery problem, demonstrating its effectiveness in identifying qubit designs with superior performance metrics. The optimized circuits show improvements in a heuristic measure of gate count, upper bounds on gate speed, decoherence time, and resilience to noise and fabrication errors compared to existing qubits. While this methodology is showcased through qubit optimization and discovery, it is versatile and can be extended to tackle other optimization challenges in superconducting quantum hardware design.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "39723dd3c9156bc2096b34ad25f38510f2045f8d0fb130b599f54497487bb22b",
+      "abstract_zh": "工程量子系统的哈密顿量是量子系统设计的基础。通过基于梯度的优化实现哈密顿量设计的自动化，可以显著加速这一过程。然而，计算哈密顿量——一个大型稀疏矩阵——的特征值和特征向量相对于系统属性的梯度，是一项重大挑战，尤其是对于任意系统。超导量子电路在哈密顿量设计方面提供了相当大的灵活性，使其成为该任务的理想平台。在这项工作中，我们提出了一个基于梯度的超导量子电路优化的综合框架，利用了SQcircuit软件包。通过解决计算大型稀疏哈密顿量特征系统梯度的挑战，并在SQcircuit中集成自动微分，我们的框架能够高效且精确地计算各种电路属性或自定义度量的梯度，从而简化优化过程。我们将该框架应用于量子比特发现问题，展示了其在识别具有优越性能指标的量子比特设计方面的有效性。与现有量子比特相比，优化后的电路在门数量的启发式度量、门速度的上界、退相干时间以及对噪声和制造误差的鲁棒性方面均有所改善。虽然该方法通过量子比特优化和发现进行了展示，但它具有通用性，可以扩展到解决超导量子硬件设计中的其他优化挑战。"
     },
     {
       "journal": "qreports",
@@ -24593,7 +24692,9 @@
       ],
       "abstract": "We present a new theoretical framework for which-path determination in an entangled-photon double-slit experiment. In the present proposal, the availability of which-path information is governed by the intrinsic quantum transition probability (IQTP) of an artificial atom under a fixed optical configuration, without externally modifying the optical system during the measurement process. As a representative physical implementation, the idler photon interacts locally with a fixed artificial atom, whose IQTP governs the availability of which-path information. The resulting which-path information is encoded in the excitation state of the artificial atom and becomes available through a subsequent readout process. The proposed interference modification is formulated at the level of coherent pair-generation alternatives, rather than as an idler-only local operation on a completed photon-pair state.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "4fcb2f110aed05e89a9391b91a135dcbfc1acd5939d4a5537d2fe0a0c55a2ecd",
+      "abstract_zh": "我们提出了一个用于纠缠光子双缝实验中路径确定的新理论框架。在本方案中，路径信息的可获得性由固定光学配置下人造原子的内禀量子跃迁概率（IQTP）所决定，而无需在测量过程中对外部光学系统进行修改。作为一个具有代表性的物理实现，闲频光子与人造原子发生局部相互作用，该人造原子的IQTP决定路径信息的可获得性。所得的路径信息编码在人造原子的激发态中，并通过后续的读出过程变得可获得。所提出的干涉修改是在相干光子对产生备选方案的层面上表述的，而不是作为对已完成光子对态的仅作用于闲频光子的局部操作。"
     },
     {
       "journal": "qreports",
@@ -24612,7 +24713,9 @@
       ],
       "abstract": "The gravitational sector of the Selection–Stitch Model (SSM) is Regge calculus on the D4 lattice, with its action assumed. We derive it from the vacuum fluctuations of quantum fields. If the fluctuations are regulated covariantly on the piecewise-flat geometry of the lattice’s edge lengths, integrating them out induces the Einstein–Hilbert term, which, on that geometry, is exactly the Regge action. The conical heat-kernel coefficient, computed from the exact spectrum of a cone, gives the hinge action −(8πGind)−1Aδ[1+δ/4π+O(δ2)]; intersecting hinges enter only at lower powers of the cutoff. Lattice-regulated fields instead give the graviton a mass, even with their cutoff softened below the lattice scale. A defect’s verification cost, counted in proper-time ticks, couples as a rest mass and sources Einstein’s equation. The induced Newton constant is 1/Gind=CΛ2/12π. With the cutoff fixed by mode counting, the SSM’s area-law G requires C=4.2–5.9; three generations of the Spin(10) spinor with the Standard Model gauge group and a minimal Higgs give C=4, a near-cancellation that survives a mismatch of the fermion and gauge-field cutoffs between −1% and +5%. Requiring the two values of G to agree admits right-handed neutrinos and excludes supersymmetry and Higgs inflation. The covariance of the fluctuations is assumed, not derived from the lattice, and the treatment is Euclidean and one-loop.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "2f6f6a3f301b650b6cccc6f894d022360e02770b01f7508fc88017a983e259d5",
+      "abstract_zh": "选择-缝合模型（SSM）的引力部分是在D4格点上的Regge微积分，其作用量被假定。我们从头量子场的真空涨落中推导出它。如果在格点边长的分片平坦几何上以协变方式对涨落进行正则化，将它们积分掉会诱导出爱因斯坦-希尔伯特项，而该几何上的该项恰好是Regge作用量。由圆锥的精确谱计算得到的锥形热核系数给出铰链作用量−(8πGind)−1Aδ[1+δ/4π+O(δ2)]；相交铰链仅以截断的低阶幂次进入。格点正则化的场反而给引力子一个质量，即使其截断被软化到格点尺度以下。缺陷的验证成本以固有时 tick 计数，其耦合为静止质量并作为爱因斯坦方程的源。诱导的牛顿常数为1/Gind=CΛ2/12π。在截断由模计数固定的情况下，SSM的面积律G要求C=4.2–5.9；Spin(10)旋量的三代与标准模型规范群及最小希格斯给出C=4，这是一种近似抵消，在费米子和规范场截断之间−1%到+5%的不匹配下仍然存在。要求G的两个值一致允许右手中微子并排除超对称和希格斯暴胀。涨落的协变性是假定的，而非从格点推导的，且处理是欧几里得的和单圈的。"
     },
     {
       "journal": "qreports",
@@ -24635,7 +24738,9 @@
       ],
       "abstract": "In previous papers, a generalized kinematic momentum was introduced in standard quantum mechanics, in order to address Einstein’s objection concerning the vanishing Bohmian velocity related to real stationary wave functions. The model was applied successfully to the one-dimensional case of a particle in a box and of a bouncing ball solving a nonlinear Schrödinger equation of the Ermakov–Pinney type. In this paper we develop the formalism giving a three-dimensional generalization of the model. In the stationary regime, the associated kinematic current is divergence free and can be locally represented as the curl of an auxiliary vector field C. We consider, as an application of the three-dimensional generalization, the case of the Hydrogen atom. Finally, a possible experimental test of the model is proposed by applying the formalism to an infinite box with an internal finite potential step. This example suggests a possible experimental setting in which the presence of a non-vanishing Ermakov–Pinney kinematic current could produce deviations from the standard predictions of the linear quantum theory.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "078d69d81539287146ede63e50c152739b17b999763cb767d68fde590655c355",
+      "abstract_zh": "在之前的论文中，为了处理爱因斯坦关于与实际定态波函数相关的博姆速度消失的异议，我们在标准量子力学中引入了广义运动学动量。该模型已成功应用于一维盒中粒子及弹跳球解决Ermakov–Pinney型非线性薛定谔方程的情形。本文中，我们发展了这一形式体系，给出了模型的三维推广。在定态情形下，相关的运动学流是无散度的，并可就地表示为辅助矢量场C的旋度。作为三维推广的应用，我们考虑了氢原子的情况。最后，通过将该形式体系应用于具有内部有限势阶的无限深势阱，提出了对该模型的一种可能实验检验。此例暗示了一种可能的实验设置，在该设置中，非零的Ermakov–Pinney运动学流的存在可能导致偏离线性量子理论的标准预测。"
     },
     {
       "journal": "prapplied",
@@ -24691,7 +24796,9 @@
       ],
       "abstract": "A classical Boolean specification need not be one-to-one, whereas every reversible quantum network must preserve distinctions between basis states. SAT-Embed-Q handles this mismatch by first constructing a partial reversible embedding from output-preimage multiplicities and then searching for a compatible mixed-polarity Toffoli network. We implemented two bounded satisfiability encodings, one tracking complete intermediate states and the other tracking individual line values, and evaluated both with a deterministic reference DPLL solver. On the four-line example F(a,b,c)=ab¯∨bc, the minimum-depth CNF contains 42,234 clauses in the direct encoding and 34,194 in the bit-level encoding. The smaller clause set did not translate into faster execution: the direct representation required less time in our solver. A separate exhaustive study of the target-preserving oracle class covers every single-output function of two and three inputs. Within that restricted class, allowing negative controls lowers the summed minimum target-gate count by 34.38% and 46.39%, respectively. We also examine two four-input functions from RevLib, for which fixing the input-preserving oracle structure leads to different gate counts from embedding-optimized benchmark circuits. These experiments characterize bounded synthesis and control-polarity choices for small functions; fault-tolerant resource optimization and large-network scalability remain outside their scope.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "cfd6ac6f10becb7d5e8493d969575f34e3efdb38d6626c242abcd54c0fab8967",
+      "abstract_zh": "经典布尔规格不必是一一对应的，而每个可逆量子网络都必须保留基态之间的区分。SAT-Embed-Q通过首先根据输出-原像多重性构造部分可逆嵌入，然后搜索兼容的混合极性Toffoli网络来处理这种不匹配。我们实现了两种有界可满足性编码，一种跟踪完整的中间状态，另一种跟踪单个线路值，并用确定性参考DPLL求解器对两者进行了评估。在四行示例F(a,b,c)=ab¯∨bc上，最小深度CNF在直接编码中包含42,234个子句，在位级编码中包含34,194个子句。较小的子句集并未转化为更快的执行：在我们的求解器中，直接表示所需时间更少。对目标保持预言机类的单独穷举研究覆盖了两个和三个输入的每个单输出函数。在该受限类别内，允许负控制分别使总和最小目标门数降低34.38%和46.39%。我们还检查了来自RevLib的两个四输入函数，对于这些函数，固定输入保持预言机结构会导致与嵌入优化基准电路不同的门数。这些实验表征了小函数的有界合成和控制极性选择；容错资源优化和大网络可扩展性仍不在其范围内。"
     },
     {
       "journal": "epjqt",
@@ -24747,7 +24854,9 @@
       ],
       "abstract": "We introduce a quantity called the free mutual information (FMI), adapted from concepts in free probability theory, as a new physical measure of quantum chaos. This quantity captures the spreading of a time-evolved operator in the space of all possible operators on the Hilbert space, which is doubly exponential in the number of degrees of freedom. It thus provides a finer notion of operator spreading than the well-understood phenomenon of operator growth in physical space. We derive two central results which apply in any physical system: first, an explicit “Coulomb gas” formula for the FMI of two observables A ( t ) and B in terms of the eigenvalues of the product operator A ( t ) B ; and second, a general relation expressing the FMI as a weighted sum of all higher-point out-of-time-ordered correlators (OTOCs). This second result provides a precise information-theoretic interpretation for the higher-point OTOCs as collectively quantifying operator ergodicity and the approach to freeness. This physical interpretation is particularly useful in light of recent progress in experimentally measuring higher-point OTOCs. We identify universal behaviors of the FMI and higher-point OTOCs across a variety of chaotic systems, including random unitary circuits and chaotic spin chains, which indicate that spreading in the doubly exponential operator space is a generic feature of quantum many-body chaos. At the same time, the non-generic behavior of the FMI in various non-chaotic systems, including certain unitary designs, shows that there are cases where an operator spreads in physical space but remains localized in operator space. The FMI is thus a sharper diagnostic of chaos than the standard four-point OTOC.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "565b59b814e181a46917c983acb1f82c2f8000fcc1282086dd7d5515528c4785",
+      "abstract_zh": "我们引入一个称为自由互信息（FMI）的量，它改编自自由概率论中的概念，作为量子混沌的一种新物理度量。该量刻画了时间演化算符在希尔伯特空间上所有可能算符构成的空间中的扩展，而该空间的维度随自由度数量呈双指数增长。因此，它提供了比物理空间中算符增长这一已被充分理解的现象更为精细的算符扩展概念。我们推导出两个适用于任何物理系统的核心结果：第一，关于两个可观测量A(t)和B的FMI的显式“库仑气体”公式，以乘积算符A(t)B的特征值表示；第二，一个将FMI表达为所有高阶时序外关联函数（OTOC）的加权和的一般关系。第二个结果为高阶OTOC提供了精确的信息论解释，即它们共同量化了算符遍历性和趋向自由性。鉴于近期在高阶OTOC实验测量方面的进展，这一物理解释尤为有用。我们在多种混沌系统中识别出FMI和高阶OTOC的普适行为，包括随机酉电路和混沌自旋链，这表明在双指数算符空间中的扩展是量子多体混沌的一个普遍特征。同时，FMI在各种非混沌系统中的非普适行为——包括某些酉设计——表明存在算符在物理空间中扩展但在算符空间中保持局域化的情形。因此，FMI是比标准四点OTOC更敏锐的混沌诊断工具。"
     },
     {
       "journal": "prx",
@@ -33485,70 +33594,6 @@
       "tags": [
         "量子物理"
       ]
-    },
-    {
-      "journal": "ncomms",
-      "doi": "10.1038/s41467-026-76369-8",
-      "title": "Room-temperature ferroelectrically switchable quantum geometry in few-layer WTe2 for complementary in-memory computing",
-      "authors": [
-        "Ruihan Wang",
-        "Pengfei Wang",
-        "Haoyun Chen",
-        "Yunze Peng",
-        "Bingyan Liu",
-        "Junlin Xiong",
-        "Xueyuan Zhang",
-        "Chen Pan",
-        "Xin Chen",
-        "Shengyuan A. Yang",
-        "Shi-Jun Liang",
-        "Feng Miao",
-        "Peng Song"
-      ],
-      "url": "https://doi.org/10.1038/s41467-026-76369-8",
-      "status": "published",
-      "date": "2026-08-06",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1038/s41467-026-76369-8",
-      "tags": [
-        "量子物理"
-      ]
-    },
-    {
-      "journal": "aplq",
-      "doi": "10.1063/5.0328310",
-      "title": "Per-gate noise vulnerability of quantum algorithms: A systematic benchmarking study across multiple error channels",
-      "authors": [
-        "Tanvir Hassan"
-      ],
-      "url": "https://doi.org/10.1063/5.0328310",
-      "status": "published",
-      "date": "2026-08-06",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1063/5.0328310",
-      "tags": [
-        "量子算法",
-        "量子通信"
-      ],
-      "abstract": "The performance of quantum algorithms on near-term devices is heavily constrained by hardware noise, yet systematic comparisons of algorithmic vulnerability across diverse noise types remain limited. In this study, we benchmark three representative algorithms: quantum teleportation, Grover’s search, and the Quantum Approximate Optimization Algorithm (QAOA), under depolarizing, amplitude damping, phase damping, and thermal relaxation channels. Using exact density-matrix simulations, we characterize algorithmic performance by evaluating state fidelity decay as a function of noise strength. To enable fair, structure-aware comparisons across circuits of varying depths, we introduce a novel metric, the per-gate decay rate. Our analysis reveals that teleportation exhibits the lowest per-gate vulnerability, whereas Grover’s algorithm demonstrates substantially larger, super-linear decay driven by its repeated oracle–diffuser architecture. QAOA displays intermediate and stable noise resilience across system sizes. Finally, we validate our simulation framework through hardware experiments on an IBM Heron processor, demonstrating strong agreement with theoretical predictions (Pearson’s correlation coefficient r = 0.981). This work establishes a quantitative, structure-aware framework for assessing circuit-level noise sensitivity and offers actionable insights for algorithm selection in the noisy intermediate-scale quantum era.",
-      "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "journal": "prxquantum",
-      "doi": "10.1103/z1hc-nqw5",
-      "title": "Adaptive Estimation of Drifting Noise in Quantum Error Correction",
-      "authors": [
-        "Devansh Bhardwaj, Evangelia Takou, Yingjia Lin, and Kenneth R. Brown"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/z1hc-nqw5",
-      "status": "published",
-      "date": "2026-08-06",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/prxquantum.xml",
-      "tags": [
-        "量子纠错"
-      ]
     }
   ],
   "sources": [
@@ -33718,13 +33763,13 @@
       "source": "prl",
       "kind": "rss",
       "ok": true,
-      "count": 22
+      "count": 16
     },
     {
       "source": "prl",
       "kind": "accepted",
       "ok": true,
-      "count": 18
+      "count": 19
     },
     {
       "source": "prx",
@@ -33754,13 +33799,13 @@
       "source": "pra",
       "kind": "rss",
       "ok": true,
-      "count": 62
+      "count": 61
     },
     {
       "source": "pra",
       "kind": "accepted",
       "ok": true,
-      "count": 65
+      "count": 64
     },
     {
       "source": "nature",
@@ -33808,7 +33853,7 @@
       "source": "sciadv",
       "kind": "rss",
       "ok": true,
-      "count": 0
+      "count": 2
     },
     {
       "source": "qst",
@@ -33844,7 +33889,7 @@
       "source": "prb",
       "kind": "rss",
       "ok": true,
-      "count": 23
+      "count": 24
     },
     {
       "source": "prb",
