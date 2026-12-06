@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "papers": [
+    {
+      "journal": "aqt",
+      "doi": "10.1002/qute.70564",
+      "title": "System Versus Charger in Performance Optimization of Quantum Batteries",
+      "authors": [
+        "Rohit Kumar Shukla",
+        "Rajiv Kumar",
+        "Ujjwal Sen",
+        "Sunil K. Mishra"
+      ],
+      "url": "https://doi.org/10.1002/qute.70564",
+      "status": "published",
+      "date": "2026-12-06",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1002/qute.70564",
+      "tags": [
+        "量子物理"
+      ]
+    },
+    {
+      "journal": "prresearch",
+      "doi": "10.1103/1pxn-4v76",
+      "title": "Coherence-Controlled Heating and Cooling in Multilevel Quantum Heat Engines",
+      "authors": [
+        "Hui Wang",
+        "Yusef Maleki",
+        "William J. Munro",
+        "Marlan O. Scully"
+      ],
+      "url": "https://doi.org/10.1103/1pxn-4v76",
+      "status": "published",
+      "date": "2026-12-05",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/1pxn-4v76",
+      "tags": [
+        "量子物理"
+      ]
+    },
     {
       "journal": "qst",
       "doi": "10.1088/2058-9565/aec0cb",
@@ -24987,7 +25025,9 @@
       ],
       "abstract": "Modern precision experiments often probe unknown classical fields with bosonic sensors in quantum-noise-limited regimes where vacuum fluctuations limit conventional readout. We introduce quantum signal learning, a sensing framework that extends metrology to a broader property-learning setting, and propose a quantum-enhanced protocol that simultaneously estimates many properties of a classical signal with shot noise suppressed below the vacuum level. Our scheme requires only two-mode squeezing, passive optics, and static homodyne measurements, and enables classical estimation of many properties from the same experimental dataset. We prove that our protocol enables a quantum speedup for common classical sensing tasks, including measuring electromagnetic correlations, real-time feedback control of interferometric cavities, and Fourier-domain matched filtering. To establish these separations, we introduce an optimal-transport conditioning method and show both worst-case exponential separations from all entanglement-free strategies and practical speedups over homodyne and heterodyne baselines. We further show that when squeezing is treated as a resource, a protocol with squeezed light can sense a structured classical background exponentially faster than any coherent classical probe.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "af9d7b4e5c7fe0b5db83a22653247b403bde01fca4f9681e019c7b34d4b5bdbe",
+      "abstract_zh": "现代精密实验通常利用玻色传感器在量子噪声极限区域探测未知的经典场，而在该区域中真空涨落限制了传统读出。我们引入量子信号学习，这是一种将计量学扩展到更广泛的属性学习环境的传感框架，并提出一种量子增强协议，能够同时估计经典信号的许多属性，并将散粒噪声抑制至真空水平以下。我们的方案仅需双模压缩、无源光学和静态零拍测量，并能够从同一实验数据集中对许多属性进行经典估计。我们证明，我们的协议能够为常见的经典传感任务实现量子加速，包括测量电磁关联、干涉腔的实时反馈控制以及傅里叶域匹配滤波。为建立这些分离，我们引入一种最优传输条件化方法，并展示出相对于所有无纠缠策略的最坏情况指数级分离，以及相对于零拍和超零拍基线的实际加速。我们进一步表明，当把压缩视为一种资源时，使用压缩光的协议能够比任何相干经典探针以指数级更快的速度感知结构化的经典背景。"
     },
     {
       "journal": "prresearch",
@@ -25042,7 +25082,9 @@
       ],
       "abstract": "Unitary and dissipative models of quantum dynamics are linear maps on the space of states or density matrices. This linearity encodes the superposition principle, a key feature of quantum theory. However, this principle can break down in effective non-Hermitian dynamics arising from postselected quantum evolution. We theoretically characterize and experimentally investigate this breakdown in a dissipative superconducting transmon circuit. Within the circuit's three-level manifold, no-jump postselection generates an effective non-Hermitian Hamiltonian governing the excited two-level subspace and an anti-Hermitian nonlinearity. We prepare different initial states and use quantum state tomography to track their evolution under this effective, nonlinear Hamiltonian. By comparing the evolution of a superposition state to a superposition of individually evolved basis states, we test linearity and observe clear violations, which we quantify across the exceptional-point degeneracy of the non-Hermitian Hamiltonian. We extend the analysis to density matrices, revealing a breakdown in linearity for the two-level subspace while demonstrating that linearity is preserved in the full three-level system. These results provide an operational demonstration of postselection-induced nonlinearity in a controlled superconducting platform. The observed nonlinearity, organized by the exceptional-point degeneracy of the non-Hermitian Hamiltonian, is absent in classical non-Hermitian systems, where norm change reflects real exchange with an environment rather than renormalization.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "829b240ff0ad220f8dd6b872374c2c591895da694bd720819bda221101df489d",
+      "abstract_zh": "量子动力学的幺正与耗散模型是状态空间或密度矩阵空间上的线性映射。这种线性编码了叠加原理，这是量子理论的一个关键特征。然而，当从后选择量子演化中产生有效的非厄米动力学时，这一原理可能会失效。我们在理论上刻画并在实验上研究了耗散超导transmon电路中的这种失效。在电路的三能级流形内，无跳跃后选择生成了一个有效的非厄米哈密顿量，它支配着激发的二能级子空间，并产生了一种反厄米非线性。我们制备了不同的初始状态，并利用量子态层析技术追踪它们在这一有效非线性哈密顿量下的演化。通过将叠加态的演化与各自独立演化的基态叠加进行比较，我们检验了线性并观察到明显的违反，我们跨越非厄米哈密顿量的例外点简并对此进行了量化。我们将分析扩展到密度矩阵，揭示了二能级子空间中线性度的破坏，同时证明在线性度在完整的三能级系统中得以保持。这些结果在受控的超导平台上提供了后选择诱导非线性的操作性演示。所观察到的非线性由非厄米哈密顿量的例外点简并所组织，在经典非厄米系统中是不存在的，因为在经典系统中范数变化反映的是与环境的真实交换，而不是重整化。"
     },
     {
       "journal": "quantum",
@@ -25067,7 +25109,9 @@
       ],
       "abstract": "Periodically driven quantum systems exhibit many fascinating phenomena absent in equilibrium systems, but their simulation is more challenging than that of static systems. Consequently, quantum simulation of these systems offers greater opportunity for achieving quantum advantage. To build the foundation for simulating time-periodic Hamiltonians, we utilize the Floquet-Hilbert space formalism to transform the Hamiltonian into a time-independent form and provide its Pauli decomposition. Within this formalism, we develop a hybrid quantum-classical algorithm, Floquet-ADAPT-VQE, that produces three key quantities that govern periodically driven quantum dynamics: the quasienergy, the associated Floquet eigenstates, and expectation values of observables with respect to these eigenstates. The latter is achieved by applying a fixed-depth quantum circuit to an initial Floquet eigenstate—an efficient construction made possible by the Floquet-Hilbert space formalism. We also identify a suitable auxiliary initial state whose squared Floquet energy is independent of the number of auxiliary qubits as well as the driving frequency, which leads to better convergence with fewer ADAPT iterations. We demonstrate our algorithm by performing numerical simulations on a periodically driven XYZ model with a magnetic field. We also explore potential applications of our algorithm for studying various non-equilibrium phenomena in periodically driven systems.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "3b5a91feead641565ebbb99fd5c4ce291899a3ce362383e5dc97e68b033fa6f9",
+      "abstract_zh": "周期性驱动的量子系统展现出许多平衡系统中不存在的迷人现象，但其模拟比静态系统更具挑战性。因此，对这些系统进行量子模拟为实现量子优势提供了更大的机会。为了为模拟时间周期哈密顿量奠定基础，我们利用Floquet-Hilbert空间形式将哈密顿量转化为时间无关形式，并提供其泡利分解。在此形式下，我们开发了一种混合量子-经典算法Floquet-ADAPT-VQE，该算法产生三个控制周期性驱动量子动力学的关键量：准能量、相关的Floquet本征态以及关于这些本征态的可观测量的期望值。后者通过将固定深度的量子电路应用于初始Floquet本征态来实现——这一高效构造得益于Floquet-Hilbert空间形式。我们还确定了一个合适的辅助初始态，其Floquet能量的平方与辅助量子比特数以及驱动频率无关，从而导致以更少的ADAPT迭代获得更好的收敛性。我们通过对具有磁场的周期性驱动XYZ模型进行数值模拟来演示我们的算法。我们还探索了我们的算法在研究周期性驱动系统中各种非平衡现象的潜在应用。"
     },
     {
       "journal": "epjqt",
@@ -25122,7 +25166,9 @@
       ],
       "abstract": "Superconducting quantum capacitance detectors (QCDs) have emerged as among the most sensitive terahertz (THz) photon detectors, positioning them as promising detector components for next-generation cryogenic telescopes. However, their limited dynamic range (DR, ∼32 dB) and low saturation power (∼0.1 fW) have hindered their broader applications, such as in THz astronomy, high-resolution spectroscopy, and microscopic imaging. Here, we propose a mechanism that enables controllable adjustment of the sensitivity and DR of THz QCDs, supported by both theoretical modeling and experimental validation. We developed a QCD design that features a fork-shaped gate capacitor and a high-efficiency grid absorber. The resulting devices exhibit a noise equivalent power of 5.0 × 10−20 W/Hz1/2 and a DR of 40 dB, providing a favorable balance between sensitivity and DR and advancing the practical application of QCDs in future THz applications.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "0bc444865710a3994363cd20cdc3ee40aa4b28beffab5caca966f85b9146bef8",
+      "abstract_zh": "超导量子电容探测器（QCDs）已成为最灵敏的太赫兹（THz）光子探测器之一，使其成为下一代低温望远镜颇具前景的探测器组件。然而，其有限的动态范围（DR，约32 dB）和较低的饱和功率（约0.1 fW）阻碍了其更广泛的应用，例如在太赫兹天文学、高分辨率光谱学和显微成像中。在此，我们提出了一种能够可控调节太赫兹QCDs灵敏度和DR的机制，并得到了理论建模和实验验证的支持。我们开发了一种具有叉形栅极电容器和高效网格吸收器的QCD设计。所得器件表现出5.0 × 10−20 W/Hz1/2的噪声等效功率和40 dB的DR，在灵敏度和DR之间提供了有利的平衡，并推动了QCDs在未来太赫兹应用中的实际应用。"
     },
     {
       "journal": "prapplied",
@@ -25234,7 +25280,9 @@
       ],
       "abstract": "Quantum low-density parity-check (qLDPC) codes promise low-overhead fault-tolerant quantum memory, but many leading constructions are naturally defined on periodic lattices, whereas scalable quantum hardware favors planar architectures with open boundaries. In this work, we develop a general operator-algebraic framework and computational algorithms for constructing all gapped boundaries and defects of two-dimensional topological Pauli stabilizer codes. Starting from a truncated bulk code, our method identifies boundary gauge operators, boundary anyons, and their string operators, and then constructs microscopic boundary Hamiltonians through anyon condensation and topological-order completion, thereby eliminating local logical operators near the boundary. We establish a one-to-one bulk-boundary correspondence between bulk anyons and excitations of the anomalous boundary subsystem code, enabling fusion rules, topological spins, and braiding statistics to be extracted directly from the boundary operator algebra. For translation-invariant codes, Laurent-polynomial representations reduce these tasks to finite matrix computations based on Hermite and Smith normal forms, enabling automated constructions for Z d qudits of both prime and composite dimension. We demonstrate the framework on toric, color, double-semion, six-semion, and anomalous three-fermion codes, and apply it to bivariate bicycle codes, revealing large logical dimensions and unusually long translation periods for anyon strings. By systematically converting bulk topological data into explicit boundary and defect Hamiltonians, our framework can serve as a foundation for constructing low-overhead planar qLDPC codes with open boundaries and for engineering fault-tolerant logical operations.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "0d28b724b486281e8b5a131c86985f0250544fd1b394bd650dae064388d9e4f7",
+      "abstract_zh": "量子低密度奇偶校验（qLDPC）码有望实现低开销的容错量子存储器，但许多领先的构造自然定义在周期性晶格上，而可扩展的量子硬件更倾向于具有开放边界的平面架构。在本工作中，我们开发了一个通用的算子代数框架和计算算法，用于构造二维拓扑泡利稳定子码的所有有能隙边界和缺陷。从截断的体码出发，我们的方法识别边界规范算子、边界任意子及其弦算子，然后通过任意子凝聚和拓扑序补全构造微观边界哈密顿量，从而消除边界附近的局域逻辑算子。我们建立了体任意子与反常边界子系统码激发之间的一一体-边对应关系，使得融合规则、拓扑自旋和编织统计量可以直接从边界算子代数中提取。对于平移不变码，Laurent多项式表示将这些任务简化为基于Hermite和Smith标准形的有限矩阵计算，从而能够对素数和复合维度的Z d量子比特进行自动化构造。我们在环面码、颜色码、双半子码、六半子码和反常三费米子码上展示了该框架，并将其应用于双变量自行车码，揭示了大的逻辑维度和任意子弦异常长的平移周期。通过系统地将体拓扑数据转换为显式的边界和缺陷哈密顿量，我们的框架可以作为构造具有开放边界的低开销平面qLDPC码以及工程容错逻辑操作的基础。"
     },
     {
       "journal": "epjqt",
@@ -25304,7 +25352,9 @@
       ],
       "abstract": "We show that, for sudden quenches, the work distribution reduces to the statistics of the traces of powers of Haar unitaries, which are random unitary matrices drawn uniformly from the unitary group. For translation-invariant quadratic fermionic chains with interactions extending to m neighbors and periodic boundary conditions, the Loschmidt amplitude admits a unitary matrix model / Toeplitz representation, which yields a work variable of the form W = ∑ r ≤ m a r ℜ Tr ⁡ U r (and in models with pairing terms -superconducting pairing- additional b r ℑ Tr ⁡ U r terms appear). By invoking multivariate central limit theorems for vectors of traces of unitaries, we obtain a Gaussian distribution for P ( W ) with variance V a r ( W ) = 1 2 ∑ r r ( a r 2 + b r 2 ) and asymptotic independence across different powers. We also characterise the conditions under which non-Gaussian tails arise, for example from many interaction terms or their slow decay, as well as the appearance of Fisher-Hartwig singularities. We illustrate these mechanisms in the XY chain. Various numerical diagnostics support the analytical results.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "21e36f6a4969030ee95db1770bf9a35be229b031ab44e6c03feb4d60a7823153",
+      "abstract_zh": "我们证明，对于突然淬火，功分布约化为Haar幺正矩阵幂迹的统计量，其中Haar幺正矩阵是从幺正群中均匀抽取的随机幺正矩阵。对于具有延伸至m个邻居的相互作用和周期边界条件的平移不变二次费米子链，Loschmidt振幅容许一个幺正矩阵模型/Toeplitz表示，由此得到形式为W = ∑ r ≤ m a r ℜ Tr ⁡ U r 的功变量（在具有配对项——超导配对——的模型中，还会出现额外的b r ℑ Tr ⁡ U r项）。通过运用关于幺正矩阵迹向量的多变量中心极限定理，我们得到P ( W )的高斯分布，其方差为V a r ( W ) = 1 2 ∑ r r ( a r 2 + b r 2 )，并且不同幂次之间渐近独立。我们还刻画了非高斯尾部出现的条件，例如由许多相互作用项或其缓慢衰减引起，以及Fisher-Hartwig奇点的出现。我们在XY链中说明了这些机制。各种数值诊断支持了解析结果。"
     },
     {
       "journal": "science",
@@ -25347,7 +25397,9 @@
       ],
       "abstract": "Determining the steady state of an open quantum system is crucial for characterizing quantum devices and studying various physical phenomena. Often, computing a single steady state is insufficient, and it is necessary to explore its dependence on multiple external parameters. In such cases, calculating the steady state independently for each combination of parameters quickly becomes intractable. Perturbation theory (PT) can mitigate this challenge by expanding steady states around reference parameters, minimizing redundant computations across neighboring parameter values. However, PT has two significant limitations: it relies on the pseudo-inverse – a numerically costly operation – and has a limited radius of convergence. In this work, we remove both of these roadblocks. First, we introduce a variational perturbation theory (VPT) and its multipoint generalization that significantly extends the radius of convergence even in the presence of non-analytic effects such as dissipative phase transitions. Then, we develop two numerical strategies that eliminate the need to compute pseudo-inverses. The first relies on a single LU decomposition to efficiently construct the steady state within the convergence region, while the second reformulates VPT as a Krylov space recycling problem and uses preconditioned iterative methods. We benchmark these approaches across various models, demonstrating their broad applicability and significant improvements over standard PT.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "6fb9a2f66464e7191c345830f891cd404757c3676ad67c1a5f285caeae13e389",
+      "abstract_zh": "确定开放量子系统的稳态对于表征量子器件和研究各种物理现象至关重要。通常，计算单一稳态是不够的，还需要探索其对多个外部参数的依赖性。在这种情况下，针对每个参数组合独立计算稳态很快就会变得难以处理。微扰理论（PT）可以通过围绕参考参数展开稳态来缓解这一挑战，从而减少相邻参数值之间的冗余计算。然而，PT有两个显著局限性：它依赖于伪逆——一种数值上昂贵的操作——并且收敛半径有限。在本工作中，我们消除了这两个障碍。首先，我们引入了变分微扰理论（VPT）及其多点推广，即使在存在耗散相变等非解析效应的情况下，也能显著扩展收敛半径。然后，我们开发了两种数值策略，消除了计算伪逆的需要。第一种依赖于单次LU分解，以在收敛区域内高效构建稳态；第二种将VPT重新表述为Krylov空间回收问题，并使用预处理迭代方法。我们在各种模型上对这些方法进行了基准测试，展示了它们的广泛适用性以及相对于标准PT的显著改进。"
     },
     {
       "journal": "prapplied",
@@ -25387,7 +25439,9 @@
       ],
       "abstract": "We construct an important missing piece in the entanglement theory of pure three-qubit states, which is a polynomial measure of W-entanglement. This works in parallel to the three-tangle, which is a polynomial measure of GHZ-entanglement, and to the bipartite concurrence, which is a polynomial measure of bipartite entanglement. We also show that these entanglement measures are ordered, the bipartite measure is larger than the W measure, which is larger than the GHZ measure. It is meaningful then to consider these three types of three-qubit entanglement, which are also ordered, bipartite is weaker than W, which is weaker than GHZ, in parallel to the order of the three kinds of equivalence classes of entangled three-qubit states.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "25ba1fc4c79823a6c0b2248a4b7fd9932d3d8cbbc2c6005840ff9cba59bb8dc2",
+      "abstract_zh": "我们构建了纯三量子比特态纠缠理论中一个重要的缺失环节，即W纠缠的多项式度量。这与三纠缠（GHZ纠缠的多项式度量）以及二分共现（二分纠缠的多项式度量）并行运作。我们还表明，这些纠缠度量是有序的，二分度量大于W度量，W度量大于GHZ度量。因此，考虑这三种类型的三量子比特纠缠是有意义的，它们也是有序的，二分弱于W，W弱于GHZ，这与三类纠缠三量子比特态等价类的顺序并行。"
     },
     {
       "journal": "nphys",
@@ -25460,7 +25514,9 @@
       ],
       "abstract": "In this work, we examine the consequences of the existence of a finite group of matrix product unitary (MPU) symmetries for matrix product states (MPS). We generalize the well-understood picture of onsite unitary symmetries, which give rise to virtual symmetry defects given by insertions of operators in the bonds of the MPS. In the MPU case, we can define analogous defect tensors, this time sitting on lattice sites, that can be created, moved, and fused by local unitary operators. We leverage this formalism to study the gauging of MPU symmetries. We introduce a condition, block independence, under which we can gauge the symmetries by promoting the symmetry defects to gauge degrees of freedom, yielding an MPS of the same bond dimension that supports a local version of the symmetry given by commuting gauge constraints. Whenever block independence does not hold (which happens, in particular, whenever the symmetry representation is anomalous), a modification of our method which we call state-level gauging still gives rise to a locally symmetric MPS by promotion of the symmetry defects, at the expense of producing gauge constraints that do not commute on different sites.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "cbbdfd7dd221ab25f9996b00aff572d271f0887de4b9eb7a14e218333d01e04b",
+      "abstract_zh": "在本工作中，我们考察矩阵乘积酉（MPU）对称性的有限群存在对矩阵乘积态（MPS）的影响。我们推广了已被充分理解的就地酉对称性图景，即通过在MPS键中插入算符而产生的虚拟对称缺陷。在MPU情形下，我们可以定义类似的缺陷张量，此次位于格点上，能够通过局部酉算符创建、移动和融合。我们利用这一形式体系研究MPU对称性的规范化。我们引入一个称为块独立性的条件，在此条件下，我们可以通过将对称缺陷提升为规范自由度来规范化对称性，从而产生一个具有相同键维度的MPS，该MPS支持由对易规范约束给出的对称性的局部版本。当块独立性不成立时（特别地，每当对称表示是反常的，这种情况就会发生），我们方法的一个修改版本——我们称之为态级规范化——仍然通过对称缺陷的提升产生局部对称的MPS，代价是产生在不同格点上不对易的规范约束。"
     },
     {
       "journal": "prresearch",
@@ -25482,7 +25538,9 @@
       ],
       "abstract": "Many well theoretically motivated models of ultralight dark matter are expected to give rise to feeble oscillatory forces on macroscopic objects. Optically trapped sensors have high force sensitivities but have remained relatively unexplored in this context. In this work, we propose a tunable, optically trapped sensor specifically designed to detect such forces. Our design features a high-mass ( ∼ mg ) plate whose high aspect ratio allows its weight to be supported by a vertical beam without excessive heating. We present the first systematic analysis and optimization of quantum noises in optically trapped systems and show that our setup has the potential to operate at the standard quantum limit with current off-the-shelf technologies. We demonstrate that our sensor could offer unique access to large regions of uncharted parameter space of vector baryon minus lepton dark matter, with projected sensitivities that could advance existing limits by several orders of magnitude over a broad range of frequencies.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "b431c6dfa2151dba89242c972d15ff3043e19e992865fc18a9d20f2f20a3c4db",
+      "abstract_zh": "许多在理论上具有充分动机的超轻暗物质模型预计会在宏观物体上产生微弱的振荡力。光阱传感器具有高力灵敏度，但在这一背景下仍相对未被充分探索。在这项工作中，我们提出了一种可调谐的光阱传感器，专门设计用于探测此类力。我们的设计特点是一块高质量（约毫克量级）的平板，其高纵横比使其重量能够由垂直光束支撑而不会过度加热。我们首次对光阱系统中的量子噪声进行了系统分析与优化，并表明我们的装置有潜力在当前现成技术下达到标准量子极限。我们证明，我们的传感器可以为矢量重子减轻子暗物质的大片未探索参数空间提供独特访问，其预计灵敏度可在广泛频率范围内将现有极限推进数个数量级。"
     },
     {
       "journal": "ncomms",
@@ -33512,85 +33570,6 @@
       "date": "2026-08-08",
       "date_kind": "publication",
       "evidence": "https://api.crossref.org/works/10.1038/s41467-026-76486-4",
-      "tags": [
-        "量子物理"
-      ]
-    },
-    {
-      "journal": "qmi",
-      "doi": "10.1007/s42484-026-00429-x",
-      "title": "Quantum-inspired unitary pooling for multispectral satellite image classification",
-      "authors": [
-        "Georgios Maragkopoulos",
-        "Aikaterini Mandilara",
-        "Ralntion Komini",
-        "Dimitris Syvridis"
-      ],
-      "url": "https://doi.org/10.1007/s42484-026-00429-x",
-      "status": "published",
-      "date": "2026-08-07",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1007/s42484-026-00429-x",
-      "tags": [
-        "量子算法"
-      ],
-      "abstract": "Multispectral satellite imagery poses significant challenges for deep learning models due to the high dimensionality of spectral data and the presence of structured correlations across channels. Recent work in quantum machine learning suggests that unitary evolutions and Hilbert-space embeddings can introduce useful inductive biases for learning. In this work, we show that several empirical advantages often attributed to quantum feature maps can be more precisely understood as consequences of geometric structure induced by unitary group actions and the associated quotient symmetries. Motivated by this observation, we introduce a fully classical pooling mechanism that maps latent features to complex projective space via a fixed-reference unitary action. This construction effectively collapses non-identifiable degrees of freedom, leading to a reduction in the dimensionality of the learned representations. Empirical results on multispectral satellite imagery show that incorporating this quantum-inspired pooling operation into a convolutional neural network improves optimization stability and accelerates convergence, compared to standard pooling baselines. These results clarify the role of geometric structure in quantum-inspired architectures and demonstrate that their benefits can be reproduced through principled geometric inductive biases implemented entirely within classical deep learning models.",
-      "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
-    },
-    {
-      "journal": "sciadv",
-      "doi": "10.1126/sciadv.aef0501",
-      "title": "Optical isolation and circulation using quantum frequency conversion on a chip",
-      "authors": [
-        "Jierui Hu",
-        "Hao Yuan",
-        "Joshua Akin",
-        "Shanhui Fan",
-        "Kejie Fang"
-      ],
-      "url": "https://doi.org/10.1126/sciadv.aef0501",
-      "status": "published",
-      "date": "2026-08-07",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1126/sciadv.aef0501",
-      "tags": [
-        "量子硬件",
-        "量子信息与基础"
-      ]
-    },
-    {
-      "journal": "prx",
-      "doi": "10.1103/tvny-gtzp",
-      "title": "Infinite Temperature at Zero Energy",
-      "authors": [
-        "Matteo Ippoliti and David M. Long"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/tvny-gtzp",
-      "status": "published",
-      "date": "2026-08-07",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/prx.xml",
-      "tags": [
-        "量子信息与基础"
-      ]
-    },
-    {
-      "journal": "sciadv",
-      "doi": "10.1126/sciadv.aee9271",
-      "title": "Experimental violation of a Bell-like causal inequality in a photonic quantum switch",
-      "authors": [
-        "Dengke Qu",
-        "Quan Lin",
-        "Lei Xiao",
-        "Xiang Zhan",
-        "Peng Xue"
-      ],
-      "url": "https://doi.org/10.1126/sciadv.aee9271",
-      "status": "published",
-      "date": "2026-08-07",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1126/sciadv.aee9271",
       "tags": [
         "量子物理"
       ]
