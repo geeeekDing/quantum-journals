@@ -2,6 +2,770 @@
   "updated": "2026-12-08",
   "papers": [
     {
+      "journal": "prb",
+      "doi": "10.1103/w4jq-ncsl",
+      "title": "Valley-polarized quantum anomalous Hall effect in alkali metal–doped V I 3 monolayers",
+      "authors": [
+        "Wenlu Zhang",
+        "Xiaoxiao Man",
+        "Yajie Zheng",
+        "Yaling Zhang",
+        "Jie Xu",
+        "Liang Gu",
+        "Yongli Xie",
+        "Xiaoqing Gao",
+        "Xiaoyu Cheng",
+        "Junhua Hou",
+        "Meize Li",
+        "Huisheng Zhang",
+        "Xiaohong Xu"
+      ],
+      "url": "https://doi.org/10.1103/w4jq-ncsl",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/w4jq-ncsl",
+      "tags": [
+        "量子物理"
+      ]
+    },
+    {
+      "journal": "prresearch",
+      "doi": "10.1103/9mjz-fddy",
+      "title": "Unconditional authentication in quantum key distribution via hybrid entangled physical unclonable functions",
+      "authors": [
+        "Nicolas Laurent-Puig",
+        "Mina Doosti",
+        "Adriano Innocenzi",
+        "Eleni Diamanti"
+      ],
+      "url": "https://doi.org/10.1103/9mjz-fddy",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/9mjz-fddy",
+      "tags": [
+        "量子算法",
+        "量子通信"
+      ],
+      "abstract": "Quantum key distribution (QKD) enables information-theoretically secure (ITS) key exchange, robust even against future quantum computing threats. However, a fundamental limitation of QKD is the requirement for an authenticated classical channel, which necessitates a preshared secret key. In this work, we address this challenge by adopting a hybrid entangled physical unclonable function (PUF) protocol for authentication. We demonstrate that this PUF-based method generates an ITS initial key under minimal explicit hardware assumptions. This approach allows us to experimentally perform a proof-of-principle ITS-authenticated entanglement-based QKD protocol that relies solely on such assumptions, effectively eliminating the need for preshared secrets. This represents a significant step toward the practical realization of quantum network protocols using lightweight, readily available hardware assumptions, without weakening security guarantees.",
+      "abstract_source": "Crossref",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "22c20aa333e16acebad994d69d0e864256670d73f91e5be24d1727a57726f8c3",
+      "abstract_zh": "量子密钥分发（QKD）能够实现信息论安全（ITS）的密钥交换，即使面对未来量子计算的威胁也依然稳健。然而，QKD的一个根本限制在于需要一条经过认证的经典信道，这要求预先共享密钥。在本工作中，我们通过采用混合纠缠物理不可克隆函数（PUF）协议进行认证来应对这一挑战。我们证明，这种基于PUF的方法在极少的显式硬件假设下生成ITS初始密钥。该方法使我们能够在实验上执行一个原理验证的ITS认证的基于纠缠的QKD协议，该协议仅依赖于此类假设，有效消除了对预共享秘密的需求。这代表了朝着利用轻量级、易于获得的硬件假设实际实现量子网络协议迈出的重要一步，同时不削弱安全保证。"
+    },
+    {
+      "journal": "prxquantum",
+      "doi": "10.1103/w3wp-9wc5",
+      "title": "Typical Entanglement in Anyon Chains: Page Curves Beyond Lie Group Symmetries",
+      "authors": [
+        "Yale Yauk",
+        "Lucas Hackl",
+        "Alexander Hahn"
+      ],
+      "url": "https://doi.org/10.1103/w3wp-9wc5",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/w3wp-9wc5",
+      "tags": [
+        "量子信息与基础"
+      ],
+      "abstract": "We study bipartite entanglement statistics in one-dimensional anyon chains, whose Hilbert spaces are constrained by fusion rules of unitary pre-modular categories. Our setup generalizes previous frameworks on symmetry-resolved entanglement entropy for non-Abelian Lie group symmetries to the setting of quantum groups. We derive analytical expressions for the Haar-averaged anyonic entanglement entropy and its variance within a fixed total topological charge sector. Surprisingly, despite the constrained Hilbert space structure, the large L expansion has no universal O ( L ) or O ( 1 ) symmetry-type corrections except for a subleading topological correction term that produces a Page curve asymmetry. We further show that the variance decays exponentially with system size, establishing the typicality. Numerical simulations of the integrable and quantum-chaotic golden chain Hamiltonian show that chaotic mid-spectrum eigenstates match the Haar-random predictions, supporting the use of eigenstate entanglement as a diagnostic of quantum chaos. Our results establish the anyonic Page curve as an appropriate chaotic benchmark in topological many-body systems and connect anyonic entanglement to Page-type universality in quantum many-body physics.",
+      "abstract_source": "Crossref",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "7087bdb25cf6a176a6a70f13e4fc69df35212e4b8046d132ba7893364f85bfbd",
+      "abstract_zh": "我们研究一维任意子链中的双分纠缠统计，其希尔伯特空间受酉预模范畴的融合规则约束。我们的设置将先前关于非阿贝尔李群对称性的对称分辨纠缠熵框架推广到量子群情形。我们推导了在固定总拓扑荷扇区内，Haar平均任意子纠缠熵及其方差的解析表达式。令人惊讶的是，尽管希尔伯特空间结构受到约束，大L展开除了产生Page曲线不对称性的次领头拓扑修正项外，没有普遍的O(L)或O(1)对称型修正。我们进一步证明方差随系统尺寸呈指数衰减，从而确立了典型性。可积和量子混沌黄金链哈密顿量的数值模拟表明，混沌中间谱本征态与Haar随机预测相符，支持将本征态纠缠用作量子混沌的诊断工具。我们的结果确立了任意子Page曲线作为拓扑多体系统中适当的混沌基准，并将任意子纠缠与量子多体物理中的Page型普适性联系起来。"
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/lrlq-hc6t",
+      "title": "Transition-metal qubit in diamond with all-optical control and millisecond quantum memory",
+      "authors": [
+        "I. M. Morris",
+        "T. Alberth",
+        "L. Crooks",
+        "T. Lühmann",
+        "D. J. Twitchen",
+        "S. Pezzagna",
+        "J. Meijer",
+        "S. S. Nicley",
+        "J. N. Becker"
+      ],
+      "url": "https://doi.org/10.1103/lrlq-hc6t",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/lrlq-hc6t",
+      "tags": [
+        "量子通信",
+        "量子硬件"
+      ]
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/562g-2xcz",
+      "title": "Thermodynamics of coherence-selective quantum reset protocols",
+      "authors": [
+        "Jishad Kumar",
+        "Achilleas Lazarides",
+        "Tapio Ala-Nissila"
+      ],
+      "url": "https://doi.org/10.1103/562g-2xcz",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/562g-2xcz",
+      "tags": [
+        "量子物理"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/vgw4-gygw",
+      "title": "Superconducting and charge-ordered phases from Dirac quantum spin liquids on the triangular lattice",
+      "authors": [
+        "Andreas Feuerpfeil",
+        "Ronny Thomale",
+        "Subir Sachdev",
+        "Pietro M. Bonetti"
+      ],
+      "url": "https://doi.org/10.1103/vgw4-gygw",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/vgw4-gygw",
+      "tags": [
+        "量子模拟与多体"
+      ]
+    },
+    {
+      "journal": "prapplied",
+      "doi": "10.1103/r8h6-1kxp",
+      "title": "Quantum computing approach to track reconstruction in strip-type particle detectors",
+      "authors": [
+        "Seungyeob Jwa",
+        "Hyunyong Kim",
+        "Jangho Kim",
+        "Minseok Oh"
+      ],
+      "url": "https://doi.org/10.1103/r8h6-1kxp",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/r8h6-1kxp",
+      "tags": [
+        "量子算法"
+      ]
+    },
+    {
+      "journal": "prl",
+      "doi": "10.1103/zspr-vyv3",
+      "title": "Quantum Electron Quasicrystal",
+      "authors": [
+        "Pierre-Antoine Graham",
+        "Filippo Gaggioli",
+        "Liang Fu"
+      ],
+      "url": "https://doi.org/10.1103/zspr-vyv3",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/zspr-vyv3",
+      "tags": [
+        "量子物理"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/1vnf-h3nw",
+      "title": "Proximate quantum spin liquids and Majorana continua in magnetically ordered Kitaev magnets",
+      "authors": [
+        "Peng Rao",
+        "Roderich Moessner",
+        "Johannes Knolle"
+      ],
+      "url": "https://doi.org/10.1103/1vnf-h3nw",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/1vnf-h3nw",
+      "tags": [
+        "量子模拟与多体"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/xsgm-d755",
+      "title": "Probing quantum Hall edge chirality and the anyonic exchange angle with a three-path interferometer",
+      "authors": [
+        "Eugene V. Sukhorukov"
+      ],
+      "url": "https://doi.org/10.1103/xsgm-d755",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/xsgm-d755",
+      "tags": [
+        "量子物理"
+      ]
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/jhj5-z36x",
+      "title": "Overcoming the high-loss bottlenecks in measurement-device-independent quantum conference key agreement via multiparty advantage distillation",
+      "authors": [
+        "Yu-Dong Li",
+        "Yang Wang",
+        "Yi-Fei Lu",
+        "Hai-Long Zhang",
+        "Xiang Wang",
+        "Xiao-Lei Jiang",
+        "Yan-Yang Zhou",
+        "Chun Zhou",
+        "Hong-Wei Li",
+        "Wan-Su Bao"
+      ],
+      "url": "https://doi.org/10.1103/jhj5-z36x",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/jhj5-z36x",
+      "tags": [
+        "量子物理",
+        "量子通信"
+      ]
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/zm8y-5885",
+      "title": "One-sided Krylov criteria for single-rate observable-level quantum error mitigation",
+      "authors": [
+        "Rui-Cheng Guo",
+        "Yanwu Gu",
+        "Dong E. Liu"
+      ],
+      "url": "https://doi.org/10.1103/zm8y-5885",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/zm8y-5885",
+      "tags": [
+        "量子物理",
+        "量子模拟与多体"
+      ]
+    },
+    {
+      "journal": "npjqi",
+      "doi": "10.1038/s41534-026-01409-6",
+      "title": "Nonlocal continuous-variable gates by amplified optical connections",
+      "authors": [
+        "Michele N. Notarnicola",
+        "Radim Filip"
+      ],
+      "url": "https://doi.org/10.1038/s41534-026-01409-6",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1038/s41534-026-01409-6",
+      "tags": [
+        "量子算法",
+        "量子硬件",
+        "量子研究"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/vbyz-6gtp",
+      "title": "Non-Fermi-liquid scaling of the quasiparticle lifetime at a density-wave quantum critical point",
+      "authors": [
+        "Iran Seydi",
+        "Saeed H. Abedinpour",
+        "Reza Asgari",
+        "B. Tanatar"
+      ],
+      "url": "https://doi.org/10.1103/vbyz-6gtp",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/vbyz-6gtp",
+      "tags": [
+        "量子模拟与多体"
+      ],
+      "abstract": "We study the quasiparticle lifetime in two- and three-dimensional Fermi liquids in two different regimes, i.e., in the Fermi-liquid phase and in the vicinity of a density-wave transition at a finite wave vector q c . Using the G 0 W approximation with RPA-screened interactions, we reproduce the standard behavior of the quasiparticle lifetime as 1 / ξ k 2 in three dimensions and 1 / [ ξ k 2 ln ( 2 / | ξ k | ) ] in two dimensions, with exact prefactors for the normal Fermi-liquid phase. We show that near the transition and at the quantum critical point, the quasiparticle lifetime exhibits non-Fermi-liquid and dimension-independent scaling ∝ 1 / | ξ k | in both dimensions. This dimension-independent law originates from the unusually large phase volume of critical fluctuations. Because of the existence of a soft bosonic mode with a degenerate minimum at a finite momentum q c , the scattering phase space forms a circle or a spherical shell of radius q c in two and three dimensions, respectively. Consequently, the interaction between the soft bosonic mode and low-energy excitations leads to the suppression of the quasiparticle lifetime. To verify the accuracy of our analytic results, we numerically calculate the quasiparticle lifetimes of Rydberg-dressed Fermi liquids and compare them with the analytic predictions. The numerical and analytic results show excellent agreement. These results provide a clear experimental signature that can be directly observed in ultracold quantum gases via radio-frequency spectroscopy.",
+      "abstract_source": "Crossref",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "4924435e0fe78f6df6355f97063f9625fd0d425fbbba2b50a4a9e5586cdeb1ca",
+      "abstract_zh": "我们研究了二维和三维费米液体中在两种不同区域内的准粒子寿命，即在费米液体相以及有限波矢 q_c 处密度波转变附近。使用带有 RPA 屏蔽相互作用的 G₀W 近似，我们再现了准粒子寿命的标准行为：在三维中为 1/ξ_k²，在二维中为 1/[ξ_k² ln(2/|ξ_k|)]，并给出了正常费米液体相的精确前因子。我们表明，在转变附近和量子临界点处，准粒子寿命在两种维度下均表现出非费米液体且与维度无关的标度行为 ∝ 1/|ξ_k|。这一与维度无关的规律源于临界涨落异常大的相体积。由于存在一个在有限动量 q_c 处具有简并最小值的软玻色模式，散射相空间在二维和三维中分别形成半径为 q_c 的圆或球壳。因此，软玻色模式与低能激发之间的相互作用导致准粒子寿命的抑制。为了验证我们解析结果的准确性，我们数值计算了里德堡修饰费米液体的准粒子寿命，并将其与解析预测进行比较。数值结果与解析结果显示出极好的一致性。这些结果提供了一个清晰的实验特征，可通过射频光谱在超冷量子气体中直接观测到。"
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/jn53-3z28",
+      "title": "Multichannel quantum defect theory with alternate asymptotic functions",
+      "authors": [
+        "Dávid Hvizdoš",
+        "Joshua Forer"
+      ],
+      "url": "https://doi.org/10.1103/jn53-3z28",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/jn53-3z28",
+      "tags": [
+        "量子物理"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/72lt-zcwb",
+      "title": "Moiré-driven edge equilibration in fractional quantum anomalous Hall states",
+      "authors": [
+        "Feng Liu",
+        "Hoi Chun Po",
+        "Xue-Yang Song"
+      ],
+      "url": "https://doi.org/10.1103/72lt-zcwb",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/72lt-zcwb",
+      "tags": [
+        "量子模拟与多体"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/sr7m-w9v3",
+      "title": "Magnetic-field-driven hybridization of heavy- and light-hole Rydberg excitons in GaAs quantum wells",
+      "authors": [
+        "David de la Fuente Pico",
+        "Johannes Bürger",
+        "Antonio Gianfrate",
+        "Jesper Levinsen",
+        "Meera M. Parish",
+        "Daniele Sanvitto",
+        "Dario Ballarini",
+        "Francesca Maria Marchetti"
+      ],
+      "url": "https://doi.org/10.1103/sr7m-w9v3",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/sr7m-w9v3",
+      "tags": [
+        "量子硬件"
+      ]
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/58cr-jr4m",
+      "title": "Low-frequency spectral variational quantum solver for Poisson equations",
+      "authors": [
+        "Shan Jin",
+        "Yuchen He",
+        "Dan Wang",
+        "Xiaoting Wang"
+      ],
+      "url": "https://doi.org/10.1103/58cr-jr4m",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/58cr-jr4m",
+      "tags": [
+        "量子物理"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/b58s-8bz6",
+      "title": "Low-frequency dynamics of the spin domain boundaries in the ν = 2 / 3 fractional quantum Hall states",
+      "authors": [
+        "S. Tsuda",
+        "A. Fukuda",
+        "M. H. Nguyen",
+        "D. Terasawa",
+        "A. Sawada"
+      ],
+      "url": "https://doi.org/10.1103/b58s-8bz6",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/b58s-8bz6",
+      "tags": [
+        "量子物理"
+      ]
+    },
+    {
+      "journal": "prl",
+      "doi": "10.1103/cwyq-qqzt",
+      "title": "Intrinsic Disorder in the Candidate Quantum Spin Ice Pr 2 Zr 2 O 7",
+      "authors": [
+        "T. J. Hicken",
+        "P. Meadows",
+        "D. Prabhakaran",
+        "A. Szabó",
+        "S. E. Dutton",
+        "C. Castelnovo",
+        "K. Moovendaran",
+        "T. S. Northam de la Fuente",
+        "L. Mangin-Thro",
+        "G. B. G. Stenning",
+        "M. J. Gutmann",
+        "G. Sala",
+        "M. B. Stone",
+        "P. F. Henry",
+        "S. A. Barnett",
+        "D. R. Allan",
+        "D. J. Voneshen",
+        "J. P. Goff"
+      ],
+      "url": "https://doi.org/10.1103/cwyq-qqzt",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/cwyq-qqzt",
+      "tags": [
+        "量子模拟与多体",
+        "量子信息与基础",
+        "量子物理"
+      ],
+      "abstract": "Pr 2 Zr 2 O 7 is a promising example of a quantum spin liquid, where structural disorder plays a key role in enhancing quantum mechanical effects. Here, we have determined the intrinsic defect structure of Pr 2 Zr 2 O 7 using neutron and x-ray scattering techniques supported by density-functional theory. Our results explain the crystal field excitations by considering the nonmagnetic singlets that arise on neighboring sites. This makes a significant contribution toward the observed broadening of pinch points in the magnetic diffuse scattering, which was previously attributed purely to quantum effects.",
+      "abstract_source": "Crossref",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "809b6c9a34467896904a2ba870c2eebac23c276b76d3d3177b7bbcb6d71639c8",
+      "abstract_zh": "Pr2Zr2O7是量子自旋液体的一个有前景的示例，其中结构无序在增强量子力学效应方面起着关键作用。在此，我们利用中子和X射线散射技术，并结合密度泛函理论，确定了Pr2Zr2O7的本征缺陷结构。我们的结果通过考虑邻近位点上出现的非磁性单态来解释晶体场激发。这对观察到的磁漫散射中收缩点展宽做出了重要贡献，而此前这一现象被纯粹归因于量子效应。"
+    },
+    {
+      "journal": "prl",
+      "doi": "10.1103/jblf-8l39",
+      "title": "High-Harmonic Electrically Driven Spin Resonance by Quantum Spin Torques",
+      "authors": [
+        "Richard Schlitz",
+        "Stepan Kovarik",
+        "Jose Reina-Gálvez",
+        "Aishwarya Vishwakarma",
+        "Dominic Ruckert",
+        "Nicolás Lorente",
+        "Christoph Wolf",
+        "Pietro Gambardella",
+        "Sebastian Stepanow"
+      ],
+      "url": "https://doi.org/10.1103/jblf-8l39",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/jblf-8l39",
+      "tags": [
+        "量子物理"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/kc43-5xpx",
+      "title": "Hardware-native compact quantum electrodynamics in superconducting circuits: Exact gauge invariance from circuit topology",
+      "authors": [
+        "J. M. Alcaine-Cuervo",
+        "S. Pradhan",
+        "E. Rico",
+        "Z. Shi",
+        "C. M. Wilson"
+      ],
+      "url": "https://doi.org/10.1103/kc43-5xpx",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/kc43-5xpx",
+      "tags": [
+        "量子硬件"
+      ]
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/dj14-sbqt",
+      "title": "Evolution-level quantum optimal control with physics-informed neural networks",
+      "authors": [
+        "Yao Du",
+        "Jian-Jian Cheng",
+        "Lin Zhang",
+        "Ming-Liang Hu",
+        "Xingang Wang"
+      ],
+      "url": "https://doi.org/10.1103/dj14-sbqt",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/dj14-sbqt",
+      "tags": [
+        "量子物理"
+      ]
+    },
+    {
+      "journal": "prl",
+      "doi": "10.1103/j166-s7hc",
+      "title": "Emergent self-similar quantum revivals in spiral drives",
+      "authors": [
+        "Xin-Chi Zhou",
+        "Liang-Hong Mo",
+        "Hongzheng Zhao",
+        "Bastien Lapierre"
+      ],
+      "url": "https://doi.org/10.1103/j166-s7hc",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/j166-s7hc",
+      "tags": [
+        "量子物理",
+        "量子信息与基础"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/5l2f-bbd7",
+      "title": "Eigenvalue statistics of random quantum geometry",
+      "authors": [
+        "Mingpu Jiang",
+        "Jianhui Zhou"
+      ],
+      "url": "https://doi.org/10.1103/5l2f-bbd7",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/5l2f-bbd7",
+      "tags": [
+        "量子物理",
+        "量子模拟与多体",
+        "量子信息与基础"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/bk55-xnj5",
+      "title": "Benchmarking the accuracy of superconducting pair-pair correlations within constrained-path quantum Monte Carlo",
+      "authors": [
+        "Jodie Roberts",
+        "Beau A. Thompson",
+        "R. Torsten Clay"
+      ],
+      "url": "https://doi.org/10.1103/bk55-xnj5",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/bk55-xnj5",
+      "tags": [
+        "量子物理"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/jtqv-t3zk",
+      "title": "Assessing Majorana states and qubits through quantum capacitance",
+      "authors": [
+        "Rodrigo A. Dourado",
+        "Ramón Aguado",
+        "Jeroen Danon",
+        "Martin Leijnse",
+        "Rubén Seoane Souto"
+      ],
+      "url": "https://doi.org/10.1103/jtqv-t3zk",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/jtqv-t3zk",
+      "tags": [
+        "量子硬件",
+        "量子纠错"
+      ]
+    },
+    {
+      "journal": "aplq",
+      "doi": "10.1063/5.0325463",
+      "title": "Approximate simulation of complex quantum circuits using sparse tensors",
+      "authors": [
+        "Benjamin N. Miller",
+        "Peter K. Elgee",
+        "Jason R. Pruitt",
+        "Kevin C. Cox"
+      ],
+      "url": "https://doi.org/10.1063/5.0325463",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1063/5.0325463",
+      "tags": [
+        "量子算法",
+        "量子测量",
+        "量子模拟与多体"
+      ]
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/lg9t-y2qk",
+      "title": "Approximate amplitude encoding with the adaptive interpolating quantum transform",
+      "authors": [
+        "Gekko Budiutama",
+        "Shunsuke Daimon",
+        "Xinchi Huang",
+        "Hirofumi Nishi",
+        "Yu-ichiro Matsushita"
+      ],
+      "url": "https://doi.org/10.1103/lg9t-y2qk",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/lg9t-y2qk",
+      "tags": [
+        "量子物理"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/t6d5-s6l2",
+      "title": "Anomalous spin transport in integrable random quantum circuits",
+      "authors": [
+        "Songlei Wang",
+        "Chenguang Liang",
+        "Hongzheng Zhao",
+        "Zhi-Cheng Yang"
+      ],
+      "url": "https://doi.org/10.1103/t6d5-s6l2",
+      "status": "published",
+      "date": "2026-12-08",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/t6d5-s6l2",
+      "tags": [
+        "量子算法"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/vpb6-l21k",
+      "title": "Two-dimensional alternating ferrimagnetism with strain-controlled half-metallic state and valley polarization",
+      "authors": [
+        "W. Z. Zhuo, Z. H. Guan, Z. L. Peng, Y. N. Pan, J. Chen, Y. Yang, and M. H. Qin"
+      ],
+      "url": "https://journals.aps.org/prb/accepted/2c075O89G6b15d51c5668796dcf75e64f2a558eae",
+      "status": "accepted",
+      "date": "2026-12-08",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/prb.xml",
+      "tags": [
+        "量子信息与基础"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/hz8p-97g2",
+      "title": "Singlet-triplet spin qubit in a triangulene molecule: Optical operation and readout",
+      "authors": [
+        "Jiaqi Lou and Qingrui Dong"
+      ],
+      "url": "https://journals.aps.org/prb/accepted/7b076K46F601e61921bf23342c6773c73d644d84b",
+      "status": "accepted",
+      "date": "2026-12-08",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/prb.xml",
+      "tags": [
+        "量子硬件"
+      ]
+    },
+    {
+      "journal": "prapplied",
+      "doi": "10.1103/zzmx-vbbk",
+      "title": "Real-time heralded non-Gaussian teleportation resource-state generator",
+      "authors": [
+        "Joseph C. Chapman, Yanbao Zhang, Joseph M. Lukens, Alberto M. Marino, Eugene Dumitrescu, Yan Wang, and Nicholas A. Peters"
+      ],
+      "url": "https://journals.aps.org/prapplied/accepted/37077Y70Z821379e25cc55b262cbab9ccc5527d85",
+      "status": "accepted",
+      "date": "2026-12-08",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/prapplied.xml",
+      "tags": [
+        "量子通信"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/rrgf-74zk",
+      "title": "Phonon-assisted charge-cycling of nitrogen-vacancy centres in diamond",
+      "authors": [
+        "Michael Olney-Fraser, Stefan Dietel, Jens Fuhrmann, Lev Kazak, and Fedor Jelezko"
+      ],
+      "url": "https://journals.aps.org/prb/accepted/5f078O07F9c1f253751412d24343177abfd661e96",
+      "status": "accepted",
+      "date": "2026-12-08",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/prb.xml",
+      "tags": [
+        "量子测量"
+      ]
+    },
+    {
+      "journal": "prl",
+      "doi": "10.1103/cr8h-jgjp",
+      "title": "Geometric phase as a diagnostic for driven-dissipative oscillators",
+      "authors": [
+        "Zeen Sun, Yuan Shen, Hai-Tao Ding, Yuancheng Zhan, and Leong-Chuan Kwek"
+      ],
+      "url": "https://journals.aps.org/prl/accepted/07070Y5dIa51be99901e4ff0e5dc1bbbaca057488",
+      "status": "accepted",
+      "date": "2026-12-08",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/prl.xml",
+      "tags": [
+        "量子信息与基础"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/97bg-64zd",
+      "title": "Defect holonomy near rank-deficient mixed states",
+      "authors": [
+        "Yu-Huan Huang, Xu-Yang Hou, and Hao Guo"
+      ],
+      "url": "https://journals.aps.org/prb/accepted/a4079ObbG3214759c212344080998ff59241f3b7c",
+      "status": "accepted",
+      "date": "2026-12-08",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/prb.xml",
+      "tags": [
+        "量子信息与基础"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/h1bj-2cjm",
+      "title": "Anomalous low-energy thermal transport in the 1/9 magnetization plateau of the kagome antiferromagnet YCu${}_{3}$(OH)${}_{6.5}$Br${}_{2.5}$",
+      "authors": [
+        "Suguru Hosoi, Andrew AbdelMalak, Jui-Lin Chin, Minseong Lee, Eun Sang Choi, Filip Ronning, Shota Suetsugu, Zhengyang Liao, Yuqian Zhao, Boqiang Li, Yuesheng Li, Tomoya Asaba, and Yuji Matsuda"
+      ],
+      "url": "https://journals.aps.org/prb/accepted/76071YacG3a29600384043f0f6e40e83d6ddf151f",
+      "status": "accepted",
+      "date": "2026-12-08",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/prb.xml",
+      "tags": [
+        "量子模拟与多体"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/fc4d-hmtc",
+      "title": "Algebraic structure of finite-size Bethe solutions in the Heisenberg chain",
+      "authors": [
+        "O. R. Bellwood and W. J. Munro"
+      ],
+      "url": "https://journals.aps.org/prb/accepted/47073Oc3Fd4Eff1fb4be8155e1580173961495d0a",
+      "status": "accepted",
+      "date": "2026-12-08",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/prb.xml",
+      "tags": [
+        "量子模拟与多体"
+      ]
+    },
+    {
       "journal": "aqt",
       "doi": "10.1002/qute.70555",
       "title": "Work‐Efficiency Trade‐Off in a Coupled‐Cavity Quantum Otto Engine With Tunable Photon Hopping",
@@ -224,6 +988,23 @@
       "abstract_zh": "当量子电子器件与电谐振器耦合时，可以检测到量子子系统的导纳变化。有效电抗可能包括电容项和电感项，这些项包含几何、量子和隧穿分量，而有效电阻可能由分别与弛豫和退相干相关的西西弗斯项和赫尔墨斯项组成。此类反射测量通常在量子系统的所有特征时间远短于谐振器周期时进行研究，在这种情况下仅探测稳态量子态。我们给出了驱动耗散量子比特-谐振器系统的严格描述。我们的方法展示了如何严格引入量子电容和隧穿电容以及赫尔墨斯电阻和西西弗斯电阻。我们还将这些结果应用于以下情况：库珀对盒、单库珀对晶体管、双量子点和单电子盒。我们的方法可应用于描述与任何经典谐振器耦合的任何量子系统。"
     },
     {
+      "journal": "prb",
+      "doi": "10.1103/dyvk-lwc6",
+      "title": "Qubit noise spectroscopy of superconducting dynamics in a magnetic field",
+      "authors": [
+        "Jiajie Cheng, Jaewon Kim, Oriana K. Diessel, Chong Zu, and Shubhayu Chatterjee"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/dyvk-lwc6",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/prb.xml",
+      "tags": [
+        "量子硬件",
+        "量子测量"
+      ]
+    },
+    {
       "journal": "pra",
       "doi": "10.1103/bjd7-3gnv",
       "title": "Quantum-state texture measure and texture transformation",
@@ -307,7 +1088,8 @@
       "date_kind": "publication",
       "evidence": "https://api.crossref.org/works/10.1103/4hpt-l2cf",
       "tags": [
-        "量子物理"
+        "量子物理",
+        "量子算法"
       ]
     },
     {
@@ -368,6 +1150,22 @@
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "abstract_hash": "c93dba5c19a3e0a7dcb674f60a88acc403ddf31aa85ab99371274f2c4f32b4e7",
       "abstract_zh": "作为晶态固体中普遍存在的准粒子激发，声子在新兴固态量子技术中势将发挥典型且多方面的作用。然而，要充分实现声子量子信息科学的潜力，关键取决于将量子相干控制的概念和策略推广到与量子发射体（QE）相互作用的晶格振动模式系统。本文引入脉冲面积最小化序列（PAMS）的概念，这是一种通过双能级QE的超快光学激发实现选择性多声子Fock态制备的通用协议。利用对极化子系统能量本征态的精确处理，我们推导了关于脉冲面积的精确Franck–Condon重正化条件，以实现两个选定态之间的完全布居反转，并将PAMS的构造形式化为vibronic态图上的加权最短路径问题。以二维六方氮化硼中的色心作为现实基准平台，我们表明，随着目标声子数增加，直接单脉冲激发迅速变得不切实际，这是由于随着Franck–Condon因子减小，所需脉冲面积呈指数缩放。相比之下，PAMS提供了一种远为高效的方法，将激发分配到少量共振超短脉冲上，并使总脉冲面积降低数个数量级，同时保持多声子态的高理想保真度。然而，实际可实现的保真度仍受限于本征QE退相位和声子衰减，这凸显了面向新兴固态量子技术的基于PAMS的非高斯声子态工程在实际实施中所需的材料条件和退相干控制。"
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/pk8h-hm67",
+      "title": "Plasmon-assisted structured-illumination microscopy in metal-dielectric multilayer structures",
+      "authors": [
+        "Muzzamal I. Shaukat and M. Suhail Zubairy"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/pk8h-hm67",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/pra.xml",
+      "tags": [
+        "量子信息与基础"
+      ]
     },
     {
       "journal": "aqt",
@@ -458,6 +1256,38 @@
       "evidence": "https://api.crossref.org/works/10.1103/22jv-4k2z",
       "tags": [
         "量子物理"
+      ]
+    },
+    {
+      "journal": "prresearch",
+      "doi": "10.1103/b5nx-lm4s",
+      "title": "Operational macroscopic entanglement and its detection",
+      "authors": [
+        "Martina Gisti, Miguel Gallego, and Borivoje Dakić"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/b5nx-lm4s",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/prresearch.xml",
+      "tags": [
+        "量子信息与基础"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/6v6t-3p1t",
+      "title": "Nonmagnetic floating phases in frustrated Haldane chains with single-ion anisotropy",
+      "authors": [
+        "Bowy M. La Rivière and Natalia Chepiga"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/6v6t-3p1t",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/prb.xml",
+      "tags": [
+        "量子模拟与多体"
       ]
     },
     {
@@ -622,6 +1452,23 @@
     },
     {
       "journal": "prb",
+      "doi": "10.1103/g5mk-gv9x",
+      "title": "Majorana bound states in chiral ferromagnet–superconductor heterostructures revisited",
+      "authors": [
+        "A. S. Slobodskoi, S. S. Apostoloff, and I. S. Burmistrov"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/g5mk-gv9x",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/prb.xml",
+      "tags": [
+        "量子纠错",
+        "量子算法"
+      ]
+    },
+    {
+      "journal": "prb",
       "doi": "10.1103/sc6p-bd3r",
       "title": "Magnetization processes and spin dynamics across field-induced phase transitions in the quasi-two-dimensional quantum magnet Cu 2 (OH) 3 Br",
       "authors": [
@@ -667,6 +1514,26 @@
       "evidence": "https://api.crossref.org/works/10.1088/2633-4356/aecb0c",
       "tags": [
         "量子物理"
+      ]
+    },
+    {
+      "journal": "aqt",
+      "doi": "10.1002/qute.70549",
+      "title": "Interference Trapping of Populations in a Semi‐Infinite Coupled‐Resonator Waveguide",
+      "authors": [
+        "Qinglian Fu",
+        "Jing Li",
+        "Jing Lu",
+        "Zhihui Peng",
+        "Lan Zhou"
+      ],
+      "url": "https://doi.org/10.1002/qute.70549",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1002/qute.70549",
+      "tags": [
+        "量子模拟与多体"
       ]
     },
     {
@@ -798,6 +1665,22 @@
       ]
     },
     {
+      "journal": "prb",
+      "doi": "10.1103/trrv-6mhy",
+      "title": "Floquet superlattices and edge states in graphene nanoribbons",
+      "authors": [
+        "Siam Sarower, Jonathon Dvorscak, Nancy P. Sandler, and Mahmoud M. Asmar"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/trrv-6mhy",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/prb.xml",
+      "tags": [
+        "量子模拟与多体"
+      ]
+    },
+    {
       "journal": "qst",
       "doi": "10.1088/2058-9565/aec731",
       "title": "Fast pulses for high-fidelity circularization of interacting Rydberg atoms",
@@ -901,7 +1784,24 @@
       "date_kind": "publication",
       "evidence": "https://api.crossref.org/works/10.1103/wgsb-dq54",
       "tags": [
-        "量子测量"
+        "量子测量",
+        "量子信息与基础"
+      ]
+    },
+    {
+      "journal": "prb",
+      "doi": "10.1103/qklf-knf7",
+      "title": "Enhancing neural-network variational Monte Carlo through basis transformation",
+      "authors": [
+        "Zhixuan Liu, Dongheng Qian, and Jing Wang"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/qklf-knf7",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/prb.xml",
+      "tags": [
+        "量子模拟与多体"
       ]
     },
     {
@@ -986,7 +1886,30 @@
       ],
       "abstract": "Continuous-time quantum walks on exponentially large, sparse graphs form a powerful paradigm for quantum computing: On the one hand, they can be efficiently simulated on a quantum computer. On the other hand, there are problems based on continuous-time quantum walks that are complete for the class BQP (bounded-error quantum polynomial time), which provides an alternative framework for thinking about quantum computing—a perspective which has led to a number of novel algorithms and oracle problems. Recently, simulating the dynamics of a system of harmonic oscillators (that is, masses and springs) was set forth as another BQP-complete problem defined on exponentially large, sparse graphs. In this work we establish a mapping between these two classes of problems. As compared to linking the two classes of problems via their BQP completeness, our mapping has several desirable features: it preserves the structure of the problem, including initialization, read-out, and efficient oracle access, resulting in low overhead in terms of both space and time. It also naturally preserves the geometry of the underlying graph and provides a recipe to translate any quantum algorithm in the quantum walk paradigm to harmonic oscillators (and vice versa), which allows one to map between restricted subsets of instances that are not BQP-complete, and offers an alternative proof for the BQP completeness of the harmonic oscillator problem via a reduction to and from the BQP-complete quantum walk problem.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "d407b8f9df5bcf77971d9824f8ffd31272a91e2996d0bc9e471d09cce54cc90f",
+      "abstract_zh": "在指数级庞大且稀疏图上的连续时间量子行走构成了量子计算的一种强大范式：一方面，它们能在量子计算机上高效模拟。另一方面，基于连续时间量子行走的问题对于BQP类（有界误差量子多项式时间）是完全的，这为思考量子计算提供了另一种框架——这一视角已催生了若干新颖算法和预言机问题。近来，模拟谐振子系统（即质量与弹簧）的动力学被提出为另一个定义在指数级庞大且稀疏图上的BQP完全问题。本文中，我们建立了这两类问题之间的映射关系。与通过BQP完全性关联这两类问题相比，我们的映射具有若干优势：它保持了问题的结构，包括初始化、读出及高效预言机访问，从而在空间和时间上均产生低开销。它还自然地保持了底层图的几何特性，并提供了将量子行走范式中的任何量子算法转换为谐振子（反之亦然）的途径，这使得能够在非BQP完全的受限实例子集之间进行映射，并通过归约至和从BQP完全的量子行走问题，为谐振子问题的BQP完全性提供了另一种证明。"
+    },
+    {
+      "journal": "aqt",
+      "doi": "10.1002/qute.70547",
+      "title": "Depth One Quantum Alternating Operator Ansatz as an Approximate Gibbs Distribution Sampler",
+      "authors": [
+        "Elijah Pelofske"
+      ],
+      "url": "https://doi.org/10.1002/qute.70547",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1002/qute.70547",
+      "tags": [
+        "量子物理"
+      ],
+      "abstract": "This study numerically investigates the thermal sampling properties of QAOA, the Quantum Alternating Operator Ansatz, which was generalized from the Quantum Approximate Optimization Algorithm. Specifically, we examine the ability of QAOA to sample from the Gibbs distribution, equivalently the Boltzmann distribution, defined by a classical Ising model, on a fully connected disordered spin glass (Sherrington–Kirkpatrick) model. We focus on two different QAOA mixers: the standard transverse field X mixer, and the Grover mixer. At a QAOA depth of one, we examine, for a single full QAOA parameter search space period, the energy landscape, the Shannon entropy landscape of the QAOA probability distribution, and the tradeoff between Boltzmann distribution sampling temperature and error rate (how close to the true Boltzmann distribution is the QAOA distribution). We find that at very high temperatures one‐round Grover mixer QAOA can sample from the Boltzmann distribution more accurately than the standard X mixer QAOA at one round. Both X mixer and Grover mixer depth one QAOA can serve as approximate Boltzmann distribution samplers, and the accuracy depends heavily on the QAOA angle choice. Moreover, depth one QAOA parameters that minimize the cost Hamiltonian energy do not correspond to the most accurate (approximate) thermal state samplers.",
+      "abstract_source": "Crossref",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "2a201a1978c6d9a1579a2ee86c546fbff47c7f4db9910ba051b06e5723832cc4",
+      "abstract_zh": "本研究对QAOA（Quantum Alternating Operator Ansatz，量子交替算子拟设）的热采样特性进行了数值研究，QAOA是由量子近似优化算法推广而来的。具体而言，我们考察了QAOA从吉布斯分布（等价地，玻尔兹曼分布）中采样的能力，该分布由经典伊辛模型在全连接无序自旋玻璃（Sherrington–Kirkpatrick）模型上定义。我们聚焦于两种不同的QAOA混合器：标准的横场X混合器和Grover混合器。在QAOA深度为一时，我们针对单个完整QAOA参数搜索空间周期，考察了能量景观、QAOA概率分布的香农熵景观，以及玻尔兹曼分布采样温度与误差率（QAOA分布与真实玻尔兹曼分布的接近程度）之间的权衡。我们发现，在非常高的温度下，一轮Grover混合器QAOA比一轮标准X混合器QAOA能更准确地从玻尔兹曼分布中采样。X混合器和Grover混合器深度为一的QAOA均可作为近似玻尔兹曼分布采样器，且精度在很大程度上取决于QAOA角度的选择。此外，使成本哈密顿量能量最小化的深度为一的QAOA参数并不对应于最准确的（近似）热态采样器。"
     },
     {
       "journal": "avsqs",
@@ -1048,7 +1971,9 @@
       ],
       "abstract": "Measuring a quantum system can reveal information while disturbing its state. Consequently, the probabilities of obtaining desired outcomes in individual measurements constrain the probability of obtaining them in sequence. This interplay arises naturally in mistrustful quantum cryptography, where a dishonest participant may perform sequential measurements to extract more information than the protocol allows. We develop consecutive measurement theorems (CMTs) to quantify this constraint, relating the average success probability of a single measurement to that of an ordered pair of distinct measurements. For measurements on a common state, we derive the optimal lower bound on consecutive-measurement success as a function of single-measurement success and provide matching constructions over the entire parameter range. We also establish the first robust CMTs for measurements on different but nearby states, with closeness quantified by fidelity or trace distance. We use these results to strengthen sum-binding guarantees for relativistic bit commitment and soundness bounds for relativistic zero-knowledge proofs, and to obtain improved no-go results for quantum oblivious transfer and quantum private query. Our results establish CMTs as a versatile tool for translating consecutive-measurement constraints into concrete cryptographic bounds and suggest applications in other quantum-information settings.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "b647c2f4644205b5a2913d88cd2fba63db83d27168032493454a5ca07f6ca942",
+      "abstract_zh": "测量一个量子系统可以在扰动其状态的同时揭示信息。因此，在单次测量中获得期望结果的概率约束了在序列中获得这些结果的概率。这种相互作用在不信任的量子密码学中自然出现，其中不诚实的参与者可能执行序列测量以提取比协议允许更多的信息。我们发展了连续测量定理（CMTs）来量化这一约束，将单次测量的平均成功概率与两个不同测量的有序对的平均成功概率联系起来。对于共同状态上的测量，我们推导了连续测量成功的最优下界，作为单次测量成功的函数，并在整个参数范围内提供了匹配的构造。我们还建立了首批针对不同但邻近状态上的测量的稳健CMTs，其中接近程度通过保真度或迹距离来量化。我们利用这些结果来加强相对论比特承诺的和绑定保证以及相对论零知识证明的可靠性界限，并获得量子不经意传输和量子私有查询的改进的不可能性结果。我们的结果确立了CMTs作为一种通用工具，用于将连续测量约束转化为具体的密码学界限，并建议在其他量子信息设置中的应用。"
     },
     {
       "journal": "nphys",
@@ -1072,6 +1997,22 @@
       "evidence": "https://api.crossref.org/works/10.1038/s41567-026-03537-4",
       "tags": [
         "量子物理"
+      ]
+    },
+    {
+      "journal": "prl",
+      "doi": "10.1103/rt16-kkds",
+      "title": "Complex Zeros of the Wave Function",
+      "authors": [
+        "Sacha Cerf, Clara Wassner, Jack Davis, Francesco Arzani, and Ulysse Chabaud"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/rt16-kkds",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/prl.xml",
+      "tags": [
+        "量子信息与基础"
       ]
     },
     {
@@ -1100,6 +2041,25 @@
     },
     {
       "journal": "aqt",
+      "doi": "10.1002/qute.70558",
+      "title": "Classical‐Quantum Interface Design for Multi‐Class Quantum Convolutional Neural Networks",
+      "authors": [
+        "Zihao Liu",
+        "Chengyong Zheng",
+        "Jinge Wang"
+      ],
+      "url": "https://doi.org/10.1002/qute.70558",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1002/qute.70558",
+      "tags": [
+        "量子算法",
+        "量子信息与基础"
+      ]
+    },
+    {
+      "journal": "aqt",
       "doi": "10.1002/qute.70544",
       "title": "Chip‐Scale Monolithic Terahertz Engine: A Low‐Voltage, Electrically Tunable Superconducting Coherent Light Source",
       "authors": [
@@ -1120,7 +2080,12 @@
       "evidence": "https://api.crossref.org/works/10.1002/qute.70544",
       "tags": [
         "量子研究"
-      ]
+      ],
+      "abstract": "Compact, electrically controlled terahertz (THz) sources combining coherent emission, low‐voltage operation, frequency tunability, and compatibility with cryogenic environments are important building blocks for emerging quantum, communication, sensing, wireless, and space technologies. Here, we demonstrate a chip‐scale monolithic THz engine based on collective intrinsic Josephson dynamics in a layered high‐temperature superconductor. Synchronized intrinsic Josephson oscillations couple resonantly to an engineered pentagonal microcavity, generating continuous coherent THz radiation across 470–520 GHz at bias voltages of ≈0.6–0.8 V. The emission is electrically tunable through the Josephson voltage–frequency relation and cavity‐coupled junction dynamics. Angle‐dependent measurements and far‐field simulations further reveal the directional character of the cavity‐mediated radiation. Photon‐flux analysis identifies electrically accessible low‐flux operating regimes approaching an average detected rate of one THz photon per picosecond, opening an operating regime relevant to future quantum THz technologies. Remarkably, measurements performed more than a decade apart demonstrate long‐term preservation of the superconducting device characteristics, highlighting the robustness of the platform. The combination of low‐voltage electrical control, tunable coherent emission, engineered cavity electrodynamics, directional radiation, low‐photon‐flux accessibility, and long‐term robustness establishes a versatile superconducting THz‐source architecture for integrated cryogenic and emerging quantum technologies.",
+      "abstract_source": "Crossref",
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "6e59943383619794f8ef4af60696a4e3a30405191e982867cc46c97902d7b69e",
+      "abstract_zh": "紧凑、电控的太赫兹（THz）源兼具相干发射、低电压运行、频率可调性以及与低温环境的兼容性，是新兴量子、通信、传感、无线和空间技术的重要构建模块。在此，我们展示了一种基于层状高温超导体中集体本征约瑟夫森动力学的芯片级单片THz引擎。同步的本征约瑟夫森振荡与工程化五边形微腔发生共振耦合，在约0.6–0.8 V的偏置电压下产生跨越470–520 GHz的连续相干THz辐射。通过约瑟夫森电压–频率关系和腔耦合结动力学，发射可电学调谐。角度相关测量和远场模拟进一步揭示了腔介导辐射的方向性特征。光子通量分析确定了电学可访问的低通量工作区间，接近平均每秒探测到一个THz光子的速率，开辟了与未来量子THz技术相关的工作区间。值得注意的是，相隔十余年的测量表明超导器件特性得以长期保持，突显了该平台的稳健性。低电压电控制、可调相干发射、工程化腔电动力学、定向辐射、低光子通量可访问性以及长期稳健性的结合，确立了一种面向集成低温与新兴量子技术的多功能超导THz源架构。"
     },
     {
       "journal": "prx",
@@ -1142,7 +2107,25 @@
       ],
       "abstract": "Symmetries play a central role in quantum many-body physics, yet uncovering them systematically remains challenging. We introduce a bootstrap framework designed to reconstruct the representation theory of hidden finite group symmetries of quantum many-body lattice Hamiltonians, using only a known symmetry subgroup N and spectral correlations between its symmetry sectors. We introduce the cross spectral form factor (xSFF) as a subgroup-resolved spectral diagnostic of hidden symmetry, which we compute via exact diagonalization to seed the bootstrap algorithm. By applying the constraints derived from these data alongside the algebraic conditions of the fusion rules, our bootstrap procedure sharply restricts the set of candidate groups G . Remarkably, without any prior assumptions regarding the full symmetry group G , our method can systematically recover its representation-theoretic data, including the number and dimensions of the irreducible representations, their branching rules with respect to N , the fusion algebra, and the full character table. This framework applies equally well to chaotic and integrable many-body systems and accommodates both unitary and anti-unitary symmetries. Through various examples, we demonstrate that the underlying group G can be uniquely identified. In particular, our bootstrap independently recovers the Z 4 symmetry at the self-dual point of the three-state quantum torus chain, detects signatures of projective representations in the effective Hamiltonian of the driven Bose-Hubbard model, and rediscovers the η -pairing SO(4) symmetry of the one-dimensional Fermi-Hubbard model. Leveraging the universal random-matrix ramp in chaotic systems, we demonstrate the possibility of ramp-only bootstrap alongside an example with hidden commuting symmetries. Furthermore, we establish the xSFF as a diagnostic tool for conserved order parameters in a symmetry-breaking spin-1 chain and introduce an explicit ancilla-assisted measurement circuit to facilitate direct experimental realization. Our framework thus establishes a practical route to identify symmetries directly from dynamical spectral observables.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "9cd86c3053b6614fc915bd57f03ad0e7e15098667dafff2feb5d0d140be2fbf2",
+      "abstract_zh": "对称性在量子多体物理中起着核心作用，但系统地揭示它们仍然具有挑战性。我们引入了一个bootstrap框架，旨在仅利用已知的对称性子群N及其对称扇区之间的谱关联，重建量子多体格点哈密顿量隐藏有限群对称性的表示论。我们引入交叉谱形状因子（xSFF）作为隐藏对称性的子群分辨谱诊断工具，并通过精确对角化计算它以初始化bootstrap算法。通过应用由这些数据导出的约束以及融合规则的代数条件，我们的bootstrap过程 sharply 限制了候选群G的集合。值得注意的是，在没有任何关于完整对称群G的先验假设的情况下，我们的方法能够系统地恢复其表示论数据，包括不可约表示的数量和维数、它们关于N的分支规则、融合代数以及完整特征标表。该框架同样适用于混沌和可积多体系统，并兼顾幺正和反幺正对称性。通过多个例子，我们证明底层群G可以被唯一识别。特别地，我们的bootstrap独立恢复了三态量子环面链自对偶点处的Z 4对称性，检测到驱动Bose-Hubbard模型有效哈密顿量中射影表示的迹象，并重新发现了以一维Fermi-Hubbard模型的η-配对SO(4)对称性。利用混沌系统中普适的随机矩阵斜坡，我们展示了仅斜坡bootstrap的可能性，并给出了一个具有隐藏对易对称性的例子。此外，我们确立了xSFF作为对称破缺自旋-1链中守恒序参量的诊断工具，并引入了一个显式的辅助比特辅助测量电路以促进直接实验实现。因此，我们的框架建立了一条从动力学谱可观测量直接识别对称性的实用途径。"
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/b14p-xpg1",
+      "title": "Bias-tailored Clifford deformations for surface codes",
+      "authors": [
+        "Jaemin Kim and Jeongseok Ha"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/b14p-xpg1",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/pra.xml",
+      "tags": [
+        "量子纠错"
+      ]
     },
     {
       "journal": "pra",
@@ -1180,6 +2163,22 @@
       ]
     },
     {
+      "journal": "prl",
+      "doi": "10.1103/pvcy-pc82",
+      "title": "Almost All Pure Entangled States Enable Unbounded Nonlocality Sharing",
+      "authors": [
+        "Anna Steffinlongo, Nicola D’Alessandro, and Martin J. Renner"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/pvcy-pc82",
+      "status": "published",
+      "date": "2026-12-07",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/prl.xml",
+      "tags": [
+        "量子信息与基础"
+      ]
+    },
+    {
       "journal": "npjqi",
       "doi": "10.1038/s41534-026-01387-9",
       "title": "A quantum algorithm with polylogarithmic depth per Trotter step for the extended Hubbard model",
@@ -1202,7 +2201,9 @@
       ],
       "abstract": "The extended Hubbard model on a two-dimensional lattice captures key physical phenomena, but its simulation remains challenging because long-range interactions give rise to a large number of interaction terms. Here we present Q2FMM, an efficient quantum algorithm for simulating this model within the Trotter product formula. Inspired by the fast multipole method, Q2FMM replaces site-site interactions with interactions between hierarchical coarse-grained boxes across multiple length scales. In addition, the multipole expansions of boxes are reused for their parent boxes, further enhancing the efficiency. To enable this hierarchical reuse coherently, we design a reversible quantum circuit that removes garbage information through uncomputing. The resulting circuit depth for a single Trotter step scales polylogarithmically with system size.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "9fda7b227de394c36eab4a085967d683c4013ac2d5cc149b5b6dee1413d2508d",
+      "abstract_zh": "二维晶格上的扩展哈伯德模型能够刻画关键物理现象，但其模拟仍然具有挑战性，因为长程相互作用会产生大量相互作用项。在此，我们提出Q2FMM，一种在Trotter乘积公式框架内高效模拟该模型的量子算法。受快速多极子方法启发，Q2FMM将格点-格点相互作用替换为跨多个长度尺度的分层粗粒化盒子之间的相互作用。此外，盒子的多极展开会被其父盒子复用，从而进一步提高效率。为使这种分层复用能够相干地进行，我们设计了一种可逆量子线路，通过逆计算消除垃圾信息。所得单个Trotter步的线路深度随系统规模呈多对数级缩放。"
     },
     {
       "journal": "aqt",
@@ -11981,22 +12982,6 @@
       ]
     },
     {
-      "journal": "prb",
-      "doi": "10.1103/qklf-knf7",
-      "title": "Enhancing neural-network variational Monte Carlo through basis transformation",
-      "authors": [
-        "Zhixuan Liu, Dongheng Qian, and Jing Wang"
-      ],
-      "url": "https://journals.aps.org/prb/accepted/48072Ya8Ge51799df6ec33e9476ca6cb7bc08eb47",
-      "status": "accepted",
-      "date": "2026-11-20",
-      "date_kind": "accepted_feed",
-      "evidence": "https://feeds.aps.org/rss/accepted/prb.xml",
-      "tags": [
-        "量子模拟与多体"
-      ]
-    },
-    {
       "journal": "prresearch",
       "doi": "10.1103/wl6l-d3wy",
       "title": "Conversion of optical to mechanical states at the few-photon level",
@@ -13084,24 +14069,6 @@
       "date": "2026-11-19",
       "date_kind": "publication",
       "evidence": "https://api.crossref.org/works/10.1103/v42h-thfw",
-      "tags": [
-        "量子物理"
-      ]
-    },
-    {
-      "journal": "prb",
-      "doi": "10.1103/bk55-xnj5",
-      "title": "Benchmarking the accuracy of superconducting pair-pair correlations within constrained-path quantum Monte Carlo",
-      "authors": [
-        "Jodie Roberts",
-        "Beau A. Thompson",
-        "R. Torsten Clay"
-      ],
-      "url": "https://doi.org/10.1103/bk55-xnj5",
-      "status": "published",
-      "date": "2026-11-19",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1103/bk55-xnj5",
       "tags": [
         "量子物理"
       ]
@@ -14620,34 +15587,6 @@
       "abstract_zh": "量子换能器对量子互连至关重要，能够实现跨不同频域之间的相干信号传输。除了材料和器件方面的进展外，协议设计已成为提升换能性能的有力手段。我们提出了一种变分量子换能（VQT）框架，该框架利用近期量子计算中的变分工具来系统优化协议性能。作为一个变分量子电路，贫瘠高原的存在并不妨碍VQT提供显著优势，因为量子换能所需的问题规模较小，且训练只需进行一次即可配置VQT系统。在该框架内最大化量子信息速率所得到的协议，在所考虑的有限能量范围内，超越了各自类别中的基准方案。对于非自适应协议，VQT超越了基于Gottesman–Kitaev–Preskill方法和纠缠辅助方法的性能包络。在自适应设置下，VQT相较于高斯前馈策略仅提供边际改进，这表明在我们所研究的参数范围内，高斯自适应换能已接近最优。随着量子控制日益趋向通用化，VQT为优化量子换能提供了一条系统化的路径。"
     },
     {
-      "journal": "prb",
-      "doi": "10.1103/w4jq-ncsl",
-      "title": "Valley-polarized quantum anomalous hall effect in alkali metal-doped VI 3 monolayers",
-      "authors": [
-        "Wenlu Zhang",
-        "Xiaoxiao Man",
-        "Yajie Zheng",
-        "Yaling Zhang",
-        "Jie Xu",
-        "Liang Gu",
-        "Yongli Xie",
-        "Xiaoqing Gao",
-        "Xiaoyu Cheng",
-        "Junhua Hou",
-        "Meize Li",
-        "Huisheng Zhang",
-        "Xiaohong Xu"
-      ],
-      "url": "https://doi.org/10.1103/w4jq-ncsl",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1103/w4jq-ncsl",
-      "tags": [
-        "量子物理"
-      ]
-    },
-    {
       "journal": "prapplied",
       "doi": "10.1103/hxdq-dnz8",
       "title": "Universal Hamiltonian control in a planar trimon circuit",
@@ -15211,41 +16150,6 @@
       ]
     },
     {
-      "journal": "prl",
-      "doi": "10.1103/cwyq-qqzt",
-      "title": "Intrinsic disorder in the candidate quantum spin ice Pr 2 Zr 2 O 7",
-      "authors": [
-        "T. J. Hicken",
-        "P. Meadows",
-        "D. Prabhakaran",
-        "A. Szabó",
-        "S. E. Dutton",
-        "C. Castelnovo",
-        "K. Moovendaran",
-        "T. S. Northam de la Fuente",
-        "L. Mangin-Thro",
-        "G. B. G. Stenning",
-        "M. J. Gutmann",
-        "G. Sala",
-        "M. B. Stone",
-        "P. F. Henry",
-        "S. A. Barnett",
-        "D. R. Allan",
-        "D. J. Voneshen",
-        "J. P. Goff"
-      ],
-      "url": "https://doi.org/10.1103/cwyq-qqzt",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1103/cwyq-qqzt",
-      "tags": [
-        "量子物理",
-        "量子模拟与多体",
-        "量子信息与基础"
-      ]
-    },
-    {
       "journal": "prb",
       "doi": "10.1103/qk88-4pjr",
       "title": "Interplay of disorder and interaction in quantum Hall systems: From fractional quantum Hall liquids to Wigner crystals and amorphous solids",
@@ -15297,30 +16201,6 @@
       "evidence": "https://api.crossref.org/works/10.1103/cgcs-nx18",
       "tags": [
         "量子信息与基础"
-      ]
-    },
-    {
-      "journal": "prl",
-      "doi": "10.1103/jblf-8l39",
-      "title": "High-harmonic electrically driven spin resonance by quantum spin torques",
-      "authors": [
-        "Richard Schlitz",
-        "Stepan Kovarik",
-        "Jose Reina-Gálvez",
-        "Aishwarya Vishwakarma",
-        "Dominic Ruckert",
-        "Nicolás Lorente",
-        "Christoph Wolf",
-        "Pietro Gambardella",
-        "Sebastian Stepanow"
-      ],
-      "url": "https://doi.org/10.1103/jblf-8l39",
-      "status": "published",
-      "date": "2026-11-17",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1103/jblf-8l39",
-      "tags": [
-        "量子物理"
       ]
     },
     {
@@ -15744,22 +16624,6 @@
       ]
     },
     {
-      "journal": "pra",
-      "doi": "10.1103/pk8h-hm67",
-      "title": "Plasmon-assisted structured-illumination microscopy in metal-dielectric multilayer structures",
-      "authors": [
-        "Muzzamal I. Shaukat and M. Suhail Zubairy"
-      ],
-      "url": "https://journals.aps.org/pra/accepted/24072N2eGff1bc22593925920176bb35e4810310d",
-      "status": "accepted",
-      "date": "2026-11-17",
-      "date_kind": "accepted_feed",
-      "evidence": "https://feeds.aps.org/rss/accepted/pra.xml",
-      "tags": [
-        "量子信息与基础"
-      ]
-    },
-    {
       "journal": "prl",
       "doi": "10.1103/5jfn-ms77",
       "title": "Optimality of Gaussian entanglement of formation",
@@ -15824,23 +16688,6 @@
       ]
     },
     {
-      "journal": "prb",
-      "doi": "10.1103/g5mk-gv9x",
-      "title": "Majorana bound states in chiral ferromagnet-superconductor heterostructures revisited",
-      "authors": [
-        "A. S. Slobodskoi, S. S. Apostoloff, and I. S. Burmistrov"
-      ],
-      "url": "https://journals.aps.org/prb/accepted/8c072O61F181ab5dd2d66c7549e84e6d1038b19dd",
-      "status": "accepted",
-      "date": "2026-11-17",
-      "date_kind": "accepted_feed",
-      "evidence": "https://feeds.aps.org/rss/accepted/prb.xml",
-      "tags": [
-        "量子纠错",
-        "量子算法"
-      ]
-    },
-    {
       "journal": "prresearch",
       "doi": "10.1103/4cgp-n2kh",
       "title": "Floquet engineering of tight-binding Hamiltonians in momentum-space lattices",
@@ -15886,22 +16733,6 @@
       "evidence": "https://feeds.aps.org/rss/accepted/prl.xml",
       "tags": [
         "量子信息与基础"
-      ]
-    },
-    {
-      "journal": "pra",
-      "doi": "10.1103/b14p-xpg1",
-      "title": "Bias-tailored Clifford deformations for surface codes",
-      "authors": [
-        "Jaemin Kim and Jeongseok Ha"
-      ],
-      "url": "https://journals.aps.org/pra/accepted/cd072DadH0917e0672dc4543503a0b916dd9a3093",
-      "status": "accepted",
-      "date": "2026-11-17",
-      "date_kind": "accepted_feed",
-      "evidence": "https://feeds.aps.org/rss/accepted/pra.xml",
-      "tags": [
-        "量子纠错"
       ]
     },
     {
@@ -16832,22 +17663,6 @@
         "量子算法",
         "量子通信",
         "量子硬件"
-      ]
-    },
-    {
-      "journal": "prb",
-      "doi": "10.1103/6v6t-3p1t",
-      "title": "Nonmagnetic floating phases in frustrated Haldane chains with single-ion anisotropy",
-      "authors": [
-        "Bowy M. La Riviére and Natalia Chepiga"
-      ],
-      "url": "https://journals.aps.org/prb/accepted/6207eYbaEdc2000526d02296db8897d5843f2ae7c",
-      "status": "accepted",
-      "date": "2026-11-16",
-      "date_kind": "accepted_feed",
-      "evidence": "https://feeds.aps.org/rss/accepted/prb.xml",
-      "tags": [
-        "量子模拟与多体"
       ]
     },
     {
@@ -18177,32 +18992,6 @@
       "abstract_zh": "量子机器学习（QML）正在迅速发展，但目前尚不清楚哪些人工智能（AI）能力能从量子方法中受益、支持证据有多强，以及所报告的收益是否足以支持实际量子优势的主张。本 bounded critical survey 引入了量子AI栈（QAIS），这是一个以能力为中心、涵盖十个功能领域的框架，并将其应用于107项实验研究，这些研究最初于2024年至2026年8月6日期间发布，通过arXiv、IEEE Xplore和ACM Digital Library的关键词检索识别，并按照PRISMA 2020进行报告。每项研究均依据七项加权标准进行评估，包括比较公平性、统计实践、可复现性和硬件现实性，并且每项能力在五级成熟度模型中被赋予一个等级。在该语料库中，量子特征学习、量子神经网络、混合量子AI和量子优化拥有最充分确证的证据，其中大部分证据确立的是持平而非优势，且没有任何能力可部署。在公平的经典比较下仍能成立的收益是狭窄且针对具体研究的，包括特定基准上的准确率提升以及在参数效率、鲁棒性、吞吐量和能耗方面的改进。没有任何一项确立实际量子优势，并且零结果或负结果在每一证据质量水平上都有出现。由于评分者间一致性有限，成熟度评定是暂定的。"
     },
     {
-      "journal": "pra",
-      "doi": "10.1103/jhj5-z36x",
-      "title": "Overcoming the high-loss bottlenecks in measurement-device-independent quantum conference key agreement via multiparty advantage distillation",
-      "authors": [
-        "Yu-Dong Li",
-        "Yang Wang",
-        "Yi-Fei Lu",
-        "Hai-Long Zhang",
-        "Xiang Wang",
-        "Xiao-Lei Jiang",
-        "Yan-Yang Zhou",
-        "Chun Zhou",
-        "Hong-Wei Li",
-        "Wan-Su Bao"
-      ],
-      "url": "https://doi.org/10.1103/jhj5-z36x",
-      "status": "published",
-      "date": "2026-11-12",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1103/jhj5-z36x",
-      "tags": [
-        "量子物理",
-        "量子通信"
-      ]
-    },
-    {
       "journal": "nphys",
       "doi": "10.1038/s41567-026-03499-7",
       "title": "Optimal learning of quantum channels in diamond distance",
@@ -18223,25 +19012,6 @@
       "license": "https://creativecommons.org/licenses/by/4.0",
       "abstract_hash": "e198e2a599444b8186c2881cf2d1a60d7b2b27c63628f716ba133f41414877cf",
       "abstract_zh": "量子态的演化可以用量子信道描述。估计未知量子信道的任务称为过程层析，是量子信息理论中的核心问题。一个长期悬而未决的问题是，要达到以钻石距离衡量的指定精度，需要调用未知信道多少次。钻石距离是区分量子过程的标准度量。本文给出了信道层析的查询复杂度。在任意固定常数精度下，这一复杂度对输入和输出空间维数以及信道 Kraus 秩的依赖均达到最优。我们设计了一种算法以建立上界，并证明了在给定精度下学习信道所需的匹配下界。该算法对过程的 Choi 态表示执行最优层析，并表明信道层析可以归约为已有充分研究的纯态层析问题。由于量子态、酉变换和测量都是信道的特例，这一协议为这些任务提供了统一的层析框架。"
-    },
-    {
-      "journal": "pra",
-      "doi": "10.1103/zm8y-5885",
-      "title": "One-sided Krylov criteria for single-rate observable-level quantum error mitigation",
-      "authors": [
-        "Rui-Cheng Guo",
-        "Yanwu Gu",
-        "Dong E. Liu"
-      ],
-      "url": "https://doi.org/10.1103/zm8y-5885",
-      "status": "published",
-      "date": "2026-11-12",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1103/zm8y-5885",
-      "tags": [
-        "量子物理",
-        "量子模拟与多体"
-      ]
     },
     {
       "journal": "pra",
@@ -22228,7 +22998,7 @@
       "doi": "10.1103/54jp-hwdd",
       "title": "Fast, high-fidelity erasure detection of dual-rail qubits with symmetrically coupled readout",
       "authors": [
-        "Jimmy Shih-Chun Hung, Arbel Haim, Mouktik Raha, Gihwan Kim, Ziwen Huang, Ming-Han Chou, Mitch D’Ewart, Erik Davis, Anurag Mishra, Patricio Arrangoiz-Arriola, Amirhossein Khalajhedayati, David Hover, Fernando G. S. L. Brandão, Aashish A. Clerk, Alex Retzker, Harry Levine, and Oskar Painter"
+        "Jimmy Shih-Chun Hung, Arbel Haim, Mouktik Raha, Gihwan Kim, Ziwen Huang, Ming-Han Chou, John Mitchell D’Ewart, Erik Davis, Anurag Mishra, Patricio Arrangoiz-Arriola, Amirhossein Khalajhedayati, David Hover, Fernando G. S. L. Brandão, Aashish A. Clerk, Alex Retzker, Harry Levine, and Oskar Painter"
       ],
       "url": "https://journals.aps.org/prx/accepted/86073K21F551601ed12c07c637123518baa6a606c",
       "status": "accepted",
@@ -22688,22 +23458,6 @@
       "date": "2026-11-04",
       "date_kind": "accepted_feed",
       "evidence": "https://feeds.aps.org/rss/accepted/pra.xml",
-      "tags": [
-        "量子信息与基础"
-      ]
-    },
-    {
-      "journal": "prl",
-      "doi": "10.1103/rt16-kkds",
-      "title": "Complex zeros of the wavefunction",
-      "authors": [
-        "Sacha Cerf, Clara Wassner, Jack Davis, Francesco Arzani, and Ulysse Chabaud"
-      ],
-      "url": "https://journals.aps.org/prl/accepted/00073Yd0X1d2fc06f07f1018e2071d19e695bbf9d",
-      "status": "accepted",
-      "date": "2026-11-04",
-      "date_kind": "accepted_feed",
-      "evidence": "https://feeds.aps.org/rss/accepted/prl.xml",
       "tags": [
         "量子信息与基础"
       ]
@@ -23438,24 +24192,6 @@
       "abstract_zh": "我们提出了一种量子算法，用于模拟光场在弱非均匀介质中的传播。在旁轴近似下，非均匀材料中的波动方程呈现为含时哈密顿量的薛定谔方程形式。这一简化被用于在量子计算机上模拟波动光学动力学。针对短传播距离的光束传播算子，我们采用了一种高效且灵活的块编码方法构建，从而能够模拟各种光学装置。通过模拟一维高斯光束通过有限厚度透镜的传播，并展示了由此产生的球面像差，对该算法进行了展示。"
     },
     {
-      "journal": "prl",
-      "doi": "10.1103/zspr-vyv3",
-      "title": "Quantum electron quasicrystal",
-      "authors": [
-        "Pierre-Antoine Graham",
-        "Filippo Gaggioli",
-        "Liang Fu"
-      ],
-      "url": "https://doi.org/10.1103/zspr-vyv3",
-      "status": "published",
-      "date": "2026-11-02",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1103/zspr-vyv3",
-      "tags": [
-        "量子物理"
-      ]
-    },
-    {
       "journal": "prresearch",
       "doi": "10.1103/4rv2-8jxw",
       "title": "Quantum computing and quantum optics with recoiled free electrons",
@@ -23855,26 +24591,6 @@
       "evidence": "https://api.crossref.org/works/10.1038/s41534-026-01379-9",
       "tags": [
         "量子物理"
-      ]
-    },
-    {
-      "journal": "prresearch",
-      "doi": "10.1103/9mjz-fddy",
-      "title": "Unconditional authentication in quantum key distribution via hybrid entangled physical unclonable functions",
-      "authors": [
-        "Nicolas Laurent-Puig",
-        "Mina Doosti",
-        "Adriano Innocenzi",
-        "Eleni Diamanti"
-      ],
-      "url": "https://doi.org/10.1103/9mjz-fddy",
-      "status": "published",
-      "date": "2026-11-01",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1103/9mjz-fddy",
-      "tags": [
-        "量子通信",
-        "量子算法"
       ]
     },
     {
@@ -27944,22 +28660,6 @@
       "evidence": "https://feeds.aps.org/rss/recent/prxquantum.xml",
       "tags": [
         "量子硬件"
-      ]
-    },
-    {
-      "journal": "prxquantum",
-      "doi": "10.1103/w3wp-9wc5",
-      "title": "Typical entanglement in anyon chains: Page curves beyond Lie group symmetries",
-      "authors": [
-        "Yale Yauk, Lucas Hackl, and Alexander Hahn"
-      ],
-      "url": "https://journals.aps.org/prxquantum/accepted/81073Db3Fcc1e20711ae6086a8f605eab40ffe3a3",
-      "status": "accepted",
-      "date": "2026-10-15",
-      "date_kind": "accepted_feed",
-      "evidence": "https://feeds.aps.org/rss/accepted/prxquantum.xml",
-      "tags": [
-        "量子信息与基础"
       ]
     },
     {
@@ -34547,7 +35247,7 @@
       "source": "pra",
       "kind": "crossref",
       "ok": true,
-      "count": 40
+      "count": 39
     },
     {
       "source": "nature",
@@ -34667,7 +35367,7 @@
       "source": "prb",
       "kind": "crossref",
       "ok": true,
-      "count": 39
+      "count": 40
     },
     {
       "source": "rmp",
@@ -34697,13 +35397,13 @@
       "source": "prl",
       "kind": "accepted",
       "ok": true,
-      "count": 25
+      "count": 24
     },
     {
       "source": "prx",
       "kind": "rss",
       "ok": true,
-      "count": 36
+      "count": 34
     },
     {
       "source": "prx",
@@ -34727,7 +35427,7 @@
       "source": "pra",
       "kind": "rss",
       "ok": true,
-      "count": 61
+      "count": 62
     },
     {
       "source": "pra",
@@ -34739,13 +35439,13 @@
       "source": "nature",
       "kind": "rss",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "source": "nphys",
       "kind": "rss",
       "ok": true,
-      "count": 4
+      "count": 2
     },
     {
       "source": "nphys",
@@ -34793,13 +35493,13 @@
       "source": "prresearch",
       "kind": "rss",
       "ok": true,
-      "count": 30
+      "count": 32
     },
     {
       "source": "prresearch",
       "kind": "accepted",
       "ok": true,
-      "count": 33
+      "count": 32
     },
     {
       "source": "prapplied",
@@ -34811,19 +35511,19 @@
       "source": "prapplied",
       "kind": "accepted",
       "ok": true,
-      "count": 33
+      "count": 31
     },
     {
       "source": "prb",
       "kind": "rss",
       "ok": true,
-      "count": 24
+      "count": 23
     },
     {
       "source": "prb",
       "kind": "accepted",
       "ok": true,
-      "count": 17
+      "count": 24
     },
     {
       "source": "rmp",
