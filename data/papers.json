@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "papers": [
+    {
+      "journal": "aqt",
+      "doi": "10.1002/qute.70567",
+      "title": "Squeezed Light and Coherent Feedback Enhanced Multiparameter Quantum Estimation in a Double‐Cavity Optomechanics: Steady and Dynamical States",
+      "authors": [
+        "Hamza Harraf",
+        "Mohamed Amazioug",
+        "Amjad Sohail",
+        "Mojtaba Mazaheri",
+        "Rachid Ahl Laamara"
+      ],
+      "url": "https://doi.org/10.1002/qute.70567",
+      "status": "published",
+      "date": "2026-12-12",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1002/qute.70567",
+      "tags": [
+        "量子测量"
+      ]
+    },
+    {
+      "journal": "epjqt",
+      "doi": "10.1140/epjqt/s40507-026-00613-9",
+      "title": "Classical verification of graph states",
+      "authors": [
+        "Haibin Wang",
+        "Haohan Gu",
+        "Wenjie Liu"
+      ],
+      "url": "https://doi.org/10.1140/epjqt/s40507-026-00613-9",
+      "status": "published",
+      "date": "2026-12-12",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1140/epjqt/s40507-026-00613-9",
+      "tags": [
+        "量子研究"
+      ]
+    },
     {
       "journal": "pra",
       "doi": "10.1103/6g36-y7d5",
@@ -35,6 +73,22 @@
       "evidence": "https://api.crossref.org/works/10.1103/my6r-28bq",
       "tags": [
         "量子物理"
+      ]
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/817r-g5kt",
+      "title": "Unified physical picture for enantioselective molecular orientation driven by optical and terahertz fields",
+      "authors": [
+        "Lili Bian, Libin Fu, and Long Xu"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/817r-g5kt",
+      "status": "published",
+      "date": "2026-12-11",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/pra.xml",
+      "tags": [
+        "量子模拟与多体"
       ]
     },
     {
@@ -297,6 +351,23 @@
       "abstract_zh": "期望值估计在量子算法中无处不在。哈密顿量的期望值在各种实际应用中至关重要，通常通过在量子计算机上测量大量泡利字符串并进行经典后处理来估计。在量子化学计算中的n量子比特分子哈密顿量的情况下，需要评估O(n^4)个泡利字符串，这要求大量测量才能准确估计。为降低测量成本，我们评估了一种现有想法，即使用两个n量子比特目标态的副本，并在贝尔基中相干测量它们，从而能够同时估计所有n量子比特泡利字符串期望值的绝对值。这些期望值的符号则单独使用传统测量方法或廉价的经典量子化学计算（如单双激发组态相互作用）来确定，从而能够估计整个哈密顿量的期望值。我们对多达12个量子比特的分子哈密顿量的能量估计效率进行了数值研究。结果表明，当目标精度不低于数十毫哈特里时，即使泡利期望值的符号使用传统测量确定，该方法所需的测量次数也少于传统采样方法。尽管数十毫哈特里的目标精度不足以进行精确的量子化学计算，但这里研究的方法可用于哈密顿量期望值的粗略估计，这在变分量子算法的早期阶段以及其他中等精度足够的应用中经常需要。"
     },
     {
+      "journal": "pra",
+      "doi": "10.1103/l8q3-wpl8",
+      "title": "Programmable rapid adiabatic passage laser pulses for ultrafast gates on trapped ions",
+      "authors": [
+        "En-Teng An, Hao-Qing Zhang, Yun-Feng Huang, Chuan-Feng Li, and Jin-Ming Cui"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/l8q3-wpl8",
+      "status": "published",
+      "date": "2026-12-11",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/pra.xml",
+      "tags": [
+        "量子算法",
+        "量子硬件"
+      ]
+    },
+    {
       "journal": "qst",
       "doi": "10.1088/2058-9565/aec3cf",
       "title": "Orthogonal catastrophe in dynamical quantum kernels: spectral scrambling, initial-state ergodicity, and the informative time window",
@@ -424,7 +495,24 @@
       "date_kind": "publication",
       "evidence": "https://api.crossref.org/works/10.1103/l6wy-n3rs",
       "tags": [
-        "量子物理"
+        "量子物理",
+        "量子信息与基础"
+      ]
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/57fy-l4wd",
+      "title": "High-purity orbital-angular-momentum-entangled photons from spontaneous parametric down-conversion with reduced spatial-spectral correlations",
+      "authors": [
+        "F. Crislane V. de Brito, Sylwia M. Kolenderska, and Piotr Kolenderski"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/57fy-l4wd",
+      "status": "published",
+      "date": "2026-12-11",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/pra.xml",
+      "tags": [
+        "量子信息与基础"
       ]
     },
     {
@@ -546,6 +634,22 @@
       "evidence": "https://api.crossref.org/works/10.1103/v4xg-llk6",
       "tags": [
         "量子物理"
+      ]
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/w1ks-wdjp",
+      "title": "Entanglement requirements for coherent enhancement in detectors",
+      "authors": [
+        "Zachary Bogorad and Roni Harnik"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/w1ks-wdjp",
+      "status": "published",
+      "date": "2026-12-11",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/pra.xml",
+      "tags": [
+        "量子信息与基础"
       ]
     },
     {
@@ -691,7 +795,8 @@
       "date_kind": "publication",
       "evidence": "https://api.crossref.org/works/10.1103/3wm1-9knb",
       "tags": [
-        "量子物理"
+        "量子物理",
+        "量子信息与基础"
       ]
     },
     {
@@ -894,6 +999,24 @@
       ]
     },
     {
+      "journal": "pra",
+      "doi": "10.1103/7jkz-56gk",
+      "title": "Reconstruction of the noise correlation spectral density from the cavity emission in a two-qubit system",
+      "authors": [
+        "Nadine Lenke and Guido Burkard"
+      ],
+      "url": "https://journals.aps.org/pra/accepted/af07aN49H961e538c09e19013cd603e564342096b",
+      "status": "accepted",
+      "date": "2026-12-11",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/pra.xml",
+      "tags": [
+        "量子纠错",
+        "量子算法",
+        "量子硬件"
+      ]
+    },
+    {
       "journal": "prb",
       "doi": "10.1103/f5l3-y4h8",
       "title": "Probing topological Floquet states in graphene with ultrafast terahertz scanning tunneling microscopy",
@@ -927,6 +1050,22 @@
       ]
     },
     {
+      "journal": "pra",
+      "doi": "10.1103/fp8y-rdm7",
+      "title": "Interleaved benchmarking with single-qubit references",
+      "authors": [
+        "Ilya A. Simakov, Arina V. Zotova, Tatyana A. Chudakova, Alena S. Kazmina, Artyom M. Polyanskiy, Nikolay N. Abramov, Mikhail A. Tarkhov, Alexander M. Mumlyakov, Igor V. Trofimov, Nikita Yu. Rudenko, Maxim V. Chichkov, Vladimir I. Chichkov, and Grigoriy S. Mazhorin"
+      ],
+      "url": "https://journals.aps.org/pra/accepted/09074Y98Dd425907602a5fb671a0dd29110072bfe",
+      "status": "accepted",
+      "date": "2026-12-11",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/pra.xml",
+      "tags": [
+        "量子硬件"
+      ]
+    },
+    {
       "journal": "prx",
       "doi": "10.1103/hsjd-z3qv",
       "title": "Evidence for a ${ℤ}_{2}$ Dirac spin liquid in the generalized Shastry-Sutherland model",
@@ -940,6 +1079,54 @@
       "evidence": "https://feeds.aps.org/rss/accepted/prx.xml",
       "tags": [
         "量子模拟与多体"
+      ]
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/8m6p-scsl",
+      "title": "Dressed-state master equation for two strongly coupled two-level atoms with long-lived entanglement",
+      "authors": [
+        "Artemisa Villalobos-Ramirez and Juan Mauricio Torres"
+      ],
+      "url": "https://journals.aps.org/pra/accepted/09079N4bI4d15529863350f4ce0ed797aa8268861",
+      "status": "accepted",
+      "date": "2026-12-11",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/pra.xml",
+      "tags": [
+        "量子信息与基础"
+      ]
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/tft7-ysy2",
+      "title": "Direct access to the initial polarization of ${}^{13}C$ nuclei by measuring coherence evolution of a nitrogen-vacancy center spin qubit",
+      "authors": [
+        "Mateusz Kuniej and Katarzyna Roszak"
+      ],
+      "url": "https://journals.aps.org/pra/accepted/a7075A58C0e14500164909f734957b3ad0771b77e",
+      "status": "accepted",
+      "date": "2026-12-11",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/pra.xml",
+      "tags": [
+        "量子硬件"
+      ]
+    },
+    {
+      "journal": "pra",
+      "doi": "10.1103/54g7-p6pp",
+      "title": "Coherence-driven spatially dependent photonic spin Hall effect",
+      "authors": [
+        "Fazal Badshah, Faiza Bibi, Chaoyu Yan, Yanan Zhang, Xiaoqiang Ban, and Rahmatullah"
+      ],
+      "url": "https://journals.aps.org/pra/accepted/26076N11H0f1fa3311a881d65550e851ddd4a0227",
+      "status": "accepted",
+      "date": "2026-12-11",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/pra.xml",
+      "tags": [
+        "量子信息与基础"
       ]
     },
     {
@@ -1193,7 +1380,9 @@
       ],
       "abstract": "The Fokker-Planck equation models rare events across sciences, but direct solution of the PDE is intractable for classical computers due to its high-dimensional nature. Classical stochastic methods circumvent this curse-of-dimensionality and serve as the standard for practicing computational scientists. Quantum algorithms for such non-unitary dynamics often suffer from exponential decay in success probability. We introduce a quantum algorithm that overcomes this bottleneck for estimating reaction rates and dynamical correlation functions more generally. Using a sum-of-squares representation, we develop a Gaussian linear combination of Hamiltonian simulations (Gaussian-LCHS) to represent the non-unitary propagator with O ( t ∥ H ∥ log ( 1 / ϵ ) ) queries to its block encoding. Crucially, we pair this with a novel technique to directly estimate matrix elements without exponential decay. For η pairwise interacting particles discretized with N plane waves per degree of freedom, we estimate reactive flux to error ϵ using O ˜ ( ( η 5 / 2 t β α V + η 3 / 2 t / β N ) / ϵ ) quantum gates, where α V = max r | V ′ ( r ) / r | . We further prove that under comparable worst-case analytical guarantees, the sharpest classical bounds for estimating reaction rates via simulation of the associated overdamped Langevin dynamics scale as O ( t η 2 e Ω ( η ) / ϵ 4 ) , yielding an exponential improvement in η , a quartic speedup in ϵ , and quadratic speedup in the time horizon t . While classical algorithms may outperform these bounds in practice, this work demonstrates a rigorous route toward quantum advantage for high-dimensional dissipative dynamics.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "0208d7f9bdd0c3c68970582cfa015382b1e625f6063c70355468563d4a619d36",
+      "abstract_zh": "Fokker-Planck方程是跨科学领域建模稀有事件的重要工具，但由于其高维特性，直接求解该偏微分方程对经典计算机而言是不可行的。经典随机方法规避了这种维度灾难，成为计算科学家实践中的标准方法。针对此类非幺正动力学的量子算法往往面临成功概率指数衰减的问题。我们提出一种量子算法，克服了这一瓶颈，可用于估计反应速率以及更一般地估计动力学关联函数。利用平方和表示，我们发展了一种高斯线性哈密顿量模拟组合（Gaussian-LCHS），以O(t‖H‖log(1/ϵ))次对其块编码的查询来表示非幺正传播子。关键在于，我们将此与一种直接估计矩阵元而无指数衰减的新技术相结合。对于每个自由度用N个平面波离散化的η个两两相互作用粒子，我们使用O˜((η5/2tβαV+η3/2t/βN)/ϵ)个量子门将反应通量估计到误差ϵ，其中αV=maxr|V′(r)/r|。我们进一步证明，在可比的最坏情况分析保证下，通过模拟相关过阻尼朗之万动力学来估计反应速率的最锐利经典界按O(tη2eΩ(η)/ϵ4)缩放，从而在η上实现指数改进，在ϵ上实现四次加速，在时间跨度t上实现二次加速。尽管经典算法在实践中可能优于这些界，但本工作展示了一条通往高维耗散动力学量子优势的严格路径。"
     },
     {
       "journal": "qst",
@@ -1214,7 +1403,9 @@
       ],
       "abstract": "When sensitive information is encoded in data, it is important to ensure the privacy of information when attempting to learn useful information from the data. There is a natural tradeoff whereby increasing privacy requirements may decrease the utility of a learning protocol. In the quantum setting of differential privacy (DP), such tradeoffs between privacy and utility have so far remained largely unexplored. In this work, we study optimal privacy-utility tradeoffs for both generic and application-specific utility metrics when privacy is quantified by ( ε , δ ) -quantum local DP. In the generic setting, we focus on optimizing fidelity and trace distance between the original state and the privatized state. We show that the depolarizing mechanism achieves the optimal utility for given privacy requirements. We then study the specific application of learning the expectation of an observable with respect to an input state when only given access to privatized states. We derive a lower bound on the number of samples of privatized data required to achieve a fixed accuracy guarantee with high probability. To prove this result, we employ existing lower bounds on private quantum hypothesis testing, thus showcasing the first operational use of them. We also devise private mechanisms that achieve optimal sample complexity with respect to the privacy parameters and accuracy parameters, demonstrating that utility can be significantly improved for specific tasks in contrast to the generic setting. In addition, we show that the number of samples required to privately learn observable expectation values scales as Θ ( ( ε β ) − 2 ) , where ε ∈ ( 0 , 1 ) is the privacy parameter and β is the accuracy tolerance. We conclude by initiating the study of a private version of classical shadows to estimate the expectation of multiple observables privately, which promises useful applications for private learning tasks.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "ee2c8201e00c72ef27835ac895db07b073a434a061745d0b09ee683918283b98",
+      "abstract_zh": "当敏感信息被编码在数据中时，在试图从数据中学习有用信息的同时，确保信息的隐私至关重要。存在一种自然的权衡，即增加隐私要求可能会降低学习协议的效用。在量子差分隐私（DP）的背景下，迄今为止，隐私与效用之间的这种权衡在很大程度上仍未得到探索。在本工作中，我们研究了当隐私由（ε，δ）-量子局部DP量化时，通用和特定应用效用度量的最优隐私-效用权衡。在通用设置中，我们专注于优化原始状态与私有化状态之间的保真度和迹距离。我们证明，对于给定的隐私要求，去极化机制实现了最优效用。然后，我们研究了在仅能访问私有化状态时，关于输入状态学习可观测量的期望这一特定应用。我们推导了以高概率实现固定精度保证所需的私有化数据样本数的下界。为了证明这一结果，我们采用了现有的私有量子假设检验下界，从而展示了它们的首次实际应用。我们还设计了私有机制，这些机制在隐私参数和精度参数方面实现了最优样本复杂度，表明与通用设置相比，特定任务的效用可以显著提高。此外，我们表明，私有学习可观测量期望值所需的样本数按Θ（（εβ）−2）缩放，其中ε∈（0，1）是隐私参数，β是精度容差。最后，我们启动了对经典影子私有版本的研究，以私有方式估计多个可观测量的期望，这为私有学习任务提供了有用的应用前景。"
     },
     {
       "journal": "prb",
@@ -1327,7 +1518,9 @@
       ],
       "abstract": "Algorithms based on nonunitary evolution have attracted much interest for ground-state preparation on quantum computers. One recently proposed method makes use of ancilla qubits and controlled unitary operators to implement weak measurements related to imaginary-time evolution. In this work, we specialize and extend this approach to the setting of combinatorial optimization. We first generalize the algorithm from exact to approximate optimization, taking advantage of several properties unique to classical problems. In particular, we show how to select parameters such that the success probability of each measurement step is lower-bounded away from 1 / 2 . Our approach is general and may be applied to easy-to-prepare initial states as a standalone algorithm, or deployed as a quantum postprocessing stage to enhance the performance of a given (parametrized) quantum circuit. We then show how to adapt our paradigm to the important setting of constrained optimization for different classes of hard problem constraints. For this, we compare and contrast both penalty-based and feasibility-preserving approaches, elucidating a significant advantage of the latter: feasible initial states are guaranteed to remain feasible under our weak-measurement scheme without the need for additional quantum resources. We then propose a more sophisticated variant of our algorithm that adaptively applies additional eigenstate scrambling operators based on the measurement outcomes obtained so far to further improve performance. In particular, we show that mixing operators from the quantum alternating operator ansatz can be imported directly, both for the necessary scrambling operators and for initial-state preparation. For each algorithm, we assess quantum and classical resource trade-offs.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "dc39a81d370131806eec6647db881105f948b9a64aeeecf92ce9984b3650be28",
+      "abstract_zh": "基于非幺正演化的算法在量子计算机上制备基态方面引起了广泛关注。最近提出的一种方法利用辅助量子比特和受控幺正算子来实现与虚时演化相关的弱测量。在本工作中，我们将该方法专门化并扩展至组合优化场景。我们首先将算法从精确优化推广到近似优化，利用经典问题特有的若干性质。特别地，我们展示了如何选择参数，使得每个测量步骤的成功概率下界远离1/2。我们的方法具有通用性，既可作为独立算法应用于易于制备的初始态，也可作为量子后处理阶段来增强给定（参数化）量子电路的性能。接着，我们展示了如何将该范式适配于重要场景——针对不同类别的困难问题约束进行约束优化。为此，我们比较和对比了基于惩罚的方法与保持可行性的方法，阐明了后者的显著优势：在我们的弱测量方案下，可行初始态保证保持可行性，且无需额外的量子资源。然后，我们提出了该算法的一种更复杂的变体，它根据迄今获得的测量结果自适应地应用额外的本征态加扰算子，以进一步提升性能。特别地，我们展示了来自量子交替算子拟设的混合算子可以直接引入，既用于所需的加扰算子，也用于初始态制备。对于每种算法，我们评估了量子与经典资源之间的权衡。"
     },
     {
       "journal": "mqt",
@@ -2502,7 +2695,9 @@
       ],
       "abstract": "We introduce a graphical calculus, consisting of a set of fermionic tensors with tensor-network equations, which can be used to perform various computations in fermionic many-body physics purely diagrammatically. The indices of our tensors primarily correspond to fermionic modes, but also include qubits and fixed odd-parity states. Our graphical calculus extends the ZX calculus for systems involving qubits. We apply the calculus in order to represent various objects, operations, and computations in physics, including fermionic Gaussian states, the partial trace of Majorana modes, purification protocols, the fermionization isometry, and the construction of fermionic codes.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "ca5485260c875923c82ed9c8d08e2974a2e6fa419d99129f1f7db1d09fcad380",
+      "abstract_zh": "我们引入了一种图形演算，它由一组费米张量及张量网络方程组成，可用于纯图解方式执行费米多体物理中的各种计算。我们张量的指标主要对应费米子模式，但也包括量子比特和固定的奇宇称态。我们的图形演算扩展了涉及量子比特系统的ZX演算。我们应用该演算来表示物理学中的各种对象、操作和计算，包括费米高斯态、马约拉纳模式的偏迹、纯化协议、费米化等距以及费米码的构造。"
     },
     {
       "journal": "qst",
@@ -2563,7 +2758,9 @@
       ],
       "abstract": "Greenberger-Horne-Zeilinger (GHZ) states play a central role in quantum computing and communication protocols, as a typical multipartite entanglement resource. This work introduces an efficient enumeration and simulation method for circuits that preserve and distill noisy GHZ states, significantly reducing the simulation complexity of a gate on n qubits, from exponential O ( 2 n ) for standard state-vector methods or O ( n ) for Clifford circuits, to a constant O ( 1 ) for the method presented here. This method has profound implications for the design of quantum networks, where preservation and purification of entanglement with minimal resource overhead is critical. In particular, we demonstrate the use of the new method in an optimization procedure enabled by the fast simulation, that discovers GHZ distillation circuits far outperforming the state of the art. Fine-tuning to arbitrary noise models is possible as well. We also show that the method naturally extends to graph states that are local Clifford equivalent to GHZ states.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "41c843bb9dc1c14f5a9ff8df31b0dccea24879906b3e13ff238b5b7763630bb1",
+      "abstract_zh": "Greenberger-Horne-Zeilinger（GHZ）态作为典型的多体纠缠资源，在量子计算和通信协议中发挥着核心作用。本工作引入了一种针对保持和蒸馏含噪GHZ态的电路的高效枚举与模拟方法，显著降低了n量子比特上门的模拟复杂度，从标准态矢量方法的指数级O(2^n)或Clifford电路的O(n)，降至本文方法所呈现的常数级O(1)。该方法对量子网络的设计具有深远意义，因为在量子网络中，以最小资源开销保持和纯化纠缠至关重要。特别地，我们展示了新方法在由快速模拟所支持的优化过程中的应用，该过程发现了远超现有技术水平的GHZ蒸馏电路。对任意噪声模型的微调同样是可行的。我们还表明，该方法自然扩展到与GHZ态局部Clifford等价的图态。"
     },
     {
       "journal": "prl",
@@ -2586,7 +2783,9 @@
       ],
       "abstract": "We demonstrate that fluctuation-induced bistability is a robust and generic phenomenon in strongly interacting many-body systems with strong light-matter coupling. We identify a common microscopic mechanism based on resonances between photonic transitions and many-body energy scales, unifying the emergence of fluctuation-induced bistability for diverse types of matter, including interacting spins, fermions, and bosons coupled to cavity modes. We develop complementary methods to study both the steady-state properties of fluctuation-induced bistability and its dynamical formation at finite times. In particular, we introduce the dressed-state rate equation approach, which reveals rich metastable dynamics and enables the investigation of its system-size dependence. By comparing its predictions with numerically exact tensor-network simulations, we identify signatures of fluctuation-induced bistability already in small systems on finite timescales. Our results show that fluctuation-induced bistability is not restricted to a specific statistics of the quantum matter and provide a framework for investigating its nonequilibrium dynamics across different cavity-coupled many-body quantum systems.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "21bd7d65e980271c46ba2a213d70e118024692da7296c9dc1ed0f5f4c7763052",
+      "abstract_zh": "我们证明，涨落诱导的双稳态是强相互作用多体系统中一种稳健且普遍的现象，尤其是在具有强光-物质耦合的情况下。我们识别出一种基于光子跃迁与多体能量尺度之间共振的共同微观机制，该机制统一了多种物质类型中涨落诱导双稳态的出现，包括与腔模耦合的相互作用自旋、费米子和玻色子。我们发展了互补方法来研究涨落诱导双稳态的稳态性质及其在有限时间内的动力学形成。特别地，我们引入了缀饰态速率方程方法，该方法揭示了丰富的亚稳态动力学，并使得研究其系统尺寸依赖性成为可能。通过将其预测与数值精确的张量网络模拟进行比较，我们已在有限时间尺度上的小系统中识别出涨落诱导双稳态的特征。我们的结果表明，涨落诱导的双稳态并不局限于量子物质的特定统计性质，并为研究其在不同腔耦合多体量子系统中的非平衡动力学提供了一个框架。"
     },
     {
       "journal": "aqt",
@@ -2662,7 +2861,9 @@
       ],
       "abstract": "Shortcuts to adiabaticity based on next-nearest-neighbor hoppings enable fast single-particle state transfer via topological edge states in Su-Schrieffer-Heeger chains. We show that making these hoppings phase-tunable extends the shortcut to interacting many-particle systems. In the mean-field regime, this yields an exact nonlinear shortcut: one hopping quadrature keeps the state on the instantaneous dark-state trajectory, while the orthogonal quadrature cancels the interaction-induced self-phase modulation. The resulting protocol is nonperturbative in the mean-field interaction strength. When applied to the full Bose-Hubbard dynamics, the mean-field shortcut remains beneficial but saturates below unit fidelity, exposing genuinely many-body corrections beyond the product-state picture. We then optimize the transfer directly in the many-body Hilbert space and find that complex, phase-tunable next-nearest-neighbor hoppings recover near-perfect fidelity. Our results show that hopping phases are not merely a technical refinement, but a key control resource for fast and high-fidelity transport in interacting topological systems.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "9ad0d195aaff4d7c9ddc667c7124c72af41976e8e40c7664639d85e65794cdf1",
+      "abstract_zh": "基于次近邻跃迁的绝热捷径使Su-Schrieffer-Heeger链中通过拓扑边缘态的快速单粒子态转移成为可能。我们表明，使这些跃迁的相位可调可将该捷径推广至相互作用多粒子系统。在平均场区域，这产生了一个精确的非线性捷径：一个跃迁正交分量使态保持在瞬时暗态轨迹上，而正交分量则抵消相互作用引起的自相位调制。所得方案在平均场相互作用强度上是非微扰的。当应用于完整的Bose-Hubbard动力学时，平均场捷径仍然有益，但饱和于单位保真度以下，暴露出超越乘积态图像的真正多体修正。随后我们在多体Hilbert空间中直接优化转移，并发现复数的、相位可调的次近邻跃迁可恢复接近完美的保真度。我们的结果表明，跃迁相位不仅仅是技术上的改进，而是相互作用拓扑系统中快速高保真输运的关键控制资源。"
     },
     {
       "journal": "pra",
@@ -2764,7 +2965,9 @@
       ],
       "abstract": "We introduce several dynamical schemes that take advantage of mid-circuit measurement and nearest-neighbor gates on a lattice with maximum vertex degree three to implement topological codes and perform logic gates between them. We first review examples of Floquet codes and their implementation with nearest-neighbor gates and ancillary qubits. Next, we describe implementations of these Floquet codes that make use of the ancillary qubits to reset all qubits every measurement cycle. We then show how switching the role of data and ancilla qubits allows a pair of Floquet codes to be implemented simultaneously. We describe how to perform a logical Clifford gate to entangle a pair of Floquet codes that are implemented in this way. Finally, we show how switching between the color code and a pair of Floquet codes, via a depth-two circuit followed by mid-circuit measurement, can be used to perform syndrome extraction for the color code.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "01296893f801dcc5b5ae06bb7ca5bbd13393280d88c3e9dd96b32782e5540d7f",
+      "abstract_zh": "我们介绍了若干动力学方案，这些方案利用最大顶点度数为三的晶格上的中途测量和最近邻门，来实现拓扑码并在它们之间执行逻辑门。我们首先回顾Floquet码的示例及其使用最近邻门和辅助量子比特的实现。接着，我们描述了这些Floquet码的实现方式，即利用辅助量子比特在每个测量周期重置所有量子比特。然后，我们展示了如何通过交换数据量子比特和辅助量子比特的角色，使一对Floquet码能够同时实现。我们描述了如何执行一个逻辑Clifford门来纠缠以这种方式实现的一对Floquet码。最后，我们展示了如何通过一个深度为二的电路随后进行中途测量，在颜色码和一对Floquet码之间切换，从而用于颜色码的综合征提取。"
     },
     {
       "journal": "avsqs",
@@ -2786,7 +2989,9 @@
       ],
       "abstract": "The Wigner function is a well-known phase space distribution function with many applications in quantum mechanics. In this article, we consider an open quantum system consisting of a non-relativistic single particle interacting with a general, possibly relativistic environment. For this system, we derive an expression for directly computing the time-dependent Wigner function from its initial values. This result renders time-dependent Wigner functions more applicable without having to make additional approximations that would otherwise be required in order to solve the corresponding equation of motion. As an illustration of our findings, we discuss the example of a non-relativistic single scalar particle interacting via a Yukawa interaction with an environment comprising another type of scalar field that is treated relativistically.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "96cbba98f4fcd7140fd75ca5d94e3a29d8d072d011f8144b3d124a5c493e1759",
+      "abstract_zh": "维格纳函数是一种著名的相空间分布函数，在量子力学中有许多应用。在本文中，我们考虑一个开放量子系统，该系统由一个非相对论性单粒子与一个一般的、可能具有相对论性的环境相互作用组成。对于这个系统，我们推导出一个表达式，可以直接从其初始值计算时间相关的维格纳函数。这一结果使得时间相关的维格纳函数更具适用性，无需做出额外的近似，而这些近似在求解相应的运动方程时本来是必需的。作为我们发现的例证，我们讨论了一个非相对论性单标量粒子通过汤川相互作用与一个由另一种标量场组成的环境相互作用的例子，该环境按相对论性处理。"
     },
     {
       "journal": "prl",
@@ -2860,7 +3065,9 @@
       ],
       "abstract": "We develop analytical and algorithmic techniques that enable efficient simulation of a broad class of noisy stabilizer circuits. We derive closed-form expressions of expectation values for tensor product of Paulis in circuits with non-deterministic Pauli measurements, enabling efficient exact evaluation of Pauli expectation values that avoids explicit density matrix construction and enables direct noise parameter sweeps. We introduce a circuit compression framework that can reduce the per-sample cost of weak simulation in general noisy stabilizer circuits, including deterministic measurements, by separating parameter-independent preprocessing from sampling. Finally, we extend the analytical framework beyond its standard domain to include a small number of deterministic measurements, general rotations, and non-diagonal noise channels. Our results provide a unified framework for both analytical and weak simulation of noisy stabilizer circuits and corresponds to an extension of the noisy stabilizer formalism introduced in \\cite{PhysRevA.107.032424}. Applications range from calculation of the expectation values of entanglement witnesses, determination of reduced states, to energy evaluation.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "95001eb3862eb7f4a4a7e5f6693b8040520690e4d639510915a5581e74d9469d",
+      "abstract_zh": "我们开发了分析和算法技术，使得能够高效模拟一大类含噪稳定子电路。我们推导了在具有非确定性泡利测量的电路中，泡利张量积期望值的闭式表达式，从而能够高效精确地评估泡利期望值，避免显式构造密度矩阵，并支持直接的噪声参数扫描。我们引入了一个电路压缩框架，该框架能够降低一般含噪稳定子电路（包括确定性测量）中弱模拟的每样本成本，方法是将与参数无关的预处理与采样分离。最后，我们将分析框架扩展到其标准领域之外，以包含少量确定性测量、一般旋转和非对角噪声通道。我们的结果为含噪稳定子电路的分析和弱模拟提供了一个统一框架，并对应于对\\cite{PhysRevA.107.032424}中引入的含噪稳定子形式体系的扩展。应用范围从计算纠缠目击者的期望值、确定约化态，到能量评估。"
     },
     {
       "journal": "prb",
@@ -12967,22 +13174,6 @@
     },
     {
       "journal": "pra",
-      "doi": "10.1103/817r-g5kt",
-      "title": "Unified physical picture for enantioselective molecular orientation driven by optical and terahertz fields",
-      "authors": [
-        "Lili Bian, Libin Fu, and Long Xu"
-      ],
-      "url": "https://journals.aps.org/pra/accepted/49072NadE131f92d29d66030c8a6af443f7216178",
-      "status": "accepted",
-      "date": "2026-11-25",
-      "date_kind": "accepted_feed",
-      "evidence": "https://feeds.aps.org/rss/accepted/pra.xml",
-      "tags": [
-        "量子模拟与多体"
-      ]
-    },
-    {
-      "journal": "pra",
       "doi": "10.1103/36wb-fzdp",
       "title": "Rydbergizationlike mechanism in dissociative electron attachment and its consequences for electron-scattering cross sections",
       "authors": [
@@ -20421,23 +20612,6 @@
       "abstract_zh": "当前的微波量子技术需要在毫开尔文温度下以最小附加噪声放大微弱信号。迄今为止，这一严苛要求仅由超导技术满足，例如约瑟夫森参量放大器或动能电感参量放大器。一种根本不同的替代方案可能由微波激射器提供，它是激光器的微波对应物，早在20世纪50年代就被预测可在理想条件下实现量子极限噪声性能。然而，它们对低温运行的依赖在历史上限制了进一步发展。在此，我们展示了首个非超导、接近量子极限的微波激射放大器，在毫开尔文温度下运行，利用金刚石中的氮杂质自旋（P1中心）。通过微波泵浦实现粒子数反转，利用四自旋交叉弛豫机制。我们实现了超过30 dB的最大功率增益、约高于标准量子极限2.55个量子的附加噪声，以及在6.595 GHz下−63 dBm的最大1 dB输出压缩点。在任意取向的强静态磁场中运行的能力可能为半导体自旋量子比特读出、磁共振谱学和暗物质轴子搜索等应用提供一种互补的、非超导的途径。"
     },
     {
-      "journal": "pra",
-      "doi": "10.1103/l8q3-wpl8",
-      "title": "Programmable rapid adiabatic passage laser pulses for ultrafast gates on trapped ions",
-      "authors": [
-        "En-Teng An, Hao-Qing Zhang, Yun-Feng Huang, Chuan-Feng Li, and Jin-Ming Cui"
-      ],
-      "url": "https://journals.aps.org/pra/accepted/39076D83Tc618e03515b6f84d5c020d27a05b2bc3",
-      "status": "accepted",
-      "date": "2026-11-16",
-      "date_kind": "accepted_feed",
-      "evidence": "https://feeds.aps.org/rss/accepted/pra.xml",
-      "tags": [
-        "量子算法",
-        "量子硬件"
-      ]
-    },
-    {
       "journal": "prb",
       "doi": "10.1103/kyvx-dplm",
       "title": "Optically resolved excited state hyperfine structure of a silicon color center in the telecom bands",
@@ -24712,22 +24886,6 @@
       "evidence": "https://feeds.aps.org/rss/accepted/prl.xml",
       "tags": [
         "量子模拟与多体"
-      ]
-    },
-    {
-      "journal": "pra",
-      "doi": "10.1103/57fy-l4wd",
-      "title": "High-purity orbital-angular-momentum-entangled photons from spontaneous parametric downconversion with reduced spatial-spectral correlations",
-      "authors": [
-        "F. Crislane V. de Brito, Piotr Kolenderski, and Sylwia M. Kolenderska"
-      ],
-      "url": "https://journals.aps.org/pra/accepted/a5073N20Dd513d2b875f192636c9d1f34749daf1a",
-      "status": "accepted",
-      "date": "2026-11-06",
-      "date_kind": "accepted_feed",
-      "evidence": "https://feeds.aps.org/rss/accepted/pra.xml",
-      "tags": [
-        "量子信息与基础"
       ]
     },
     {
@@ -36930,277 +37088,6 @@
       "tags": [
         "量子模拟与多体"
       ]
-    },
-    {
-      "journal": "epjqt",
-      "doi": "10.1140/epjqt/s40507-026-00557-0",
-      "title": "Unified framework for efficiently computable quantum circuits",
-      "authors": [
-        "Igor Ermakov",
-        "Oleg Lychkovskiy",
-        "Tim Byrnes"
-      ],
-      "url": "https://doi.org/10.1140/epjqt/s40507-026-00557-0",
-      "status": "published",
-      "date": "2026-08-14",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1140/epjqt/s40507-026-00557-0",
-      "tags": [
-        "量子算法"
-      ]
-    },
-    {
-      "journal": "nphys",
-      "doi": "10.1038/s41567-026-03412-2",
-      "title": "Quantum Hall antidot as a fractional coulombmeter",
-      "authors": [
-        "Mario Di Luca",
-        "Emily Hajigeorgiou",
-        "Zekang Zhou",
-        "Tevž Lotrič",
-        "Tengyan Feng",
-        "Kenji Watanabe",
-        "Takashi Taniguchi",
-        "Steven H. Simon",
-        "Mitali Banerjee"
-      ],
-      "url": "https://doi.org/10.1038/s41567-026-03412-2",
-      "status": "published",
-      "date": "2026-08-14",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1038/s41567-026-03412-2",
-      "tags": [
-        "量子物理"
-      ],
-      "abstract": "The ability to detect the fractionally charged quasiparticles that arise in the fractional quantum Hall regime is of fundamental importance for probing their quantum properties. Although electronic interferometers have successfully probed their statistical properties, interpreting the results is often complicated by bulk–edge interactions. Antidots—tunable hills in the potential landscape in the device—are particularly valuable in this context, as they overcome the geometric limitations of conventional interferometer designs and act as controlled impurities. Here we demonstrate a method for extracting the charge of quasiparticles as they tunnel through an antidot. To accomplish this, we employ a gate-defined bilayer-graphene antidot operating in the Coulomb-dominated regime to study quasiparticle tunnelling in both integer and fractional quantum Hall states and we report direct measurements of fractional charge. Our derived theoretical model indicates that the differences in the measured charges may be attributed to variations in edge re-equilibration arising from a different parity of downstream integer edge modes. The simplicity and tunability of this design open a pathway to extending antidot-based charge measurements to other van der Waals materials and establishing antidots as a broadly applicable platform for studying topological materials.",
-      "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
-    },
-    {
-      "journal": "aplphotonics",
-      "doi": "10.1063/5.0347954",
-      "title": "Phase-correlation-free quantum key distribution source operating at gigahertz rates",
-      "authors": [
-        "S. Kumar",
-        "A. Marcomini",
-        "L. Millet",
-        "T. Taher",
-        "A. Cavalié",
-        "R. Houlmann",
-        "D. Cabrerizo",
-        "G. Boso",
-        "M. Curty",
-        "R. Thew",
-        "B. Korzh"
-      ],
-      "url": "https://doi.org/10.1063/5.0347954",
-      "status": "published",
-      "date": "2026-08-14",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1063/5.0347954",
-      "tags": [
-        "量子通信"
-      ],
-      "abstract": "Phase randomization is essential for the security of practical decoy-state quantum key distribution (QKD) systems. Commonly, implementations rely on laser sources, which are either actively phase-randomized, or gain-switched. However, at high repetition rates, these show correlations, which can ultimately compromise security and performance. We present a 1.25 GHz phase-randomized QKD source based on a super-luminescent light emitting diode (SLED) operating in the C-band as a compact and cost-effective alternative. The source generates ∼100 ps optical pulses with 400 ps pulse-to-pulse separation, compatible with high-speed time-bin encoding. Interferometric measurements demonstrate >99% visibility between adjacent time bins, confirming strong first-order coherence within the same quantum signals, while the spontaneous-emission-driven nature of the SLED drives intrinsic global phase randomization between adjacent signals with a visibility upper bound of the order of 2%. This work establishes a scalable SLED-based platform for high-speed prepare-and-measure QKD systems.",
-      "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "journal": "ncomms",
-      "doi": "10.1038/s41467-026-76631-z",
-      "title": "Integrated polarization-entangled photon source for wavelength-multiplexed quantum networks",
-      "authors": [
-        "Xiaodong Shi",
-        "Yue Li",
-        "Jinyi Du",
-        "Lin Zhou",
-        "Ran Yang",
-        "En Teng Lim",
-        "Sakthi Sanjeev Mohanraj",
-        "Mengyao Zhao",
-        "Xu Chen",
-        "Xiaojie Wang",
-        "Guangxing Wu",
-        "Hao Hao",
-        "Veerendra Dhyani",
-        "Sihao Wang",
-        "Alexander Ling",
-        "Di Zhu"
-      ],
-      "url": "https://doi.org/10.1038/s41467-026-76631-z",
-      "status": "published",
-      "date": "2026-08-14",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1038/s41467-026-76631-z",
-      "tags": [
-        "量子通信"
-      ]
-    },
-    {
-      "journal": "aplphotonics",
-      "doi": "10.1063/5.0336328",
-      "title": "Heterogeneously integrated diamond-on-lithium niobate quantum photonic platform",
-      "authors": [
-        "Sophie W. Ding",
-        "Chang Jin",
-        "Zixi Li",
-        "Nicholas Achuthan",
-        "Kazuhiro Kuruma",
-        "Xinghan Guo",
-        "Brandon Grinkemeyer",
-        "David D. Awschalom",
-        "Nazar Delegan",
-        "F. Joseph Heremans",
-        "Alexander A. High",
-        "Marko Lončar"
-      ],
-      "url": "https://doi.org/10.1063/5.0336328",
-      "status": "published",
-      "date": "2026-08-14",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1063/5.0336328",
-      "tags": [
-        "量子通信",
-        "量子硬件"
-      ],
-      "abstract": "Diamond photonics has enabled efficient interfaces for quantum memories and is predicted to be a critical component of quantum networks. However, scalable network architectures require spatial, temporal, and spectral control of photons, which relies on nonlinear and electro-optic functionalities that diamond alone cannot provide. Here, we demonstrate the heterogeneous integration of a thin-film lithium niobate (TFLN) platform, which has strong chi-2 nonlinearity and electro-optic effects, with thin diamond films. We demonstrate high-Q diamond photonic crystal cavities (Q factors exceeding 5 × 104 at 735 nm) that are lithographically aligned with the TFLN photonic backbone and critically coupled to it. This allows us to realize low-loss diamond-TFLN “escalators” (loss ∼1 dB/coupler) that support efficient light transfer between them. At cryogenic temperatures (5 K), we can collect photons emitted from silicon vacancies embedded within the diamond structure via the TFLN photonic circuit. This approach establishes a scalable route toward integrated photonic circuits for practical quantum networking and other technologies.",
-      "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "journal": "prxquantum",
-      "doi": "10.1103/j8xw-w72c",
-      "title": "Few-Electron Spin Qubits in Quantum Dots Probed Through Nuclear Spin Magnetism",
-      "authors": [
-        "Peter Millington-Hotze, Petr Klenovsky, Harry E. Dyte, George Gillard, Santanu Manna, Saimon F. Covre da Silva, Armando Rastelli, and Evgeny A. Chekhovich"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/j8xw-w72c",
-      "status": "published",
-      "date": "2026-08-14",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/prxquantum.xml",
-      "tags": [
-        "量子硬件"
-      ]
-    },
-    {
-      "journal": "avsqs",
-      "doi": "10.1116/5.0336324",
-      "title": "Electromagnetically induced transparency and population repump readout of Rydberg states of Cs atoms in a J-scheme",
-      "authors": [
-        "Noah Schlossberger",
-        "Christopher L. Holloway",
-        "Erik McKee",
-        "Michael A. Highman",
-        "Nikunjkumar Prajapati"
-      ],
-      "url": "https://doi.org/10.1116/5.0336324",
-      "status": "published",
-      "date": "2026-08-14",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1116/5.0336324",
-      "tags": [
-        "量子硬件"
-      ],
-      "abstract": "Rydberg atom electrometry offers traceable electric field measurements over many decades of radio frequencies in a single device. Miniaturization of these sensors is primarily limited by the requirements of the lasers used. Here, we demonstrate a three-photon sensing scheme using a J-shaped energy level coupling that can be achieved using external cavity diode lasers without the need for a doubling crystal or a tapered amplifier. In the low laser power regime, we demonstrate a full width at half maximum linewidth of 1.3 MHz. We demonstrate that, for radio frequency field electrometry using conventional heterodyne techniques, we can detect a 4.7 GHz at a sensitivity of 27 μV m−1 Hz−1/2, comparable to that of two-photon detection schemes that require the use of a tapered amplifier. We also investigate a modified scheme where the probe laser is locked to a different hyperfine state, thus measuring the two-photon electromagnetically induced transparency in the other two lasers via the change in population of this separate state due to repumping. In this scheme, we find the sensitivity for a 4.7 GHz field to be 39 μV m−1 Hz−1/2 and demonstrate that the amplitude scaling with probe power offers a different saturation profile than the linked J-scheme counterpart.",
-      "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "journal": "mqt",
-      "doi": "10.1088/2633-4356/ae9236",
-      "title": "Developments in superconducting erasure qubits for hardware-efficient quantum error correction",
-      "authors": [
-        "Maria Violaris",
-        "Luciana Henaut",
-        "James Wills",
-        "Gioele Consani",
-        "Jamie Friel",
-        "Brian Vlastakis"
-      ],
-      "url": "https://doi.org/10.1088/2633-4356/ae9236",
-      "status": "published",
-      "date": "2026-08-14",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1088/2633-4356/ae9236",
-      "tags": [
-        "量子纠错",
-        "量子算法",
-        "量子硬件"
-      ],
-      "abstract": "Quantum computers are inherently noisy, and a crucial challenge for achieving large-scale, fault-tolerant quantum computing is to implement quantum error correction (QEC). A promising direction that has made rapid recent progress is to design hardware that has a specific noise profile, leading to a significantly higher threshold for noise with certain quantum error correcting codes. This Perspective focuses on erasure qubits, which enable hardware-efficient QEC, by concatenating an inner code built-in to the hardware with an outer code. We focus on implementations of dual-rail encoded erasure qubits using superconducting qubits, giving an overview of recent developments in theory and simulation, and hardware demonstrators. We also discuss the differences between implementations; near-term applications using quantum error detection; and the open problems for developing this approach towards early fault-tolerant quantum computers.",
-      "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "journal": "sciadv",
-      "doi": "10.1126/sciadv.aec0398",
-      "title": "Cooperative and collective quantum light emission from perovskite superball superstructures",
-      "authors": [
-        "Yue Yu",
-        "Bo Wang",
-        "Minjun Feng",
-        "How Jiunn Ming Kelvin",
-        "Wai-Keong Mok",
-        "Jia Wei Melvin Lim",
-        "Zengshan Xing",
-        "Huajun He",
-        "Leong Chuan Kwek",
-        "Tze Chien Sum"
-      ],
-      "url": "https://doi.org/10.1126/sciadv.aec0398",
-      "status": "published",
-      "date": "2026-08-14",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1126/sciadv.aec0398",
-      "tags": [
-        "量子物理"
-      ]
-    },
-    {
-      "journal": "prxquantum",
-      "doi": "10.1103/kfxl-rv7c",
-      "title": "Constant-Depth Clifford-Hierarchy Gates via Non-Abelian Surface Codes",
-      "authors": [
-        "Alison Warman and Sakura Schäfer-Nameki"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/kfxl-rv7c",
-      "status": "published",
-      "date": "2026-08-14",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/prxquantum.xml",
-      "tags": [
-        "量子纠错",
-        "量子模拟与多体"
-      ]
-    },
-    {
-      "journal": "epjqt",
-      "doi": "10.1140/epjqt/s40507-026-00555-2",
-      "title": "An open-source FPGA control architecture for solid-state spin-photon interfaces",
-      "authors": [
-        "Jae-Pil Park",
-        "Changhoon Park",
-        "Minseok Jeon",
-        "Yong Soo Lee",
-        "Yeeun Choi",
-        "Yong-Gwon Kim",
-        "Nu-Ri Park",
-        "Il-Young Kim",
-        "Seok-Kyun Son",
-        "Chulki Kim",
-        "Seung-Woo Jeon",
-        "Sang-Wook Han",
-        "Dongyeon Daniel Kang"
-      ],
-      "url": "https://doi.org/10.1140/epjqt/s40507-026-00555-2",
-      "status": "published",
-      "date": "2026-08-14",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1140/epjqt/s40507-026-00555-2",
-      "tags": [
-        "量子研究"
-      ]
     }
   ],
   "sources": [
@@ -37376,7 +37263,7 @@
       "source": "prl",
       "kind": "accepted",
       "ok": true,
-      "count": 24
+      "count": 25
     },
     {
       "source": "prx",
@@ -37406,13 +37293,13 @@
       "source": "pra",
       "kind": "rss",
       "ok": true,
-      "count": 60
+      "count": 58
     },
     {
       "source": "pra",
       "kind": "accepted",
       "ok": true,
-      "count": 71
+      "count": 67
     },
     {
       "source": "nature",
@@ -37466,7 +37353,7 @@
       "source": "qst",
       "kind": "rss",
       "ok": true,
-      "count": 11
+      "count": 10
     },
     {
       "source": "prresearch",
@@ -37502,7 +37389,7 @@
       "source": "prb",
       "kind": "accepted",
       "ok": true,
-      "count": 27
+      "count": 26
     },
     {
       "source": "rmp",
