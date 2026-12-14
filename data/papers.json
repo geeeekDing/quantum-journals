@@ -1,6 +1,84 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "papers": [
+    {
+      "journal": "ncomms",
+      "doi": "10.1038/s41467-026-79931-6",
+      "title": "Scalable quantum sensing with robust multiparticle plasmonic systems",
+      "authors": [
+        "Jannatul Ferdous",
+        "Riley B. Dawkins",
+        "Cameron Bachar",
+        "Mingyuan Hong",
+        "Yang Mu",
+        "Khadijatu N. Alhassan",
+        "Chenglong You",
+        "Kevin M. McPeak",
+        "Omar S. Magaña-Loaiza"
+      ],
+      "url": "https://doi.org/10.1038/s41467-026-79931-6",
+      "status": "published",
+      "date": "2026-12-13",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1038/s41467-026-79931-6",
+      "tags": [
+        "量子测量"
+      ]
+    },
+    {
+      "journal": "prresearch",
+      "doi": "10.1103/ddvv-stsd",
+      "title": "Quadratic power enhancement via induced spin correlations in an extended Dicke quantum battery",
+      "authors": [
+        "Harsh Sharma",
+        "Himadri Shekhar Dhar"
+      ],
+      "url": "https://doi.org/10.1103/ddvv-stsd",
+      "status": "published",
+      "date": "2026-12-13",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/ddvv-stsd",
+      "tags": [
+        "量子物理"
+      ]
+    },
+    {
+      "journal": "prresearch",
+      "doi": "10.1103/g1f1-8hhj",
+      "title": "Multipartite device-independent quantum key distribution using W states",
+      "authors": [
+        "Makoto Ishihara",
+        "Wojciech Roga",
+        "Masahiro Takeoka"
+      ],
+      "url": "https://doi.org/10.1103/g1f1-8hhj",
+      "status": "published",
+      "date": "2026-12-13",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/g1f1-8hhj",
+      "tags": [
+        "量子通信"
+      ]
+    },
+    {
+      "journal": "prresearch",
+      "doi": "10.1103/xgpc-7hh9",
+      "title": "Constant-depth quantum imaginary time evolution ansatz using dynamic fan-out circuits",
+      "authors": [
+        "Albert Lund",
+        "Erika Magnusson",
+        "Werner Dobrautz",
+        "Laura García-Álvarez"
+      ],
+      "url": "https://doi.org/10.1103/xgpc-7hh9",
+      "status": "published",
+      "date": "2026-12-13",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1103/xgpc-7hh9",
+      "tags": [
+        "量子物理"
+      ]
+    },
     {
       "journal": "aqt",
       "doi": "10.1002/qute.70567",
@@ -37,6 +115,39 @@
       "evidence": "https://api.crossref.org/works/10.1140/epjqt/s40507-026-00613-9",
       "tags": [
         "量子研究"
+      ]
+    },
+    {
+      "journal": "prresearch",
+      "doi": "10.1103/gp4w-slmy",
+      "title": "Witnesses of non-Gaussian features as lower bounds of stellar rank",
+      "authors": [
+        "Jan Provazník, Šimon Bräuer, Vojtěch Kala, Jaromír Fiurášek, and Petr Marek"
+      ],
+      "url": "https://journals.aps.org/prresearch/accepted/c9073Jc6D061e508725633d5c79226adbed789741",
+      "status": "accepted",
+      "date": "2026-12-12",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/prresearch.xml",
+      "tags": [
+        "量子纠错",
+        "量子算法"
+      ]
+    },
+    {
+      "journal": "prresearch",
+      "doi": "10.1103/ln5x-rxcg",
+      "title": "Bayesian variational method for precision few-body calculations",
+      "authors": [
+        "Shigeyoshi Aoyama"
+      ],
+      "url": "https://journals.aps.org/prresearch/accepted/9507bKc5H6219114e2aa8584c9550a92a3804bcbf",
+      "status": "accepted",
+      "date": "2026-12-12",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/prresearch.xml",
+      "tags": [
+        "量子模拟与多体"
       ]
     },
     {
@@ -4932,7 +5043,9 @@
       ],
       "abstract": "The precise control of light-matter interaction serves as a fundamental cornerstone for diverse quantum technologies, spanning from quantum computing to advanced atom optics. Typical experiments often feature multi-mode fields and require atoms with intricate internal structures to facilitate e.g., multi-photon interactions or cooling. Moreover, the development of high-precision cold-atom sensors necessitates the use of entangled atoms. We thus introduce a rigorous, second-quantized framework for describing multi-Λ-atoms situated within a cavity, encompassing their center-of-mass motion and interaction with a two-mode electromagnetic field. A key feature of our approach resides in the systematic application of a Hamiltonian averaging theory to the atomic field operators, which enables the derivation of a compact and physically insightful effective Hamiltonian governing the system’s time evolution. This effective Hamiltonian not only naturally incorporates the well-known AC-Stark and Bloch-Siegert shifts, notably augmented by contributions from all involved ancillary states, but also distinctly includes effects arising from counter-rotating terms, thereby offering a more complete description than conventional Rotating Wave Approximation (RWA)-based models. A significant finding of our investigation is the emergence of a particle-particle interaction mediated by ancillary states, stemming directly from the inherent combined quantum nature of the coupled electromagnetic field and atomic system. We illustrate the practical implications of our model through a detailed analysis of atomic Raman diffraction, explicitly determining the time evolution for a typical initial state and demonstrating the resulting Rabi oscillations. Furthermore, our theoretical results confirm that both the atomic and optical Hong-Ou-Mandel effect can be observed within this Raman configuration, utilizing a specific two-particle input state, thereby extending the utility of Raman diffraction for quantum interference phenomena while also providing a fully microscopic model of the effect.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "4ab7ca55fd9f7d6081d4a737c612313f77fac154a17917bc635a99f70431735a",
+      "abstract_zh": "光与物质相互作用的精确控制是多种量子技术的根本基石，涵盖从量子计算到先进原子光学等领域。典型实验通常涉及多模场，并需要具有复杂内部结构的原子，以促进例如多光子相互作用或冷却。此外，高精度冷原子传感器的发展需要使用纠缠原子。因此，我们引入了一个严格的二次量子化框架，用于描述位于腔内的多Λ原子，涵盖其质心运动以及与双模电磁场的相互作用。我们方法的一个关键特征在于系统地将哈密顿量平均理论应用于原子场算符，这使得能够推导出支配系统时间演化的紧凑且具有物理洞察力的有效哈密顿量。该有效哈密顿量不仅自然地包含了众所周知的交流斯塔克位移和布洛赫-西格特位移，特别是由所有相关辅助态的贡献所增强，而且明确包含了由反向旋转项引起的影响，从而提供了比基于传统旋转波近似（RWA）的模型更完整的描述。我们研究的一个重要发现是由辅助态介导的粒子-粒子相互作用的出现，这直接源于耦合电磁场和原子系统固有的组合量子特性。我们通过详细分析原子拉曼衍射来说明模型的实际意义，明确确定典型初始状态的时间演化，并展示由此产生的拉比振荡。此外，我们的理论结果证实，在此拉曼配置中，利用特定的双粒子输入态，可以观察到原子和光学香港-欧-曼德尔效应，从而扩展了拉曼衍射在量子干涉现象中的效用，同时提供了该效应的完全微观模型。"
     },
     {
       "journal": "prapplied",
@@ -5975,7 +6088,9 @@
       ],
       "abstract": "Network-level pavement maintenance and rehabilitation (M&R) planning requires coordinating treatment decisions across multiple years under annual budget constraints. Treatment decisions affect pavement conditions in subsequent years, creating temporal dependencies among maintenance actions. This study develops a quantum optimization formulation that incorporates these dependencies and annual budget constraints into a higher-order cost Hamiltonian. By recursively expressing pavement conditions in terms of treatment decisions, the formulation preserves multiyear deterioration effects without auxiliary qubits. One-hot encoding and constraint-preserving circuit operations maintain mutually exclusive treatment assignments. The formulation is implemented using the variational quantum eigensolver (VQE) and quantum approximate optimization algorithm (QAOA). Six benchmark sizes and twelve TxDOT-based scenarios are evaluated against exact mixed-integer programming solutions and classical search heuristics. Across all 18 cases, depth-one QAOA yields higher three-run mean best-sampled feasible condition values than the real-amplitude VQE configuration with differential evolution (RA–DE), while classical simulated annealing recovers the exact optimum in all 54 runs. The largest instance uses a 36-qubit one-hot encoding, with simulation restricted to 531,441 basis states (approximately 19.02 effective qubits). Using 12 qubits of an IBM quantum processor, QAOA samples the optimal maintenance plan in 17 of 1024 shots. For VQE, applying the SUM permutation to measured bitstrings and compiling the local register preparations reduces the hardware CZ count from 171 to 16 while preserving the ideal output distribution. These results demonstrate a quantum-circuit implementation of multiyear pavement M&R optimization and quantify its solution quality and hardware requirements.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "a2696d462daf9a0833d0c537703cbb25d053c604b584f00df1d5bbfe683ce197",
+      "abstract_zh": "路网级路面养护与修复（M&R）规划需要在年度预算约束下协调多个年份的治疗决策。治疗决策会影响后续年份的路面状况，从而在养护行动之间形成时间依赖性。本研究开发了一种量子优化公式，将这些依赖关系和年度预算约束纳入高阶成本哈密顿量中。通过递归地将路面状况表示为治疗决策的函数，该公式无需辅助量子比特即可保留多年劣化效应。独热编码和约束保持电路操作维持互斥的治疗分配。该公式使用变分量子特征求解器（VQE）和量子近似优化算法（QAOA）实现。六个基准规模和十二个基于TxDOT的场景与精确混合整数规划解及经典搜索启发式进行了评估。在所有18个案例中，深度一的QAOA产生的三次运行平均最佳采样可行条件值高于采用差分进化的实振幅VQE配置（RA–DE），而经典模拟退火在所有54次运行中均恢复出精确最优解。最大实例使用36量子比特的独热编码，模拟限制在531,441个基态（约19.02个有效量子比特）。使用IBM量子处理器的12个量子比特，QAOA在1024次采样中的17次采样到最优养护计划。对于VQE，对测量比特串应用SUM置换并编译局部寄存器制备，将硬件CZ计数从171减少到16，同时保持理想输出分布。这些结果展示了多年路面M&R优化的量子电路实现，并量化了其解质量和硬件需求。"
     },
     {
       "journal": "aqt",
@@ -11650,7 +11765,9 @@
       ],
       "abstract": "The Abbe-Rayleigh criterion has long been used to determine the diffraction-limited resolution of optical imaging systems. However, the fundamental limit on spatial resolution is set by quantum physics, enabling super-resolution beyond the diffraction limit. Far-field super-resolution microscopy techniques have advanced significantly in the last few decades, but achieving super-resolution with uncontrolled sources remains challenging. Existing passive super-resolution methods rely on spatial mode decomposition, which requires precise alignment and prior knowledge of the light sources. We explore an alternative passive approach, super-resolution imaging via photon enumeration, which improves imaging systems by replacing a conventional camera with a commercial photon-number-resolving camera. S-RIPE may achieve sub-nanometer accuracy in localizing multiple sources and demonstrates more than tenfold improvement in resolution for fluorescent microscopy. By leveraging photon-number distributions, our method provides a robust, versatile approach to super-resolution imaging, enhancing existing systems without requiring prior knowledge or precise alignment.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "e5d93d112dcc25a4952b26db32d2dfd8feee6fbd855597a1eea95229fdcbbcbd",
+      "abstract_zh": "阿贝-瑞利判据长期以来一直被用于确定光学成像系统的衍射极限分辨率。然而，空间分辨率的根本极限由量子物理学设定，使得超越衍射极限的超分辨率成为可能。过去几十年来，远场超分辨率显微技术取得了显著进展，但在不受控光源条件下实现超分辨率仍然具有挑战性。现有的被动超分辨率方法依赖于空间模式分解，这需要精确对准和光源的先验知识。我们探索了一种替代的被动方法，即通过光子计数实现超分辨率成像，该方法通过用商用光子数分辨相机替换传统相机来改进成像系统。S-RIPE可能在对多个源进行定位时达到亚纳米精度，并在荧光显微术中展示出超过十倍的 resolutions 提升。通过利用光子数分布，我们的方法为超分辨率成像提供了一种稳健、通用的途径，增强了现有系统，而无需先验知识或精确对准。"
     },
     {
       "journal": "ncomms",
@@ -28615,7 +28732,9 @@
       ],
       "abstract": "We develop a non-perturbative treatment of entanglement dynamics in two coupled harmonic oscillators with position-dependent mass (PDM) and arbitrary Hermitian operator ordering. A time-dependent symplectic transformation diagonalizes the coupled Hamiltonian at every instant (verified symplectic and diagonal to machine precision at all sampled t and μ), reducing the dynamics, up to a small non-adiabatic term, to two Ermakov–Pinney equations with closed-form Gaussian solutions. The formalism is validated against two independent methods, truncated Fock-space propagation and direct Heisenberg-picture integration of the linear response matrix, yielding a maximum relative error of 0.339% on the covariance matrix in both cases (mean Heisenberg-picture error 0.113%; the error on the logarithmic negativity itself reaches 3.5% at t = T), which shows that the Gaussian/Lewis–Riesenfeld reduction reproduces the second moments of the full quantum dynamics to within a fraction of a percent. The bilinear coupling μ is shown to be a threshold-free entanglement resource: the logarithmic negativity at t = T rises monotonically from EN = 0 at μ = 0 to EN = 0.158 at μ = 0.55, saturating as the mixing angle approaches, starting from the decoupled regime (μ = 0), but never reaches the maximal 45° hybridization. A microscopic double-well tunneling model, derived from Wannier-state overlap integrals, yields an effective coupling μeff = μ(1 + gCT) that scales with the tunneling coherence CT rather than linearly with CT (the squared coherence), enhancing EN by 72.4% relative to the zero-tunneling baseline at strong tunneling (CT = 0.91). Self-consistent PDM renormalization mildly suppresses entanglement by 7.8% at ε = 0.5, via a 9.8% effective-mass increase, while weak local dissipation, treated with the full Gaussian master equation, reduces the final entanglement only moderately (by 8.6% at κ = 0.2) and the purity by about 1%.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "acb21fc80647d81088b02356d429095fca71fc58903b297f0ac997bbe793e764",
+      "abstract_zh": "我们发展了针对两个具有位置相关质量(PDM)和任意厄米算符排序的耦合谐振子中纠缠动力学的非微扰处理方法。一个含时辛变换在每个瞬间对角化耦合哈密顿量(在所有采样的t和μ处验证为辛且对角到机器精度)，将动力学(除一个小非绝热项外)约化为两个具有闭式高斯解的Ermakov–Pinney方程。该形式体系通过两种独立方法验证，即截断Fock空间传播和线性响应矩阵的直接海森堡图像积分，在两种情况下协方差矩阵上的最大相对误差均为0.339%(海森堡图像平均误差0.113%；在t = T时对数负性本身的误差达到3.5%)，这表明高斯/Lewis–Riesenfeld约化将完整量子动力学的二阶矩重现到百分之一的几分之一以内。双线性耦合μ被证明是无阈值纠缠资源：在t = T时的对数负性从μ = 0时的EN = 0单调上升至μ = 0.55时的EN = 0.158，随着混合角接近而从解耦区域(μ = 0)开始饱和，但从未达到最大45°杂化。一个从Wannier态重叠积分导出的微观双势阱隧穿模型给出有效耦合μeff = μ(1 + gCT)，其随隧穿相干性CT而非线性地随CT(相干性的平方)缩放，在强隧穿(CT = 0.91)下相对于零隧穿基线将EN增强72.4%。自洽PDM重整化在ε = 0.5时通过9.8%的有效质量增加温和地将纠缠抑制7.8%，而用完整高斯主方程处理的弱局域耗散仅适度降低最终纠缠(在κ = 0.2时降低8.6%)，纯度降低约1%。"
     },
     {
       "journal": "prl",
@@ -29908,7 +30027,9 @@
       ],
       "abstract": "Colloidal quantum dots (CQDs) short-wave infrared (SWIR) detectors (1-2 µm) are of great interest for a plethora of applications including autonomous driving, machine vision, night and adverse weather imaging, in view of their low-cost and compatibility to read-out electronics. However, to date, CQDs photodetectors still suffer from high dark current and thereby noise such that their performance remains inferior to epitaxially grown III-V semiconductors. This performance gap originates from the limited passivation of non-polar surfaces existent in large PbS CQDs needed to access the SWIR spectral range. Here we report on a lead-thiolate based chemistry that serves to passivate both polar and non-polar surfaces of PbS CQDs yielding inks with unprecedented optoelectronic quality evidenced by open circuit voltage deficit and dark current activation energies matching those of single crystalline semiconductors. As a result, we demonstrate infrared photodetectors with remarkable thermal resilience, very low dark current density ( ~ 34 nA cm −2 at −1 V) and a specific detectivity D* of ~8×10 12 Jones. The measured D* value is on par with that of commercially available InGaAs photodiodes (PDs).",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "fed3d5629c90ed8b0dae334176c36e59db0d1a96d5331289b1f6240818741ded",
+      "abstract_zh": "胶体量子点（CQDs）短波红外（SWIR）探测器（1-2微米）因其低成本及与读出电子设备的兼容性，在自动驾驶、机器视觉、夜间及恶劣天气成像等众多应用中备受关注。然而，迄今为止，CQDs光电探测器仍受困于高暗电流及由此产生的噪声，导致其性能仍逊色于外延生长的III-V族半导体。这一性能差距源于获取SWIR光谱范围所需的大尺寸PbS CQDs中存在的非极性表面钝化有限。在此，我们报道了一种基于铅硫醇盐的化学方法，该方法用于钝化PbS CQDs的极性和非极性表面，所制得的墨水展现出前所未有的光电质量，其开路电压亏损和暗电流激活能与单晶半导体相匹配。因此，我们展示了具有显著热稳定性、极低暗电流密度（-1V下约34 nA cm^-2）和约8×10^12 Jones的比探测率D*的红外光电探测器。测得的D*值与市售InGaAs光电二极管（PDs）相当。"
     },
     {
       "journal": "qmi",
@@ -29946,7 +30067,9 @@
       ],
       "abstract": "Finding the ground state of geometrically frustrated spin systems is a challenging problem with broad implications. Many hard optimization problems, including NP-complete problems, can be mapped, for instance, to frustrated Ising models, where competing interactions produce rugged, spin-glass-like energy landscapes. The difficulty is particularly pronounced in the weak-field regime, where geometrical frustration dominates, and the spectral gap becomes exponentially small, making it hard to identify the true ground state. In this work, we consider planar frustrated lattices constructed from the triangular motif, the minimal unit of geometrical frustration. We present a graph-based approach that allows for accurate state initialization of a frustrated triangular spin lattice with up to 20 sites while avoiding barren plateaus. To optimize circuit efficiency and trainability, we employ a clustering strategy that organizes qubits into distinct groups based on the maximum cut technique, which divides the lattice into two maximally disconnected subsets. We provide evidence that this Max-Cut-based lattice division offers a robust framework for optimizing circuit design and effectively modeling frustrated systems at polynomial cost. All simulations are performed within the variational quantum eigensolver formalism, the current paradigm for noisy intermediate-scale quantum devices, but can be extended beyond. Our results underscore the potential of hybrid quantum-classical methods in addressing complex optimization problems.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "dee82a47a7d123d7bcfd2088ae513c8d46558f5b78605faf6285a08621cafd90",
+      "abstract_zh": "寻找几何阻挫自旋系统的基态是一个具有广泛影响的挑战性问题。许多困难的优化问题，包括NP完全问题，都可以被映射为阻挫Ising模型，其中相互竞争的作用产生崎岖的、类自旋玻璃的能量景观。这种困难在弱场区域尤为显著，在该区域几何阻挫占主导地位，谱隙呈指数级变小，使得难以识别真正的基态。在本工作中，我们考虑由三角形motif——几何阻挫的最小单元——构造的平面阻挫晶格。我们提出一种基于图的方法，能够对最多20个格点的阻挫三角自旋晶格进行精确的状态初始化，同时避免贫瘠高原。为优化电路效率和可训练性，我们采用一种聚类策略，基于最大割技术将量子比特组织为不同的组，该技术将晶格划分为两个最大不连通的子集。我们提供证据表明，这种基于Max-Cut的晶格划分提供了一个稳健的框架，用于优化电路设计并以多项式代价有效建模阻挫系统。所有模拟均在变分量子本征求解器形式体系内进行，这是当前含噪中等规模量子器件的范式，但可以扩展到其之外。我们的结果凸显了混合量子-经典方法在应对复杂优化问题方面的潜力。"
     },
     {
       "journal": "ncomms",
@@ -29975,7 +30098,9 @@
       ],
       "abstract": "While magnetometers based on nitrogen-vacancy (NV) centers in diamond have emerged as the most important solid-state quantum sensors, ensembles are typically limited to a few percent optical contrast. Here, we demonstrate a laser threshold magnetometry-based NV system that achieves 100% optical contrast in combination with strong output signals up to 50 mW. By integrating the NV centers into a laser cavity, we show magnetic-field-dependent shifts of the laser threshold, allowing the laser system to be entirely switched off with the NV centers’ magnetic resonance. We determine the photon-shot-noise fundamental sensitivity limit to be < 400 fT/ $$\\sqrt{{{\\rm{Hz}}}}$$ Hz for all vector components and demonstrate that it improves super-linearly with contrast. This sensitivity is not achieved at the usual cost of smaller linewidth, i.e., maintains good intrinsic dynamic range. This provides a perspective for highly sensitive magnetometry operated outside magnetically-shielded rooms for applications including magnetoencephalography, magnetic navigation, and magnetic anomaly detection.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "77d77764a9d1fae2f3493c4b7b54a8bb95bd17113f000d9740060cd0893245b8",
+      "abstract_zh": "基于金刚石中氮-空位（NV）中心的磁力计已成为最重要的固态量子传感器，但系综通常受限于几个百分点的光学对比度。在此，我们展示了一种基于激光阈值磁力测量的NV系统，该系统实现了100%的光学对比度，并结合了高达50 mW的强输出信号。通过将NV中心集成到激光腔内，我们展示了激光阈值随磁场变化的位移，使得激光系统能够随NV中心的磁共振而完全关闭。我们确定了所有矢量分量的光子散粒噪声基本灵敏度极限为< 400 fT/ $$\\sqrt{{{\\rm{Hz}}}}$$ Hz，并证明该灵敏度随对比度超线性提高。这种灵敏度并非以通常的较小线宽为代价实现的，即保持了良好的固有动态范围。这为在磁屏蔽室之外运行的高灵敏度磁力测量提供了前景，应用包括脑磁图、磁导航和磁异常检测。"
     },
     {
       "journal": "science",
@@ -30026,7 +30151,9 @@
       ],
       "abstract": "Mean-field Hartree theory is a central tool for reducing many-body dynamics to an effective one-particle evolution. This approximation has been employed when the Hamiltonian governing the many-body dynamics is not Hermitian. Indeed, non-Hermitian Hamiltonians model particle gain/loss or the evolution of open quantum systems between consecutive quantum jumps. Furthermore, the validity of the Hartree approximation for generic non-Hermitian Hamiltonians lies at the basis of a quantum algorithm for nonlinear differential equations. In this work, we show that this approximation can fail.First, we consider the most general bosonic mean-field Hamiltonian with two-body interactions and we prove that, for non-Hermitian Hamiltonian, the Hartree equation does not capture the correct second time derivative of the one-particle marginal state at t = 0 in the thermodynamic limit. Then, we analytically solve a model of N bosonic qubits with a purely anti-Hermitian Hamiltonian, compute the limit for N → ∞ of the one-particle marginal state and show that it does not agree with the solution of the non-Hermitian Hartree equation. We further show that there exists an initial condition such that the exact one-particle marginal state undergoes a finite-time transition to a mixed state, a phenomenon that is completely absent in the case of Hermitian Hamiltonians. Finally, we simulate a non-Hermitian Hamiltonian with real spectrum and show that, also in this case, there are initial conditions for which the Hartree equation does not reproduce the correct one-particle marginal state in the limit N → ∞ .Our findings challenge the validity of the mean-field Hartree approximation for non-Hermitian Hamiltonians, and call for additional conditions for the validity of the mean-field regime to model the dynamics of particle gain and loss and the open-system dynamics in bosonic many-body systems.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "f7c0ba62f6b50947e2a834953b7d967ccd0971b74f513ed43f2882a3eb14430c",
+      "abstract_zh": "平均场Hartree理论是将多体动力学约化为有效单粒子演化的核心工具。当支配多体动力学的哈密顿量非厄米时，这一近似已被采用。事实上，非厄米哈密顿量可模拟粒子增益/损耗，或开放量子系统在连续量子跃迁之间的演化。此外，对一般非厄米哈密顿量而言，Hartree近似的有效性正是非线性微分方程量子算法的基础。在本工作中，我们证明这一近似可能失效。首先，我们考虑具有两体相互作用的最一般玻色子平均场哈密顿量，并证明对于非厄米哈密顿量，Hartree方程在热力学极限下不能刻画t = 0时单粒子边缘态正确的二阶时间导数。然后，我们解析求解一个具有纯反厄米哈密顿量的N个玻色子量子比特模型，计算单粒子边缘态在N → ∞时的极限，并证明它与非厄米Hartree方程的解不一致。我们进一步证明存在一个初始条件，使得精确的单粒子边缘态在有限时间内转变为混合态，这一现象在厄米哈密顿量的情形中完全不存在。最后，我们模拟一个具有实谱的非厄米哈密顿量，并证明在这种情况下同样存在初始条件，使得Hartree方程在N → ∞极限下不能重现正确的单粒子边缘态。我们的发现对非厄米哈密顿量的平均场Hartree近似的有效性提出挑战，并呼吁为平均场区域的有效性补充额外条件，以模拟玻色子多体系统中的粒子增益与损耗动力学以及开放系统动力学。"
     },
     {
       "journal": "ncomms",
@@ -30061,7 +30188,9 @@
       ],
       "abstract": "Transitioning quantum computing from laboratory physical demonstrations to practical, utility-scale processing requires bridging a multi-order-of-magnitude gap between physical gate fidelities and algorithmic error thresholds. While fault-tolerant quantum computing relies on quantum error correction to span this divide, traditional evaluation metrics focused on isolated physical components fail to reflect real-world execution capacity. In this Perspective, we analyze the physical and microarchitectural bottlenecks governing scalable quantum compute engines: the spatial footprint trade-offs between code encoding efficiency and hardware routing, the temporal latencies of closed-loop decoding under strict cryogenic thermal budgets, and the structural performance asymmetries of modular multi-chip networks. We argue that overcoming these multi-faceted scalability barriers demands moving beyond single-layer hardware optimizations toward a holistic full-stack co-design paradigm—jointly tailoring error-correcting code topologies, control microarchitectures, and interconnect networks to unlock sustainable logical throughput.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "9c343c0c659ddc7a6bab298ea6a05266d42e1b00fd82a96d174326756f10cef2",
+      "abstract_zh": "将量子计算从实验室物理演示转变为实用的、 utility规模的 processing，需要弥合物理门保真度与算法错误阈值之间多达数个数量级的差距。虽然容错量子计算依赖量子纠错来跨越这一鸿沟，但聚焦于孤立物理组件的传统评估指标无法反映真实世界的执行能力。在本 Perspective 中，我们分析了支配可扩展量子计算引擎的物理与微架构瓶颈：编码编码效率与硬件路由之间的空间占用权衡、严格低温热预算下闭环解码的时间延迟，以及模块化多芯片网络的结构性能不对称性。我们认为，克服这些多方面的可扩展性障碍，要求超越单层硬件优化，转向整体全栈协同设计范式——共同定制纠错码拓扑、控制微架构和互连网络，以释放可持续的逻辑吞吐量。"
     },
     {
       "journal": "prxquantum",
@@ -30082,7 +30211,9 @@
       ],
       "abstract": "Scalable characterization of quantum processors is crucial for mitigating noise and imperfections. While randomized measurement protocols enable efficient access to local observables, inferring a globally consistent description of multi-qubit processes remains challenging. Here we introduce a local-to-global reconstruction framework for one-dimensional multi-qubit states and channels. The method is efficient provided that correlations, as quantified by the conditional mutual information, decay exponentially. In particular, we prove that under this assumption, the required number of samples scales polynomially with the system size and the inverse of the desired global reconstruction error, which we quantify by the trace-norm distance between the true and the reconstructed Choi states. Our approach is based on combining local shadow tomography with locally optimal recovery maps obtained by convex optimization. We supplement these rigorous guarantees by studying the performance of the protocol numerically for a system evolving under a local Lindbladian and a noisy, shallow circuit. By employing a tensor network representation, we reconstruct channels acting on up to 50 qubits and accurately recover global diagnostics such as the process fidelity, the Choi state purity, and Pauli-weight-resolved process matrix elements. Our work thus extends the powerful toolbox of local shadow tomography to scalable channel characterization with access to global properties.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "c8f2fa0b5a43182308f41b247031daaa086a9ec3a22660ccac6516524eb88e15",
+      "abstract_zh": "量子处理器的可扩展表征对于减轻噪声和不完美至关重要。尽管随机测量协议能够高效访问局部可观测量，但推断多量子比特过程的全局一致描述仍然具有挑战性。在此，我们引入了一个针对一维多量子比特态和信道的局部到全局重建框架。只要以条件互信息量化的相关性呈指数衰减，该方法就是高效的。特别地，我们证明了在此假设下，所需样本数量随系统规模及所需全局重建误差的倒数（我们通过真实与重建Choi态之间的迹范数距离来量化该误差）呈多项式缩放。我们的方法基于将局部影子层析成像与通过凸优化获得的局部最优恢复映射相结合。我们通过数值研究该协议在局部Lindbladian演化系统及含噪浅层电路中的性能，以补充这些严格保证。通过采用张量网络表示，我们重建了作用于多达50个量子比特的信道，并准确恢复了全局诊断量，如过程保真度、Choi态纯度和泡利权重分辨的过程矩阵元素。因此，我们的工作将局部影子层析成像的强大工具箱扩展到了可扩展的信道表征，并能够访问全局属性。"
     },
     {
       "journal": "ncomms",
@@ -37106,8 +37237,7 @@
     {
       "source": "prxquantum",
       "kind": "crossref",
-      "ok": true,
-      "count": 40
+      "ok": false
     },
     {
       "source": "pra",
@@ -37239,13 +37369,13 @@
       "source": "rmp",
       "kind": "crossref",
       "ok": true,
-      "count": 39
+      "count": 38
     },
     {
       "source": "natcompsci",
       "kind": "crossref",
       "ok": true,
-      "count": 39
+      "count": 38
     },
     {
       "source": "aplphotonics",
@@ -37323,7 +37453,7 @@
       "source": "ncomms",
       "kind": "rss",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "source": "ncomms",
@@ -37365,7 +37495,7 @@
       "source": "prresearch",
       "kind": "accepted",
       "ok": true,
-      "count": 32
+      "count": 34
     },
     {
       "source": "prapplied",
@@ -37389,7 +37519,7 @@
       "source": "prb",
       "kind": "accepted",
       "ok": true,
-      "count": 26
+      "count": 27
     },
     {
       "source": "rmp",
