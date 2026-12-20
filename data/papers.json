@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "papers": [
     {
       "journal": "acm-tqc",
@@ -34936,7 +34936,9 @@
       ],
       "abstract": "We consider the problem of testing and learning from data in the presence of resource constraints, such as limited memory or weak data access, which place limitations on the efficiency and feasibility of testing or learning. In particular, we ask the following question: Could a resource-constrained learner/tester use interaction with a resource-unconstrained but untrusted party to solve a learning or testing problem more efficiently than they could without such an interaction? In this work, we answer this question both abstractly and for concrete problems, in two complementary ways: For a wide variety of scenarios, we prove that a resource-constrained learner cannot gain any advantage through classical interaction with an untrusted prover. As a special case, we show that for the vast majority of testing and learning problems in which quantum memory is a meaningful resource, a memory-constrained quantum algorithm cannot overcome its limitations via classical communication with a memory-unconstrained quantum prover. In contrast, when quantum communication is allowed, we construct a variety of interactive proof protocols, for specific learning and testing problems, which allow memory-constrained quantum verifiers to gain significant advantages through delegation to untrusted provers. These results highlight both the limitations and potential of delegating learning and testing problems to resource-rich but untrusted third parties.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "5e33759fb7b3ccccc654471fe7737051e3f4ce8af3714432759a3566d8b1dc3b",
+      "abstract_zh": "我们考虑在资源受限的情况下从数据中进行测试和学习的问题，例如有限的内存或较弱的数据访问能力，这些限制会影响测试或学习的效率和可行性。特别地，我们提出以下问题：一个资源受限的学习者/测试者能否通过与一个资源不受限但不可信的参与方进行交互，比没有这种交互时更高效地解决学习或测试问题？在本工作中，我们从两个互补的方面回答这个问题，既包括抽象层面也包括具体问题：对于各种广泛的场景，我们证明资源受限的学习者无法通过与非可信证明方的经典交互获得任何优势。作为一个特例，我们表明对于量子内存是一种有意义资源的绝大多数测试和学习问题，内存受限的量子算法无法通过与内存不受限的量子证明方的经典通信来克服其局限性。相反，当允许量子通信时，我们针对特定的学习和测试问题构造了多种交互式证明协议，使内存受限的量子验证者能够通过委托给不可信的证明方获得显著优势。这些结果既凸显了将学习和测试问题委托给资源丰富但不可信的第三方的局限性，也凸显了其潜力。"
     },
     {
       "journal": "prapplied",
@@ -34994,7 +34996,9 @@
       ],
       "abstract": "Erasing memory is a fundamental operational task in quantum information processing, governed by Landauer's principle, which links information loss to thermodynamic work. We introduce and analyze , where correlations with a remote system reduce the energetic cost of resetting a memory. We identify of erasure as the central operational requirement: Only a designated party should be able to achieve the minimal cost, whereas any adversary must fail. In the device-dependent regime, we show that entanglement of formation exactly characterizes exclusivity, establishing entanglement as the decisive thermodynamic resource. Moving to a one-sided device-independent scenario, in which only the memory holder's device is trusted, we develop an operational erasure protocol based on random dephasing and conditional operations. Finally, in a fully device-independent setting, we show how Bell nonlocality and self-testing translate observed violations into lower bounds on any adversary's erasure capability, yielding a device-independent notion of exclusive thermodynamic control. Taken together, these results elevate quantum erasure from a thermodynamic constraint to an operational primitive: The erasure work cost quantifies secure, exclusive control over quantum memory, ensuring that an unauthorized agent cannot fully erase information under a bounded work budget.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "e86dc648ce55990c8e28b7123d0edf57b326ef400ccf5c467ead39b87677069d",
+      "abstract_zh": "擦除记忆是量子信息处理中的一项基本操作任务，受兰道尔原理支配，该原理将信息损失与热力学功联系起来。我们引入并分析了  ，其中与远程系统的关联降低了重置记忆的能量成本。我们将擦除的  确定为核心操作要求：只有指定的一方应能够实现最小成本，而任何对手都必须失败。在依赖设备的机制中，我们表明形成纠缠恰好表征了排他性，从而确立纠缠为决定性的热力学资源。转向单边设备无关场景，其中仅记忆持有者的设备被信任，我们开发了一种基于随机退相位和条件操作的操作性擦除协议。最后，在完全设备无关的设置中，我们展示了贝尔非定域性和自测试如何将观测到的违反转化为对任何对手擦除能力的下界，从而产生排他性热力学控制的设备无关概念。综上所述，这些结果将量子擦除从热力学约束提升为一种操作原语：擦除功成本量化了对量子记忆的安全、排他性控制，确保未经授权的代理在有界功预算下无法完全擦除信息。"
     },
     {
       "journal": "prxquantum",
@@ -35023,7 +35027,9 @@
       ],
       "abstract": "Achieving quantum state transfer in passive ways can become a powerful asset for scalable quantum networks. Here, we demonstrate how giant atoms coupled to 1D waveguides provide a platform for such a passive, deterministic transfer. Specifically, we show that when the giant atom’s extent is comparable to the width of the emitted wave packet, this wave packet can be designed to be time-reversal-symmetric by engineering the positions and strengths of atom-waveguide coupling points. We first derive general analytical conditions under which arbitrary qubit decays can be mapped to wave-vector-dependent couplings that guarantee perfect state transfer in the continuum limit of infinitely many coupling points. Then, for experimentally relevant configurations with a finite number of coupling points, we optimize the coupling positions and values. We demonstrate that the transfer fidelity can be boosted well beyond the value for a single coupling point (54%), reaching 87% with only two coupling points and exceeding 99% with ten or more. We further analyze the robustness of the protocol against disorder in the coupling points as well as frequency variations of the qubits and extend the formalism to environments with nonlinear dispersion, showing that dispersion-induced distortions can be fully compensated by judiciously chosen setups. Our results establish giant atoms as a powerful platform for realizing high-fidelity quantum state transfer and demonstrate how time-dependent control can be instead encoded into the device design.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "6101230368ed69ca7094cd1194f9b7b66e52ad25b61c97ef219eb36407b4958f",
+      "abstract_zh": "以被动方式实现量子态转移可以成为可扩展量子网络的有力支撑。在此，我们展示与一维波导耦合的巨原子如何为这种被动、确定性的转移提供平台。具体而言，我们表明，当巨原子的尺度与发射波包的宽度相当时，通过设计原子-波导耦合点的位置和强度，可以使该波包具有时间反演对称性。我们首先推导出一般解析条件，在这些条件下，任意量子比特的衰减可以映射为依赖于波矢的耦合，从而在无穷多个耦合点的连续极限下保证完美的态转移。然后，针对具有有限数量耦合点的实验相关配置，我们优化耦合位置和耦合值。我们证明，转移保真度可以远超单个耦合点的值（54%），仅用两个耦合点即可达到87%，用十个或更多耦合点则可超过99%。我们进一步分析了该协议对耦合点无序以及量子比特频率变化的鲁棒性，并将该形式体系推广到具有非线性色散的环境，表明色散引起的畸变可以通过精心选择的设置得到完全补偿。我们的结果确立了巨原子作为实现高保真度量子态转移的强大平台，并展示了如何将时间依赖的控制转而编码到器件设计中。"
     },
     {
       "journal": "prapplied",
@@ -35066,7 +35072,9 @@
       ],
       "abstract": "We study the error-correction properties of multi-mode Fock-state codes under amplitude-damping (AD) noise, focusing on the asymptotic regime in which the total excitation of the code states grows without limit and the number of photon losses induced by the noise scales linearly with it. In this setting, existing code families, which correct only sublinearly many photon losses, do not protect against amplitude-damping (AD) noise with a constant loss parameter. As our main result, we address this gap by constructing asymptotically good Fock-state codes relying on random classical codes in the discrete simplex. Unlike many standard constructions of random quantum codes, our construction introduces randomness through the underlying classical indexing structure. Randomization also enables another desirable feature: bounded per-mode occupancy, which limits the number of photons in any individual mode and thereby increases the coherence lifetime of the code states. Finally, via a relation between Fock-state codes and permutation-invariant codes, our results also yield asymptotically good families of qudit permutation-invariant codes as well as codes in monolithic nuclear state spaces.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "8a36c32db8b5002e74375964e7eba016b61eeb8d90ca7d85ea06c5f46f9f9342",
+      "abstract_zh": "我们研究了多模Fock态码在振幅阻尼（AD）噪声下的纠错特性，重点关注码态总激发数无限制增长且噪声引起的光子损失数与总激发数呈线性关系的渐近区域。在此设定下，现有仅能纠正亚线性数量光子损失的码族无法在具有恒定损失参数的振幅阻尼（AD）噪声下提供保护。作为主要结果，我们通过基于离散单纯形中随机经典码构造渐近良好的Fock态码来填补这一空白。与许多随机量子码的标准构造不同，我们的构造通过底层经典索引结构引入随机性。随机化还带来了另一个理想特性：有界的每模占据数，这限制了任何单个模式中的光子数，从而提高了码态的相干寿命。最后，通过Fock态码与置换不变码之间的关系，我们的结果还产生了渐近良好的量子比特置换不变码族以及单体核态空间中的码。"
     },
     {
       "journal": "prapplied",
@@ -35093,7 +35101,9 @@
       ],
       "abstract": "We report an rf parametric amplifier that exploits the gate-tunable quantum capacitance of a semiconductor two-dimensional electron gas at cryogenic temperatures. The prototype amplifier exhibits a gain approximately 30 dB up to an input power of − 66 dBm and a noise temperature T N ∼ 2 K at approximately 370 MHz while dissipating approximately a microwatt of power. Operable at tesla-scale magnetic fields and temperatures ranging from millikelvin to a few kelvin, the quantum capacitance parametric amplifier may find utility in the readout circuit of spin qubits. Here, a quantum dot system is used to verify amplifier performance, improving the signal-to-noise ratio of the readout by approximately 9 dB.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "504956a6224d217c5491236508c9b8fa02474dca2ec1468ae2ae9178f3cb44fb",
+      "abstract_zh": "我们报道了一种射频参量放大器，该放大器利用了低温下半导体二维电子气的栅极可调量子电容。原型放大器在输入功率高达−66 dBm时展现出约30 dB的增益，在约370 MHz频率下噪声温度T_N约为2 K，同时耗散约一微瓦的功率。该量子电容参量放大器可在特斯拉级磁场及从毫开尔文到几开尔文的温度范围内工作，可能在自旋量子比特的读出电路中找到应用。在此，使用量子点系统验证了放大器性能，将读出的信噪比提高了约9 dB。"
     },
     {
       "journal": "prapplied",
@@ -35178,7 +35188,9 @@
       ],
       "abstract": "We study quantum enhancement of sensitivity using squeezed light in a multiparameter quantum sensor, the hybrid dc and rf optically pumped magnetometer (hOPM) [M. Lipka , Multiparameter quantum sensing and magnetic communication with a hybrid dc and rf optically pumped magnetometer, , 034054 (2024)]. Using a single spin ensemble, the hOPM acquires both the dc field strength (scalar magnetometry) and resonantly detects one quadrature of the ac magnetic field at a chosen frequency (rf magnetometry). In contrast to the Bell-Bloom scalar magnetometer [C. Troullinou , Squeezed-light enhancement and backaction evasion in a high sensitivity optically pumped magnetometer, , 193601 (2021)], the backaction evasion in the hOPM is incomplete, leading to a nontrivial interplay of the three quantum noise sources in this system: photon shot noise, spin projection noise, and measurement backaction noise. We observe these interactions using squeezed light as a tool to control the distribution of optical quantum noise between S 2 and S 3 polarization Stokes components, and the resulting effect on readout quantum noise and measurement backaction. These results demonstrate quantum-enhanced sensitivity in a continuously operating multiparameter sensor and reveal fundamental trade-offs between sensitivity, backaction, and bandwidth.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "bc8c9406b81ac20d2119c363cecb42b6dbafd4cf39068d5934f94c199005a8fc",
+      "abstract_zh": "我们研究了利用压缩光在多参数量子传感器——混合直流和射频光泵磁力仪（hOPM）[M. Lipka，多参数量子传感与混合直流和射频光泵磁力仪的磁通信，，034054（2024）]中提高灵敏度的量子增强。利用单个自旋系综，hOPM获取直流场强（标量磁力测量），并在选定频率下共振检测交流磁场的一个正交分量（射频磁力测量）。与Bell-Bloom标量磁力仪[C. Troullinou，高灵敏度光泵磁力仪中的压缩光增强与反作用规避，，193601（2021）]相比，hOPM中的反作用规避是不完全的，导致系统中三个量子噪声源之间产生非平凡的相互作用：光子散粒噪声、自旋投影噪声和测量反作用噪声。我们利用压缩光作为工具控制光学量子噪声在S 2和S 3偏振斯托克斯分量之间的分布，并观察这些相互作用以及由此对读出量子噪声和测量反作用产生的影响。这些结果展示了连续运行的多参数传感器中的量子增强灵敏度，并揭示了灵敏度、反作用和带宽之间的基本权衡。"
     },
     {
       "journal": "prxquantum",
@@ -35255,7 +35267,9 @@
       ],
       "abstract": "Short-wave infrared (SWIR) emitters underpin applications in communication, imaging and sensing, yet efficient, scalable devices remain limited. Colloidal InAs quantum dots (InAs CQDs) offer a compelling, cost-effective alternative to conventional epitaxial SWIR light-emitting diodes (LEDs). However, developing heavy-metal-free InAs CQDs for emission beyond 1400 nm is hindered by lattice mismatch during core/shell growth, which degrades photoluminescence quantum yield (PLQY). Furthermore, integrating CQDs into LEDs often introduces severe interfacial quenching and intrinsic charge imbalances. Here we report a highly efficient heavy-metal-free SWIR LED operating at 1525 nm, enabled by tailored injection strategies and oxidation-induced interfacial engineering. Optimized high-temperature ZnCl₂ treatment and continuous precursor injection improve shell nucleation and growth, while controlled interfacial oxidation is associated with reduced shell-thickness-dependent strain signatures and improved PLQY retention during shell thickening. Together, these strategies yield measured PLQYs exceeding 55% for emission beyond 1400 nm. Moreover, we demonstrate that incorporating a semiconducting InAs CQD interlayer effectively suppresses interfacial quenching and regulates electron over-injection. Combined with a doped hole-transport layer to reduce series resistance, our optimized devices achieve a maximum external quantum efficiency of 3.5% and a record radiance of ~17 W sr −1 m −2 , alongside a T50 operational lifetime of 16 h. Our findings suggest that integrating mechanism-driven shell growth with rational device engineering offers a strategy to overcome current bottlenecks in colloidal emitters, facilitating the transition toward short-wave infrared applications.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "081f7476586522f346ff0bce71be49b53185a9bf54ffd27412b23a2efa35332c",
+      "abstract_zh": "短波红外（SWIR）发射器支撑着通信、成像和传感领域的应用，然而高效、可扩展的器件仍然有限。胶体InAs量子点（InAs CQDs）为传统外延SWIR发光二极管（LEDs）提供了一种引人注目且具有成本效益的替代方案。然而，开发用于1400 nm以上发射的无重金属InAs CQDs受到核/壳生长过程中晶格失配的阻碍，这降低了光致发光量子产率（PLQY）。此外，将CQDs集成到LEDs中通常会引入严重的界面猝灭和本征电荷失衡。在此，我们报道了一种工作在1525 nm的高效无重金属SWIR LED，其通过定制注入策略和氧化诱导的界面工程实现。优化的高温ZnCl₂处理和连续前驱体注入改善了壳层成核与生长，而受控的界面氧化与壳层厚度依赖性应变特征的减少以及壳层增厚过程中PLQY保持率的提高相关。这些策略共同实现了1400 nm以上发射的实测PLQY超过55%。此外，我们证明引入半导体InAs CQD中间层可有效抑制界面猝灭并调节电子过度注入。结合掺杂空穴传输层以降低串联电阻，我们优化的器件实现了3.5%的最大外量子效率和约17 W sr⁻¹ m⁻²的创纪录辐射亮度，以及16 h的T50工作寿命。我们的发现表明，将机制驱动的壳层生长与合理的器件工程相结合，提供了一种克服胶体发射器当前瓶颈的策略，促进了向短波红外应用的过渡。"
     },
     {
       "journal": "npjqi",
@@ -35380,7 +35394,9 @@
       ],
       "abstract": "Decoherence and einselection do not specify, among the field operators of the Standard Model, what realises the pointer basis for Born-rule probabilities on a physical observer. Since observers in relativistic quantum theory are themselves composite fermionic matter, we identify the physical Dirac matter current as the pointer observable on the class of composite detectors built from Standard Model fermions, defined by pure-dephasing environment coupling; strict-timelike smeared current; macroscopic record stability; and the pointer, macroscopicity, and einselection conditions. We read the matter-current expectation as physical-matter density rather than a probability average over outcomes. In this reading, we recover the Born form of pointer-outcome probabilities from non-contextual probability assignment on the joint projection lattice and the Born state-probability link identifying the density operator with the unitarily evolved preparation. Independent and identically distributed trials then recover the Born frequency law under the classical strong law. The branch-conditioned matter-current expectations serve as local beables in Bell’s sense once decoherence has selected the branch structure, and the wavefunction describes correlations in the matter current, with its independent physical status left open. The construction excludes antimatter-dominated, particle-producing, non-Markovian, and rotating or spinful regimes, and single-outcome selection across decoherent branches lies outside standard unitary dynamics and is not derived here.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "d12058d89d2959d5afd7c09247366a6c4dab3a5d398b2663b277016284516048",
+      "abstract_zh": "退相干与环境诱导超选择并未在标准模型的场算符中指明，究竟是什么为物理观测者实现了玻恩规则概率的指针基。由于相对论量子理论中的观测者本身是由复合费米子物质构成的，我们在由标准模型费米子构建的复合探测器类上，将物理狄拉克物质流确定为指针可观测量，该类由纯退相位环境耦合、严格类时涂抹流、宏观记录稳定性以及指针条件、宏观性条件和环境诱导超选择条件所定义。我们将物质流期望读作物理物质密度，而非对结果的概率平均。在这一读法中，我们从联合投影格上的非语境概率指派以及将密度算符与幺正演化的制备相认同的玻恩态-概率联系中，恢复了指针结果概率的玻恩形式。独立同分布试验随后在经典强大数定律下恢复玻恩频率律。一旦退相干选定了分支结构，分支条件化的物质流期望便充当贝尔意义上的局域存在物，而波函数描述物质流中的关联，其独立的物理地位则悬而未决。该构造排除了反物质主导、产生粒子、非马尔可夫以及旋转或带自旋的 regime，而跨退相干分支的单结果选择位于标准幺正动力学之外，此处并未推导。"
     },
     {
       "journal": "prxquantum",
@@ -35417,7 +35433,9 @@
       ],
       "abstract": "Graphene nanoribbons support a variety of electronic phases that can be tuned via external stimuli. In particular, zigzag graphene nanoribbons exhibit an antiferromagnetic insulating ground state which can transition to a half-metallic phase under a transverse electric field or when embedded in hexagonal boron nitride. Here, we develop a simple model of a heterostructure composed of a half-metallic zigzag graphene nanoribbon coupled with an Ising superconductor. We demonstrate that an Ising superconductor’s s -wave spin-singlet pairing gap component can induce a spin-triplet, odd-parity pairing gap in the half-metallic phase of the nanoribbon via proximity coupling. The resulting superconducting phase is topologically nontrivial, with gate-tunable transitions that enable the emergence of Majorana zero modes.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "991501431fb7bcc9ba63b8058efde696725c14d3ee4f382908f1b809bbdaf6da",
+      "abstract_zh": "石墨烯纳米带支持多种可通过外部刺激调控的电子相。特别是，锯齿形石墨烯纳米带表现出反铁磁绝缘基态，在横向电场作用下或嵌入六方氮化硼中时可转变为半金属相。在此，我们建立了一个由半金属锯齿形石墨烯纳米带与伊辛超导体耦合而成的异质结构的简单模型。我们证明，伊辛超导体的s波自旋单态配对隙分量可以通过邻近耦合在半金属相纳米带中诱导出自旋三重态、奇宇称配对隙。由此产生的超导相具有拓扑非平凡性，其栅极可调的转变能够使马约拉纳零模出现。"
     },
     {
       "journal": "prapplied",
@@ -35474,7 +35492,9 @@
       ],
       "abstract": "We describe a practical approach for accessing the logical failure rates of quantum error-correcting (QEC) circuits under low physical (component) failure rate regimes. Standard Monte Carlo is often the de facto approach for studying the failure rates of quantum circuits. However, in the study of fault-tolerant error-correcting circuits, the ability to extend this approach to low physical failure rates is limited. In particular, the use of Monte Carlo to access circuits that are relatively large or have high correcting power becomes more difficult as we lower the input failure rates of the individual components (gates) in the circuit. For these reasons, many simulations studying the circuit model go no lower than end-to-end logical failure rates in the 10 − 6 regime.In this report, we outline an approach that borrows from earlier work by Bravyi and Vargo \\cite{bv13} to the more complex circuit noise model. Earlier works studied both the capacity and phenomenological noise models \\cite{bv13,Beverland2019,bonilla2021xzzx}, but the work is insufficient for generating similar simulations in the circuit-noise model. To the best of our knowledge, our team is the first to develop a full prescription of the rare event simulation by splitting technique for the circuit-based noise model. We have also generated promising results that are confirmed by standard Monte Carlo simulation under an accessible regime. This work shows that we can access noise in the circuit-model prescription of quantum error-correcting code to failure rates below 10 − 20 regime.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "f4a7f072a197a4616b9709ed2168a4143e22589c2e2b62c2580f230c9b9bfe37",
+      "abstract_zh": "我们描述了一种在低物理（组件）失效率情形下获取量子纠错（QEC）电路逻辑失效率的实用方法。标准蒙特卡洛通常是研究量子电路失效率的事实上的方法。然而，在容错纠错电路的研究中，将该方法扩展到低物理失效率的能力受到限制。特别是，随着我们降低电路中各个组件（门）的输入失效率，使用蒙特卡洛来访问相对较大或具有高纠错能力的电路变得更加困难。由于这些原因，许多研究电路模型的模拟其端到端逻辑失效率不低于10 − 6范围。在本报告中，我们概述了一种借鉴Bravyi和Vargo早期工作\\cite{bv13}并将其应用于更复杂的电路噪声模型的方法。早期工作研究了容量模型和唯象噪声模型\\cite{bv13,Beverland2019,bonilla2021xzzx}，但这些工作不足以在电路噪声模型中生成类似的模拟。据我们所知，我们的团队首次为基于电路的噪声模型开发了通过分裂技术进行稀有事件模拟的完整方案。我们还生成了有希望的结果，这些结果在可访问的情形下得到了标准蒙特卡洛模拟的确认。这项工作表明，我们可以在量子纠错码的电路模型规定下，获取低至10 − 20范围的失效率的噪声。"
     },
     {
       "journal": "prx",
@@ -40980,94 +41000,6 @@
         "量子算法",
         "量子硬件"
       ]
-    },
-    {
-      "journal": "prxquantum",
-      "doi": "10.1103/j3xf-bw18",
-      "title": "Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities: Resource Estimates and Mitigations",
-      "authors": [
-        "Ryan Babbush, Adam Zalcman, Craig Gidney, Michael Broughton, Tanuj Khattar, Hartmut Neven, Thiago Bergamaschi, Justin Drake, and Dan Boneh"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/j3xf-bw18",
-      "status": "published",
-      "date": "2026-08-21",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/prxquantum.xml",
-      "tags": [
-        "量子算法"
-      ]
-    },
-    {
-      "journal": "prxquantum",
-      "doi": "10.1103/1zsz-clqx",
-      "title": "Privacy in Continuous-Variable Distributed Quantum Sensing",
-      "authors": [
-        "A. de Oliveira Junior, Anton L. Andersen, Benjamin Lundgren Larsen, Sean William Moore, Damian Markham, Masahiro Takeoka, Jonatan Bohr Brask, and Ulrik L. Andersen"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/1zsz-clqx",
-      "status": "published",
-      "date": "2026-08-21",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/prxquantum.xml",
-      "tags": [
-        "量子测量"
-      ]
-    },
-    {
-      "journal": "prx",
-      "doi": "10.1103/q2h3-58pz",
-      "title": "Generation of Large Coherent-State Superpositions in Free-Space Optical Pulses",
-      "authors": [
-        "Lucas Caron, Hector Simon, Hugo Basset, Romaric Journet, and Rosa Tualle-Brouri"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/q2h3-58pz",
-      "status": "published",
-      "date": "2026-08-21",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/prx.xml",
-      "tags": [
-        "量子纠错",
-        "量子算法"
-      ]
-    },
-    {
-      "journal": "aplq",
-      "doi": "10.1063/5.0338403",
-      "title": "Fractional angular momentum and quasi-probability densities for angular degrees of freedom",
-      "authors": [
-        "Bo-Sture K. Skagerstam",
-        "Per K. Rekdal"
-      ],
-      "url": "https://doi.org/10.1063/5.0338403",
-      "status": "published",
-      "date": "2026-08-21",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1063/5.0338403",
-      "tags": [
-        "量子信息与基础"
-      ],
-      "abstract": "In the present study, we consider quasi-probability densities W[θ, p] and W1/2[θ, p] for pure states depending on two classical parameters θ and p, where −π ≤ θ ≤ π and p can take any real number. For integer values of p, the corresponding marginal distributions W[p] and W1/2[p] are positive and in accordance with Born’s rule in quantum mechanics for an angular momentum observable L. For the state ψ(θ) in Skagerstam and Rekdal [J. Opt. 26, 095201 (2024); arXiv:2312.16535v1 [quant-ph]], which can have half-integer angular momentum expectation values, negative values of W[θ, p] and W1/2[θ, p] can reveal non-classical features of ψ(θ) but in an ambiguous manner. In line with Franke-Arnold et al. [New J. Phys. 6, 103 (2004)], it is shown that experimental data of the uncertainties Δθ and ΔL can be sufficient to reveal quantum-mechanical features of such states ψ(θ) without necessarily making use of quasi-probability densities.",
-      "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "journal": "epjqt",
-      "doi": "10.1140/epjqt/s40507-026-00553-4",
-      "title": "A co-optimization qubit mapping algorithm via two-stage search and bidirectional look",
-      "authors": [
-        "Kang Xu",
-        "Peian Chen",
-        "Yukun Wang",
-        "Dandan Li"
-      ],
-      "url": "https://doi.org/10.1140/epjqt/s40507-026-00553-4",
-      "status": "published",
-      "date": "2026-08-21",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1140/epjqt/s40507-026-00553-4",
-      "tags": [
-        "量子硬件"
-      ]
     }
   ],
   "sources": [
@@ -41345,7 +41277,7 @@
       "source": "prresearch",
       "kind": "accepted",
       "ok": true,
-      "count": 32
+      "count": 31
     },
     {
       "source": "prapplied",
