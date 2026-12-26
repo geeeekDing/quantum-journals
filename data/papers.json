@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "papers": [
+    {
+      "journal": "prresearch",
+      "doi": "10.1103/vjtr-njxx",
+      "title": "Spin-orbit-enabled near-arbitrary two-qubit gates on moving spin",
+      "authors": [
+        "D. Fernández-Fernández, Y. Matsumoto, L. M. K. Vandersypen, G. Platero, and S. Bosco"
+      ],
+      "url": "https://journals.aps.org/prresearch/accepted/49071Y07Uee11990c4b95c834147e3f1c0c4d8117",
+      "status": "accepted",
+      "date": "2026-12-26",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/prresearch.xml",
+      "tags": [
+        "量子硬件"
+      ]
+    },
     {
       "journal": "prapplied",
       "doi": "10.1103/9rl8-sxcx",
@@ -39747,7 +39763,9 @@
       ],
       "abstract": "Quantifying the accuracy of logical gates is paramount in approximate error correction, where perfect implementations are often unachievable with the available set of physical operations. To this end, we introduce a single scalar quantity we call the (composable) logical gate error. It captures both the deviation of the logical action from the desired target gate as well as leakage out of the code space. It is subadditive under successive application of gates, providing a simple means for analyzing circuits. We show how to bound the composable logical gate error in terms of matrix elements of physical unitaries between (approximate) logical computational basis states. In the continuous-variable context, this sidesteps the need for computing energy-bounded norms. As an example, we study the composable logical gate error for linear optics implementations of Paulis and Cliffords in approximate Gottesman-Kitaev-Preskill (GKP) codes. We find that the logical gate error for implementations of Paulis depends linearly on the squeezing parameter. This implies that their accuracy improves monotonically with the amount of squeezing. For some Cliffords, however, linear optics implementations which are exact for ideal GKP codes fail in the approximate case: they have a constant logical gate error even in the limit of infinite squeezing. This is consistent with previous results about the limitations of certain gate implementations for approximate GKP codes. It shows that findings applicable to ideal GKP codes do not always translate to the realm of physically realizable approximate GKP codes.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "2226c9102bcec032a54cd75e09a1b18c2a9e80e00892004e7a19e1fbd8642219",
+      "abstract_zh": "在近似纠错中，量化逻辑门的准确性至关重要，因为利用现有物理操作集往往无法实现完美实现。为此，我们引入了一个单一标量，称为（可组合）逻辑门误差。它既捕捉了逻辑作用与期望目标门的偏差，也捕捉了从码空间泄漏的程度。该误差在门的连续应用下具有次可加性，为分析电路提供了简便手段。我们展示了如何根据物理酉算子在（近似）逻辑计算基态之间的矩阵元来界定可组合逻辑门误差。在连续变量背景下，这避免了计算能量有界范数的需要。作为一个例子，我们研究了近似Gottesman-Kitaev-Preskill（GKP）码中Paulis和Cliffords的线性光学实现的可组合逻辑门误差。我们发现，Paulis实现的逻辑门误差线性依赖于压缩参数。这意味着其准确性随压缩量单调提高。然而，对于某些Cliffords，对理想GKP码精确的线性光学实现在近似情况下失效：即使在无限压缩的极限下，它们也具有恒定的逻辑门误差。这与先前关于近似GKP码某些门实现局限性的结果一致。它表明，适用于理想GKP码的发现并不总能转化为物理可实现的近似GKP码领域。"
     },
     {
       "journal": "prapplied",
@@ -39808,7 +39826,9 @@
       ],
       "abstract": "Gallium nitride (GaN) quantum emitters (QEs) have rapidly emerged as a promising platform for room-temperature single-photon generation, benefiting from high emission rates, robust optical properties, and compatibility with industrial GaN epitaxy and device fabrication. Over the past decade, these emitters have demonstrated bright, linearly polarized emission, strong antibunching without tight spectral filtering, and in some cases microwave and magnetically addressable spin transitions, highlighting their potential for quantum communication, sensing, and integrated photonics. In this Perspective, we consolidate recent progress in understanding the formation, control, and photophysical behaviour of GaN QEs, including advances in controlled epitaxy, activation techniques, and external-field tuning. We further discuss outstanding questions surrounding their microscopic origin and spectral variability, and identify key challenges related to spectral stability, spin coherence, and device integration. Finally, we outline the most promising research directions and technological pathways that could enable scalable, low-cost, room-temperature quantum light sources based on GaN.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "3c082f3ca76e61028104997c64589d95a3bdcd7dc7ac2db8dd621928cc489ccc",
+      "abstract_zh": "氮化镓（GaN）量子发射器（QEs）已迅速崛起为一个有前景的室温单光子产生平台，得益于其高发射速率、稳健的光学特性以及与工业GaN外延和器件制造的兼容性。在过去十年中，这些发射器已展示出明亮的线偏振发射、无需严格光谱滤波的强反聚束效应，并在某些情况下实现了微波和磁可寻址的自旋跃迁，凸显了其在量子通信、传感和集成光子学方面的潜力。在本展望中，我们总结了近期在理解GaN QEs的形成、调控和光物理行为方面的进展，包括受控外延、激活技术和外场调谐方面的进步。我们进一步讨论了围绕其微观起源和光谱变异性的未解问题，并指出了与光谱稳定性、自旋相干性和器件集成相关的关键挑战。最后，我们概述了最有前景的研究方向和技术路径，这些方向与路径有望实现基于GaN的可扩展、低成本、室温量子光源。"
     },
     {
       "journal": "aqt",
@@ -39881,7 +39901,9 @@
       ],
       "abstract": "Key to solving many societally relevant problems in materials science, quantum chemistry, and nuclear physics is understanding their fundamental microscopic quantum behavior. All of these problems can be phrased as fermionic (e.g., electrons, quarks) and bosonic particles (e.g., lattice vibrations, photons) interacting with each other. However, solving these systems of strongly interacting fermions and bosons is out of reach for classical computers and also non-error-corrected qubit-only quantum computers. In this paper, we introduce a hybrid qubit and bosonic-oscillator quantum-simulation framework, which is so efficient that it could simulate some of these strongly correlated problems even without error correction. Specifically, we leverage the available universal bosonic gate set with O ( 1 ) operations per gate as a function of the bosonic cutoff. This enables our framework to provide exact decompositions of higher-order fermion-boson interactions, including notoriously challenging terms such as ( 2 + 1 ) D gauge theories. We show how to compile dynamics, ancilla-free partial error detection, nonlocal observable measurements, and ground-state energy estimation using both qubit-boson variational quantum eigensolvers and quantum signal processing. We introduce a “post-qubit quantum advantage” experiment which is out of reach for both near-term qubit-only quantum computers and classical computers. We justify this proposal by estimating bosonic gate fidelities through high–boson-occupation Lindblad simulation and by comparing to qubit-only algorithms. For the latter, we develop a new qubit-based algorithm for simulating a beam splitter with a boson number cutoff N max , which scales as O ˜ ( N max 1 + o ( 1 ) ) , asymptotically outperforming previously known qubit methods. However, to reach the same circuit fidelity as qubit-boson hardware with 99.9% per-gate fidelity, a qubit quantum computer using the best-known method would still need fidelities of at least 99.9999%, likely requiring substantial error correction. Our framework can be used in superconducting hardware, which we focus on, as well as trapped-ion and neutral-atom hardware. This work establishes digital hybrid qubit-boson quantum simulation as a promising and advantageous method for solving the many challenging, strongly correlated, fermion-boson models of relevance to science and technology.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "0eb7096d9d83aeac17da5d42587f80ba0add165b642121e73c531867be3110bf",
+      "abstract_zh": "解决材料科学、量子化学和核物理中许多与社会相关问题关键在于理解其基本微观量子行为。所有这些问题都可以表述为费米子（例如电子、夸克）和玻色子（例如晶格振动、光子）相互作用的系统。然而，求解这些强相互作用的费米子和玻色子系统超出了经典计算机以及非纠错仅量子比特量子计算机的能力范围。在本文中，我们引入了一种混合量子比特与玻色振子量子模拟框架，该框架效率极高，甚至无需纠错即可模拟其中一些强关联问题。具体而言，我们利用了可用的通用玻色门集合，其每个门的操作数相对于玻色截断为O(1)。这使我们的框架能够提供高阶费米子-玻色子相互作用的精确分解，包括诸如(2+1)维规范理论等 notoriously 具有挑战性的项。我们展示了如何使用量子比特-玻色子变分量子本征求解器和量子信号处理来编译动力学、无辅助比特的部分错误检测、非局域可观测量测量以及基态能量估计。我们提出了一项“后量子比特量子优势”实验，该实验既超出了近期仅量子比特量子计算机的能力范围，也超出了经典计算机的能力范围。我们通过高玻色占据数林德布拉德模拟来估计玻色门保真度，并与仅量子比特算法进行比较，从而证明该提案的合理性。对于后者，我们开发了一种新的基于量子比特的算法，用于模拟玻色子数截断为N_max的分束器，其标度为Õ(N_max^{1+o(1)})，渐近优于先前已知的量子比特方法。然而，要达到与每门保真度为99.9%的量子比特-玻色子硬件相同的电路保真度，使用最已知方法的量子比特量子计算机仍需要至少99.9999%的保真度，这可能需要大量的纠错。我们的框架可用于超导硬件（我们重点关注的），以及囚禁离子和中性原子硬件。这项工作确立了数字混合量子比特-玻色子量子模拟作为一种有前景且具有优势的方法，用于解决科学与技术中许多具有挑战性的强关联费米子-玻色子模型。"
     },
     {
       "journal": "prxquantum",
@@ -40045,7 +40067,9 @@
       ],
       "abstract": "The development of quantum computers is based on discovering materials capable of protecting qubits from environmental noise and preserving quantum coherence. Topological materials have emerged as highly promising candidates for hosting fault-tolerant topological qubits. In this paper, we apply machine learning (ML) techniques to a database of 2D materials to predict and classify their topological phases. To ensure physical interpretability and computational efficiency, we first isolate the key material features that correlate strongly with topology. This optimised data-driven approach has given simple and efficient models. In three-class classification (topological insulator, topological semimetal, trivial), the best model (XGBoost) reaches a mean cross-validated accuracy of 80.3%. When the two topological classes are merged, binary classification (topological versus trivial) raises the mean accuracy to 87.7%, with an F1-score of 0.88 for the topological class.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "84cb690b18f978997fc39b1511026a6e6a0b79013b01d3f13f8ff9070d2a8d2d",
+      "abstract_zh": "量子计算机的发展基于发现能够保护量子比特免受环境噪声影响并保持量子相干性的材料。拓扑材料已成为承载容错拓扑量子比特的极具前景的候选材料。在本文中，我们将机器学习（ML）技术应用于二维材料数据库，以预测和分类其拓扑相。为确保物理可解释性和计算效率，我们首先分离出与拓扑性强相关的关键材料特征。这种优化的数据驱动方法给出了简单而高效的模型。在三分类（拓扑绝缘体、拓扑半金属、平庸）中，最佳模型（XGBoost）达到了80.3%的平均交叉验证准确率。当两个拓扑类别合并时，二分类（拓扑与非拓扑）将平均准确率提高到87.7%，拓扑类别的F1分数为0.88。"
     },
     {
       "journal": "prx",
@@ -40120,7 +40144,9 @@
       ],
       "abstract": "Quantum Natural Language Processing (QNLP) applies quantum computational models to the representation and processing of language, yet its literature remains fragmented, and no prior study treats it as an autonomous object of analysis. This study maps the field by combining scientometric analysis with a qualitative, category-based assessment. The corpus was drawn from Scopus and Web of Science using search strings that combine quantum-computing and natural-language-processing descriptors; after cleaning, deduplication, and eligibility screening, 128 articles were retained. Scientometric methods examined publication trends, influential authors, collaboration networks, sources, and keyword co-occurrence, while each article was manually classified by application area and language-processing technique. Research concentrates on text representation and classification, with a predominance of foundational methods and tools. Health and biosciences, accounting and finance, environment and energy, and text generation appear markedly underrepresented, but comparison with domain-specific reviews indicates that these scarcities are not all of one kind: the apparent scarcity of health-related work substantially reflects the database and descriptor scope of general-purpose searches rather than inactivity, whereas the scarcity of text generation is at least partly consistent with the documented limits of current quantum hardware. Distinguishing artifactual from substantive gaps requires combining quantitative mapping with qualitative categorization and has direct implications for innovation policy and research management: it supports targeted funding for quantum-native generative architectures, collaboration with domain specialists where gaps survive scrutiny, and broader cross-database indexing to avoid systematically underestimating activity in fast-moving interdisciplinary fields.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "dc388658b7bff0240fe4575e6fe363f85f310acd46fb5fda2524d0b5248928ad",
+      "abstract_zh": "量子自然语言处理（QNLP）将量子计算模型应用于语言的表示与处理，然而其文献仍呈碎片化状态，且尚无先前研究将其作为自主的分析对象加以对待。本研究通过将科学计量分析与定性的、基于类别的评估相结合来绘制该领域的图谱。语料库取自Scopus和Web of Science，使用结合量子计算与自然语言处理描述词的检索式；经清洗、去重和资格筛选后，保留128篇文章。科学计量方法考察了出版趋势、有影响力的作者、合作网络、来源期刊和关键词共现，同时每篇文章均按应用领域和语言处理技术进行人工分类。研究集中于文本表示与分类，以基础方法和工具为主。健康与生物科学、会计与金融、环境与能源以及文本生成明显代表性不足，但与领域特定综述的比较表明，这些稀缺并非全属同一类型：健康相关研究表面上的稀缺在很大程度上反映的是通用检索的数据库和描述词范围，而非研究不活跃；而文本生成的稀缺至少部分与当前量子硬件的已知局限相一致。区分人为造成的缺口与实质性缺口需要将定量图谱与定性分类相结合，这对创新政策和研究管理具有直接意义：它支持对量子原生生成架构进行定向资助，在缺口经审视后依然存在之处与领域专家开展合作，并扩大跨数据库索引以避免系统性低估快速发展的跨学科领域中的活动。"
     },
     {
       "journal": "qmi",
@@ -40147,7 +40173,9 @@
       ],
       "abstract": "We present a quantum-native approach to feature selection (QFS) based on analog quantum simulation with neutral-atom arrays. Feature relevance, measured through mutual information with the target variable, is encoded in site-dependent local detunings, while pairwise feature redundancy is mapped to distance-dependent van der Waals interactions through a two-dimensional atomic layout. The analog dynamics bias the system toward low-energy configurations that balance relevance and redundancy, and the resulting measurement bitstrings are post-processed to extract feature subsets of prescribed cardinality. The protocol is evaluated in simulation on three binary classification datasets: Adult Income, Bank Marketing, and Telco Churn. We quantify the main approximation and robustness properties of the pipeline, including multidimensional-scaling reconstruction error, subset stability across embedding seeds, sensitivity to post-processing parameters, and predictive performance across repeated train/test splits. QFS achieves competitive, dataset-dependent performance relative to mutual-information ranking, tree-based feature importance, L1-logistic selection, and classical optimizers of the same relevance-redundancy objective. The results establish a physically interpretable neutral-atom implementation of a feature-selection objective and identify the embedding, noise-modelling, and scalability requirements that must be addressed in larger experimental realizations.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "073768ebc14fe11ca2ecd9a3d101d77984329b4daceba9e291c2b0a8927ea003",
+      "abstract_zh": "我们提出一种基于中性原子阵列模拟量子模拟的量子原生特征选择方法（QFS）。通过互信息与目标变量衡量的特征相关性被编码为位点相关的局部失谐，而两两特征冗余则通过二维原子布局映射为距离相关的范德瓦尔斯相互作用。模拟动力学使系统偏向于平衡相关性与冗余度的低能构型，所得测量比特串经后处理以提取指定基数的特征子集。该协议在三个二分类数据集（Adult Income、Bank Marketing 和 Telco Churn）上通过仿真进行评估。我们量化了该流程的主要近似与稳健性特性，包括多维缩放重建误差、跨嵌入种子的子集稳定性、对后处理参数的敏感性，以及重复训练/测试划分下的预测性能。相对于互信息排序、基于树的特征重要性、L1-逻辑回归选择以及同一相关性-冗余度目标的经典优化器，QFS 取得了具有竞争力且依数据集而异的性能。结果确立了一种物理可解释的中性原子特征选择目标实现，并指出了在更大规模实验实现中必须解决的嵌入、噪声建模和可扩展性要求。"
     },
     {
       "journal": "avsqs",
@@ -40341,7 +40369,9 @@
       ],
       "abstract": "We experimentally study the temperature dependence of the magnon–phonon coupling in a yttrium iron garnet (YIG)/gadolinium gallium garnet (GGG) heterostructure. More specifically, we use broadband ferromagnetic resonance to investigate the magneto-elastic coupling between the Kittel mode of a YIG thin film and the transverse acoustic phonon modes of the YIG/GGG high overtone bulk acoustic wave acoustic resonator for in and out-of-plane field directions in the temperature range between T = 5 and 300 K. We find that for a magnetic field applied normal to the film surface, magneto-elastic coupling decreases with decreasing temperature, whereas it increases for the in-plane magnetic field configuration. The observed temperature dependence differs from earlier observations on bulk YIG samples, which might be due to the temperature dependent stress imposed by the GGG substrate. We also present the temperature dependence of the stiffness tensor element C44 for GGG between 5 K and room temperature.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "ea208e2d84b6c7d1668c58ae75ce466b0a6edef7fac6324a7673d9842a00cfda",
+      "abstract_zh": "我们通过实验研究了钇铁石榴石（YIG）/钆镓石榴石（GGG）异质结构中磁子–声子耦合的温度依赖性。更具体地说，我们利用宽带铁磁共振，在T = 5至300 K的温度范围内，针对面内和面外磁场方向，研究了YIG薄膜的Kittel模式与YIG/GGG高次谐波体声波声学谐振器的横向声学声子模式之间的磁弹性耦合。我们发现，对于垂直于薄膜表面施加的磁场，磁弹性耦合随温度降低而减弱，而对于面内磁场配置，磁弹性耦合则随温度降低而增强。观察到的温度依赖性与先前在块体YIG样品上的观察结果不同，这可能是由于GGG衬底施加的温度依赖性应力所致。我们还给出了GGG在5 K至室温之间刚度张量元素C44的温度依赖性。"
     },
     {
       "journal": "ncomms",
@@ -40366,7 +40396,9 @@
       ],
       "abstract": "Precise and reversible photoluminescence switching is highly attractive for optical memory, bioimaging, and smart displays. However, achieving broadband photoluminescence modulation through a simple and general strategy remains challenging, while the ultraviolet light requirement of most molecular photoswitches limits practical applications. Here, we achieve all-visible-light activated reversible photoluminescence modulation of quantum dots across an ultrawide spectral range of nearly 500 nm from blue to near-infrared region using diarylethene photoswitches. In the ring-open form of diarylethenes, quantum dots emitting blue, green, red, white and near-infrared light remain in the photoluminescence on-state. Under 405 nm irradiation, diarylethenes undergo ring-closure through triplet sensitization by CdS quantum dots, resulting in significant photoluminescence quenching to the off-state, with the maximum efficiency of 99.6% and an on/off ratio up to 250. Green-light irradiation reverses the diarylethenes back to the ring-open form, fully restoring the photoluminescence on-state. Our approach further enables reversible multi-level data storage and near-infrared anti-counterfeiting, highlighting the potential for smart light-responsive materials and optoelectronic devices.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "b9c282ddc6112c6fadbbe7984f7522a6a48c4344c9e4553181d1ada2292a00a9",
+      "abstract_zh": "精确且可逆的光致发光开关对于光学存储、生物成像和智能显示器极具吸引力。然而，通过简单而通用的策略实现宽带光致发光调制仍然具有挑战性，而大多数分子光开关对紫外光的需求限制了实际应用。在此，我们利用二芳基乙烯光开关实现了量子点在从蓝光到近红外区域近500 nm的超宽光谱范围内的全可见光激活可逆光致发光调制。在二芳基乙烯的开环形式下，发射蓝光、绿光、红光、白光和近红外光的量子点保持光致发光开启状态。在405 nm照射下，二芳基乙烯通过CdS量子点的三重态敏化发生闭环，导致显著的光致发光猝灭至关闭状态，最大效率达99.6%，开/关比高达250。绿光照射使二芳基乙烯逆转回开环形式，完全恢复光致发光开启状态。我们的方法进一步实现了可逆多级数据存储和近红外防伪，凸显了其在智能光响应材料和光电子器件方面的潜力。"
     },
     {
       "journal": "sciadv",
@@ -40429,7 +40461,9 @@
       ],
       "abstract": "Spectral machine learning methods based on spectral graph theory are powerful but scale poorly due to costly eigen‐analysis. Although various eigenvector approximation methods have been proposed, the construction of a partial kernel matrix still remains within their frameworks. This work presents compact quantum circuit designs for spectral clustering in which the eigenproblem is approximated via a Rayleigh–Ritz formulation that bypasses kernel matrix construction and whose overall depth is dominated by the data‐embedding routine. A rigorous shot complexity analysis is provided, showing that the sampling‐based estimation remains tractable for the spectral clustering objective including a penalty term. Simulations on canonical datasets demonstrate reliable optimization behavior with an under‐parameterized hardware‐efficient ansatz. Finite‐shot simulations further confirm the predicted sampling behavior of the penalty estimator, validating the main claims as a proof of concept.",
       "abstract_source": "Crossref",
-      "license": "http://creativecommons.org/licenses/by/4.0/"
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "c4efbdbe403bf8d0cbcbbe8573ba52e2ee29d5be8055ae62985e9dd4078cb769",
+      "abstract_zh": "基于谱图理论的谱机器学习方法功能强大，但由于特征分析代价高昂而扩展性较差。尽管已提出多种特征向量近似方法，但部分核矩阵的构造仍存在于其框架之内。本工作提出了用于谱聚类的紧凑量子电路设计，其中特征问题通过Rayleigh–Ritz公式进行近似，该公式绕过了核矩阵构造，且其整体深度由数据嵌入例程主导。提供了严格的采样复杂度分析，表明基于采样的估计对于包含惩罚项的谱聚类目标仍然易于处理。在标准数据集上的仿真表明，采用欠参数化的硬件高效拟设时具有可靠的优化行为。有限采样仿真进一步证实了惩罚项估计器预测的采样行为，作为概念验证验证了主要论断。"
     },
     {
       "journal": "qmi",
@@ -40468,7 +40502,9 @@
       ],
       "abstract": "Recent advances in quantum simulators allow direct experimental access to ensembles of pure states generated by measuring part of an isolated quantum many-body system. These projected ensembles encode fine-grained information beyond thermal expectation values and provide a new window into quantum thermalization. In chaotic dynamics, projected ensembles exhibit universal statistics governed by maximum-entropy principles, known as deep thermalization. At infinite temperature, this universality is characterized by Haar-random ensembles. More generally, physical constraints such as finite temperature or conservation laws lead to Scrooge ensembles, which are maximally entropic distributions of pure states consistent with these constraints. Here, we introduce Scrooge k -designs, which approximate Scrooge ensembles, and we use this framework to sharpen the conditions under which Scrooge-like behavior emerges. We first show that global Scrooge designs arise from long-time chaotic unitary dynamics alone, without measurements. Second, we show that measuring a complementary subsystem of a scrambled global state drawn from a global Scrooge 2 k -design induces a local Scrooge k -design. Third, we show that a local Scrooge k -design arises from an arbitrary entangled state when the complementary system is measured in a scrambled basis induced by a unitary drawn from a Haar 2 k -design. These results show that the resources required to generate approximate Scrooge ensembles scale only with the desired degree of approximation, enabling efficient implementations. Complementing our analytical results, numerical simulations identify coherence, entanglement, nonstabilizerness, and information scrambling as essential ingredients for the emergence of local Scrooge-like behavior. Together, our findings advance theoretical explanations for maximally entropic, information-stingy randomness in quantum many-body systems.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "1465e91ac9f292c097ea4b39fffe3b1ae6995f8f7d1e7f722db18af9e38be3be",
+      "abstract_zh": "量子模拟器的最新进展使得可以直接通过实验获取由测量孤立量子多体系统一部分所产生的纯态系综。这些投影系综编码了超越热期望值的细粒度信息，为量子热化提供了新的窗口。在混沌动力学中，投影系综表现出由最大熵原理支配的普适统计特性，称为深度热化。在无限温度下，这种普适性以哈尔随机系综为特征。更一般地，有限温度或守恒律等物理约束导致斯克罗奇系综，即与这些约束一致的纯态的最大熵分布。在此，我们引入斯克罗奇k-设计，它近似斯克罗奇系综，并利用这一框架来厘清斯克罗奇类行为出现的条件。我们首先证明，全局斯克罗奇设计仅由长时间混沌幺正动力学产生，无需测量。其次，我们证明，测量从全局斯克罗奇2k-设计中抽取的 scrambled 全局态的互补子系统会诱导出局部斯克罗奇k-设计。第三，我们证明，当互补系统在由从哈尔2k-设计中抽取的幺正变换所诱导的 scrambled 基下被测量时，局部斯克罗奇k-设计可由任意纠缠态产生。这些结果表明，生成近似斯克罗奇系综所需的资源仅随所需近似程度而缩放，从而实现高效实现。作为对解析结果的补充，数值模拟确定了相干性、纠缠、非稳定化性和信息 scrambling 是局部斯克罗奇类行为出现的关键要素。总之，我们的发现推进了对量子多体系统中最大熵、信息吝啬随机性的理论解释。"
     },
     {
       "journal": "sciadv",
@@ -43673,156 +43709,6 @@
       "tags": [
         "量子信息与基础"
       ]
-    },
-    {
-      "journal": "avsqs",
-      "doi": "10.1116/5.0337237",
-      "title": "What quantum computer to buy?",
-      "authors": [
-        "Alex Krasnok"
-      ],
-      "url": "https://doi.org/10.1116/5.0337237",
-      "status": "published",
-      "date": "2026-08-27",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1116/5.0337237",
-      "tags": [
-        "量子算法"
-      ]
-    },
-    {
-      "journal": "prxquantum",
-      "doi": "10.1103/4kfd-kqdg",
-      "title": "Systematic Construction of Time-Dependent Hamiltonians for Microwave-Driven Josephson Circuits",
-      "authors": [
-        "Yao Lu, Tianpu Zhao, André Vallières, Kevin C. Smith, Daniel Weiss, Xinyuan You, Yaxing Zhang, Suhas Ganjam, Aniket Maiti, John W. O. Garmon, Shantanu Mundhada, Ziwen Huang, Ian Mondragon-Shem, Steven M. Girvin, Jens Koch, and Robert J. Schoelkopf"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/4kfd-kqdg",
-      "status": "published",
-      "date": "2026-08-27",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/prxquantum.xml",
-      "tags": [
-        "量子硬件",
-        "量子信息与基础"
-      ]
-    },
-    {
-      "journal": "ncomms",
-      "doi": "10.1038/s41467-026-77202-y",
-      "title": "Quantum nonlinearity for optical neural computing",
-      "authors": [
-        "Qingyi Zhou",
-        "Jungmin Kim",
-        "Yutian Tao",
-        "Guoming Huang",
-        "Ming Zhou",
-        "Zewei Shao",
-        "Zongfu Yu"
-      ],
-      "url": "https://doi.org/10.1038/s41467-026-77202-y",
-      "status": "published",
-      "date": "2026-08-27",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1038/s41467-026-77202-y",
-      "tags": [
-        "量子物理"
-      ],
-      "abstract": "The rapid scaling of deep neural networks comes at the cost of unsustainable power consumption. While optical neural networks offer an alternative, their capabilities remain constrained by the lack of efficient optical nonlinearities. To address this, we propose an optical neural computing architecture by embedding quantum emitters in inverse-designed nanophotonic structures. Due to their saturability, quantum emitters exhibit exceptionally strong nonlinearity compared with conventional materials. Using physics-aware training, we numerically demonstrate that the proposed architecture can solve complex tasks, including nonlinear classification and reinforcement learning, within all-optical neural networks. To enable fair comparison across different platforms, we introduce a framework that quantitatively links nonlinearity to a network’s expressive power. Analysis shows that our quantum activation operates at nW/ μ m 2 intensity, which is seven orders of magnitude below the nonlinearity threshold of conventional optical materials. Looking ahead to large language models, we estimate the nonlinearity-limited optical power, which scales sublinearly with model size. Our results indicate that quantum nanophotonics may provide a route toward sustainable AI inference.",
-      "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
-    },
-    {
-      "journal": "ncomms",
-      "doi": "10.1038/s41467-026-76231-x",
-      "title": "Precision high-speed quantum logic with holes on a natural silicon foundry platform",
-      "authors": [
-        "Isaac Vorreiter",
-        "Jonathan Y. Huang",
-        "Scott D. Liles",
-        "Joe Hillier",
-        "Ruoyu Li",
-        "Bart Raes",
-        "Stefan Kubicek",
-        "Julien Jussot",
-        "Sofie Beyne",
-        "Clement Godfrin",
-        "Sugandha Sharma",
-        "Danny Wan",
-        "Nard Dumoulin Stuyck",
-        "Will Gilbert",
-        "Chih Hwan Yang",
-        "Andrew S. Dzurak",
-        "Kristiaan De Greve",
-        "Alexander R. Hamilton"
-      ],
-      "url": "https://doi.org/10.1038/s41467-026-76231-x",
-      "status": "published",
-      "date": "2026-08-27",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1038/s41467-026-76231-x",
-      "tags": [
-        "量子硬件",
-        "量子物理"
-      ],
-      "abstract": "Silicon spin qubits in gate-defined quantum dots leverage established semiconductor infrastructure and offer a scalable path toward transformative quantum technologies. Holes spins in silicon offer compact all-electrical control, whilst retaining the salient features of a quantum dot qubit architecture. However, silicon hole spin qubits are not as advanced as electrons, due to increased susceptibility to disorder and more complex spin physics. Here we demonstrate single-qubit gate fidelities up to 99.8% and a two-qubit gate quality factor of 240, indicating a physical fidelity limit of 99.7%. These results represent the highest performance reported in natural silicon to date, made possible by fast qubit control, exchange pulsing, and industrial-grade fabrication. Notably, we achieve these results in a near-identical device as used for highly reproducible, high-fidelity electron spin qubits. With isotopic purification and further device-level optimisations, silicon hole spin qubits are poised to unlock a new operation regime for quantum CMOS architectures.",
-      "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
-    },
-    {
-      "journal": "ncomms",
-      "doi": "10.1038/s41467-026-77208-6",
-      "title": "Non-Hermitian topology from edge transport in Hermitian quantum anomalous Hall systems",
-      "authors": [
-        "Humian Zhou",
-        "Ming Lu",
-        "Chui-Zhen Chen",
-        "X. C. Xie"
-      ],
-      "url": "https://doi.org/10.1038/s41467-026-77208-6",
-      "status": "published",
-      "date": "2026-08-27",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1038/s41467-026-77208-6",
-      "tags": [
-        "量子物理"
-      ]
-    },
-    {
-      "journal": "qreports",
-      "doi": "10.3390/quantum8030084",
-      "title": "Functional Quantum Field Theory in Phase Space",
-      "authors": [
-        "Jose A. R. Cembranos",
-        "Marcos Skowronek"
-      ],
-      "url": "https://doi.org/10.3390/quantum8030084",
-      "status": "published",
-      "date": "2026-08-27",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.3390/quantum8030084",
-      "tags": [
-        "量子物理"
-      ],
-      "abstract": "The formulation of Quantum Field Theory (QFT) in phase space offers a unique alternative to operator and path-integral paradigms, providing distinct conceptual advantages for semiclassical expansions. In this work, we present a systematic and self-consistent functional framework that maps stationary Schrodinger functional equations directly onto phase-space star-eigenvalue equations across different spin statistics. Operating within a non-manifestly covariant equal-time formalism, we derive explicit vacuum Wigner functionals for scalar, gauge, and fermionic fields, establishing the rigorous theoretical consistency of the formalism from first principles prior to phenomenological applications. We analyze how ordering prescriptions and continuous symmetries manifest under the functional star-product, including an explicit phase-space formulation of Noether’s theorem and field regularization. Finally, the framework is extended to interacting systems via a functional Rayleigh–Schrodinger perturbative scheme, illustrated explicitly through the non-trivial first-order Wigner functional correction W(1) and the vacuum energy correction for a ϕ4 self-interacting theory, establishing a solid foundation for evaluating real-time quantum field dynamics.",
-      "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "journal": "prxquantum",
-      "doi": "10.1103/sdxb-v39h",
-      "title": "Analytical Blueprint for 99.999% Fidelity X-Gates on Present Superconducting Hardware Under Strong Driving",
-      "authors": [
-        "José Diogo Da Costa Jesus, Boxi Li, Yuan Gao, Rami Barends, Francisco Andrés Cárdenas-López, and Felix Motzoi"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/sdxb-v39h",
-      "status": "published",
-      "date": "2026-08-27",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/prxquantum.xml",
-      "tags": [
-        "量子硬件"
-      ]
     }
   ],
   "sources": [
@@ -43889,8 +43775,7 @@
     {
       "source": "qst",
       "kind": "crossref",
-      "ok": true,
-      "count": 40
+      "ok": false
     },
     {
       "source": "quantum",
@@ -44094,7 +43979,7 @@
       "source": "prresearch",
       "kind": "accepted",
       "ok": true,
-      "count": 29
+      "count": 28
     },
     {
       "source": "prapplied",
