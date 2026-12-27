@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "papers": [
     {
       "journal": "prresearch",
@@ -15,6 +15,22 @@
       "evidence": "https://feeds.aps.org/rss/accepted/prresearch.xml",
       "tags": [
         "量子硬件"
+      ]
+    },
+    {
+      "journal": "prresearch",
+      "doi": "10.1103/zc42-8nb3",
+      "title": "Controlling the lifetime of chaos and recovering coherence with dissipation",
+      "authors": [
+        "Debabrata Mondal, Lea F. Santos, and S. Sinha"
+      ],
+      "url": "https://journals.aps.org/prresearch/accepted/94077Yc6Gbe1ad9c28938de21c47fcf34ad6b1f19",
+      "status": "accepted",
+      "date": "2026-12-26",
+      "date_kind": "accepted_feed",
+      "evidence": "https://feeds.aps.org/rss/accepted/prresearch.xml",
+      "tags": [
+        "量子信息与基础"
       ]
     },
     {
@@ -40545,7 +40561,9 @@
       ],
       "abstract": "We propose a new concept for non-invasive, multiparametric liquid analysis based on nitrogen-vacancy (NV) center magnetometry, relaxometry, and surface-tethered magnetic nanoparticles. Magnetic nanoparticles are anchored to a diamond surface via DNA strands, forming nanoscale mechanical oscillators whose thermally driven motion is strongly influenced by the surrounding liquid environment. The resulting time-dependent magnetic fields couple to near-surface NV centers and are detected via optically detected magnetic resonance or changes in spin coherence time. By spatially patterning the diamond surface with regions functionalized by DNA tethers of different lengths, sequences, or chemical modifications, a single liquid is mapped onto a high-dimensional quantum response vector rather than a single scalar observable. Changes in viscosity, molecular adsorption, or chemical interactions modify the dynamics of magnetic nanoparticles in a region-specific manner, enabling differential sensing across the surface. We outline the physical transduction mechanism, discuss relevant scaling relations, and assess experimental feasibility using established wide-field NV magnetometry and relaxometry methods. The proposed platform combines quantum sensing with surface heterogeneity, offering a versatile route toward parallel, label-free liquid characterization.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "36332c050f9066a0002c45c878c7ab7dc0b8e24d4ed5b001b0f238c8dc2739cd",
+      "abstract_zh": "我们提出一种基于氮-空位（NV）中心磁强测量、弛豫测量和表面系留磁性纳米颗粒的非侵入式多参数液体分析新概念。磁性纳米颗粒通过DNA链锚定在金刚石表面，形成纳米尺度机械振荡器，其热驱动运动受到周围液体环境的强烈影响。由此产生的时间依赖磁场与近表面NV中心耦合，并通过光探测磁共振或自旋相干时间变化进行检测。通过在金刚石表面空间图案化不同长度、序列或化学修饰的DNA系链功能化区域，将单一液体映射到高维量子响应向量而非单一标量观测量。粘度、分子吸附或化学相互作用的变化以区域特异性方式改变磁性纳米颗粒的动力学，从而实现跨表面的差分传感。我们概述了物理转导机制，讨论了相关标度关系，并利用已建立的宽场NV磁强测量和弛豫测量方法评估了实验可行性。所提出的平台将量子传感与表面异质性相结合，为并行、无标记液体表征提供了一条通用途径。"
     },
     {
       "journal": "prxquantum",
@@ -40598,7 +40616,9 @@
       ],
       "abstract": "The amount of cyber threats is growing at an exponential rate, and intelligent network intrusion detection systems (NIDS) that can cope with high dimensional and complex network data, is essential. Traditional machine‐learning (ML) approaches might not be as effective to identify complex hidden correlations between traffic attributes and at identifying advanced and unseen attacks. In this paper we suggest a classical–quantum hybrid kernel framework that enhances network intrusion detection. Using principal component analysis (PCA), network traffic features are normalized and dimensionality reduced to be compatible with noisy intermediate‐scale quantum (NISQ) devices, whilst preserving over 95% of the variance in the data. The classification is achieved by a fidelity‐based quantum kernel with a classical support vector machine(SVM). The proposed hybrid quantum kernel support vector machine (QK‐SVM)is tested using two datasets, CIC‐IDS2017 and CICIoT2023. Experimental results, achieving accuracy up to 98.1%, F1‐score up to 0.98, and anomaly detection rate of 97.6% with linear and RBF‐SVM baselines, are comparable to that of Random Forest. The results are based on the Qiskit Aer simulator and do not reflect the performance on actual quantum devices.",
       "abstract_source": "Crossref",
-      "license": "http://creativecommons.org/licenses/by/4.0/"
+      "license": "http://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "6abe889d858460842689153cb7da4683f7d35c4f4c55550a1ea89425b7215708",
+      "abstract_zh": "网络威胁的数量正以指数级速度增长，能够应对高维复杂网络数据的智能网络入侵检测系统（NIDS）至关重要。传统的机器学习（ML）方法在识别流量属性之间复杂的隐藏关联以及识别高级和未见过的攻击方面可能不那么有效。在本文中，我们提出了一种经典—量子混合核框架，用于增强网络入侵检测。利用主成分分析（PCA），对网络流量特征进行归一化和降维，以使其与含噪中等规模量子（NISQ）设备兼容，同时保留数据中超过95%的方差。分类通过基于保真度的量子核与经典支持向量机（SVM）实现。所提出的混合量子核支持向量机（QK‐SVM）使用两个数据集CIC‐IDS2017和CICIoT2023进行了测试。实验结果显示，与线性和RBF‐SVM基线相比，准确率高达98.1%，F1分数高达0.98，异常检测率达到97.6%，与随机森林相当。结果基于Qiskit Aer模拟器，并不反映在实际量子设备上的性能。"
     },
     {
       "journal": "sciadv",
@@ -40640,7 +40660,9 @@
       ],
       "abstract": "We formulate the deterministic perturbative structure of the Dead Universe Theory (DUT) and identify the γA Growth Index, γa = (√5 − 1)/2 ≈ 0.618, as the deterministic prediction of its effective autonomous retraction formulation. This value is neither introduced as a fitted parameter nor imposed as an observational prior; rather, it emerges as the unique physically admissible root of the characteristic equation associated with the adopted retraction system. A complete microscopic derivation of this characteristic equation from the intrinsic retraction dynamics remains an open problem for subsequent analytical and computational investigation. Numerical confrontation within the declared scientific scope—comprising the local Hubble constraint and 37 independent fσ8 measurements—yields Δχ2 = −69.85, with γa held fixed.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "5bb221656581a09f81fa037732ecee76a741706fb996557a6795c42f2ce1a91f",
+      "abstract_zh": "我们构建了死宇宙理论（DUT）的确定性微扰结构，并确定γA增长指数γa = (√5 − 1)/2 ≈ 0.618为其有效自主收缩表述的确定性预测。该值既非作为拟合参数引入，也非作为观测先验施加；相反，它作为所采用收缩系统特征方程的唯一物理容许根而出现。从内在收缩动力学对该特征方程进行完整微观推导，仍是后续分析与计算研究的开放问题。在所述科学范围内进行的数值对照——包括局部哈勃约束和37个独立的fσ8测量——在γa保持固定的情况下得出Δχ2 = −69.85。"
     },
     {
       "journal": "aqt",
@@ -40742,7 +40764,9 @@
       ],
       "abstract": "Quantum computing promises transformative advances in computation, communication, sensing, and machine learning. Yet, the realization of large-scale fault-tolerant quantum computers remains hindered by the enormous overhead required for quantum error correction. This challenge raises a fundamental question: Must useful quantum computing wait until fully fault-tolerant quantum hardware becomes available? In this Perspective, we propose recoverable quantum computation (RQC), an information-centric paradigm for quantum computing with errors. Rather than requiring faithful preservation of the complete quantum state, RQC focuses on preserving the computational information required to accomplish a given task. A noisy quantum computation is task-level recoverable when its specified output can be inferred with prescribed accuracy and confidence using a finite, quantifiable recovery procedure. RQC may preserve quantum advantages if its overall computational cost is still lower than that of the best known classical method. We characterize recoverability through recovery overhead, task error, success probability, and end-to-end resource cost. We illustrate the framework using quantum Fourier transform period estimation on IBM quantum hardware and a conceptual example from quantum machine learning, demonstrating that useful computational information may remain recoverable despite significant physical errors. Building on these examples, we propose a preliminary classification of quantum applications according to their expected recoverability and outline a research roadmap toward a predictive theory of recoverability. RQC complements fault-tolerant quantum computing, error mitigation, quantum utility, and application-oriented benchmarking by separating the recovery of task-relevant information from the stronger claim of computational advantage.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "e3ac3f1514de96bb7b4a88f0a71d45074a1fefa0dc6ecdf476fd3b6d67d178dc",
+      "abstract_zh": "量子计算有望在计算、通信、传感和机器学习领域带来变革性进展。然而，大规模容错量子计算机的实现仍受制于量子纠错所需的巨大开销。这一挑战引出了一个根本性问题：有用的量子计算是否必须等到完全容错的量子硬件问世之后才能实现？在本视角文章中，我们提出可恢复量子计算（RQC），一种面向含误差量子计算的信息中心范式。RQC不要求忠实保持完整的量子态，而是专注于保留完成给定任务所需的计算信息。当一个含噪声量子计算能够通过有限、可量化的恢复程序，以规定的准确度和置信度推断出其指定输出时，该计算在任务层面上是可恢复的。如果RQC的总体计算成本仍低于已知最佳经典方法，则其可能保持量子优势。我们通过恢复开销、任务误差、成功概率和端到端资源成本来刻画可恢复性。我们利用IBM量子硬件上的量子傅里叶变换周期估计以及量子机器学习中的一个概念性示例来说明该框架，证明尽管存在显著的物理误差，有用的计算信息仍可能保持可恢复。在这些示例的基础上，我们根据预期的可恢复性提出了量子应用的初步分类，并勾勒了通向可恢复性预测理论的研究路线图。RQC通过将任务相关信息的恢复与计算优势这一更强主张区分开来，对容错量子计算、误差缓解、量子效用和面向应用的基准测试形成补充。"
     },
     {
       "journal": "avsqs",
@@ -40782,7 +40806,9 @@
       ],
       "abstract": "We investigate dipolar coupling fields in two square-lattice artificial spin ice (ASI) systems with different lattice constants using scanning probe microscopy based on a single nitrogen-vacancy (NV) center in diamond. This technique offers nanoscale spatial resolution, operates under ambient conditions, and provides quantitative stray field measurements, making it uniquely suited for studying nanoscale magnetic textures. Our approach combines fluorescence quenching imaging and continuous-wave optically detected magnetic resonance (cODMR). A comparison of the two ASI samples, which differ in their lattice constants of 1000 nm and 910 nm respectively, reveals differences in the appearance of ice-rule violations—deviations from the lowest energy configuration in ASI vertices. We attribute these variations to varying coupling strengths dictated by the lattice constant. From the cODMR data, we extract both axial and transverse components of the local magnetic field relative to the NV axis. Micromagnetic modeling of these measurements allows for an iterative determination of the external magnetic field orientation, the detection of subtle magnetization tilts induced by weak external fields (well below the nanomagnets’ switching threshold), and an estimation of the effective saturation magnetization, thereby accounting for deviations in nanomagnet dimensions. These findings provide crucial insights into the tunable magnetic interactions in ASI, paving the way for the design of advanced magnonic and spintronic devices.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "2f1aae78b1f6f7c285651f0faec925e0163ad0f76acc95a042cb672eba104d96",
+      "abstract_zh": "我们利用基于金刚石中单个氮-空位（NV）中心的扫描探针显微术，研究了两种具有不同晶格常数的正方晶格人工自旋冰（ASI）系统中的偶极耦合场。该技术具有纳米级空间分辨率，可在环境条件下工作，并能提供定量的杂散场测量，因此特别适合于研究纳米级磁织构。我们的方法结合了荧光猝灭成像和连续波光探测磁共振（cODMR）。对两种晶格常数分别为1000 nm和910 nm的ASI样品进行比较，揭示了冰规则违反——即ASI顶点处偏离最低能量构型的现象——在表现上的差异。我们将这些变化归因于由晶格常数决定的耦合强度差异。从cODMR数据中，我们提取了相对于NV轴的局部磁场的轴向分量和横向分量。对这些测量进行微磁建模，可以迭代确定外加磁场取向，检测由弱外场（远低于纳米磁体翻转阈值）引起的细微磁化倾斜，并估算有效饱和磁化强度，从而解释纳米磁体尺寸的偏差。这些发现为理解ASI中可调谐的磁相互作用提供了关键见解，为设计先进的磁振子和自旋电子器件铺平了道路。"
     },
     {
       "journal": "prxquantum",
@@ -40940,7 +40966,9 @@
       ],
       "abstract": "Engineering CAR T-cell phenotypes through combinations of intracellular signaling domains is a promising therapeutic strategy, but the resulting combinatorial design space is vast and experimentally undersampled. This creates a data-constrained learning problem that limits the effectiveness of classical machine learning approaches. To address this challenge, we apply a projected quantum kernel (PQK) method, which uses quantum circuits to transform classical data into an enriched feature representation that can be analyzed using classical kernel methods. Using a 61-qubit gate-based quantum computer, we present a large-scale experimental application of PQK to classify CAR T-cell cytotoxicity. While overall performance is comparable to classical kernels, PQK-based models achieve improved predictive accuracy for specific signaling motifs and domain positions, particularly in low-information regimes. These results demonstrate how hybrid quantum–classical learning approaches can uncover biologically relevant patterns in data-sparse, combinatorial settings, highlighting the potential of near-term quantum computing for guiding the design of synthetic immune receptors.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "6aad85043548bf55db0455cb38dac88827cde443478db33a7f819135479655c9",
+      "abstract_zh": "通过组合胞内信号结构域来工程化CAR T细胞表型是一种有前景的治疗策略，但由此产生的组合设计空间巨大且实验采样不足。这造成了一个数据受限的学习问题，限制了经典机器学习方法的有效性。为应对这一挑战，我们应用了投影量子核（PQK）方法，该方法使用量子电路将经典数据转换为可用经典核方法分析的增强特征表示。利用一台61量子比特的基于门的量子计算机，我们展示了PQK用于分类CAR T细胞细胞毒性的大规模实验应用。虽然整体性能与经典核相当，但基于PQK的模型对特定信号基序和结构域位置实现了更高的预测准确率，尤其是在低信息条件下。这些结果表明，混合量子–经典学习方法如何在数据稀疏的组合环境中揭示生物学相关模式，凸显了近 term 量子计算在指导合成免疫受体设计方面的潜力。"
     },
     {
       "journal": "qreports",
@@ -40959,7 +40987,9 @@
       ],
       "abstract": "This paper develops a Lorentz-covariant Double Coupled Field (DCF) framework in which a relativistic matter carrier is represented by eight real degrees of freedom organized as two quaternionic coordinates. Starting from coupled real fields, the construction establishes a real Cl(1,3) representation, an internal unit-quaternion symmetry Sp(1) ≅ SU(2), where Sp(1) denotes the group of unit quaternions, together with chirality and controlled Dirac and Schrödinger–Pauli limits. The work investigates the hypothesis that complex structures appearing in standard quantum formulations may represent compact descriptions of underlying coupled real degrees of freedom. The present results establish a consistent classical framework and its limiting correspondence with established relativistic quantum structures; they do not constitute a complete Poincaré-covariant quantum field theory, do not derive the spin–statistics connection, and do not claim experimentally distinguished predictions from the linear Dirac limit. Nonlinear DCF sectors, internal dynamics, and possible two-particle extensions are identified as directions for future investigation. The manuscript distinguishes three theoretical levels: the classical DCF ontology, a conditional full-Sp(1) extension, and a quantized two-particle extension; these levels are kept explicitly separate throughout the analysis.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "bf83b82c780dd4b9dbf6f5b75b1033830380a55ddff08ede7c139cf5a187bda9",
+      "abstract_zh": "本文构建了一个洛伦兹协变双耦合场（DCF）框架，其中相对论性物质载体由八个实自由度表示，组织为两个四元数坐标。从耦合实场出发，该构造建立了一个实Cl(1,3)表示、一个内部单位四元数对称性Sp(1) ≅ SU(2)，其中Sp(1)表示单位四元数群，以及手性和受控的狄拉克与薛定谔–泡利极限。本工作研究了如下假设：标准量子表述中出现的复结构可能代表底层耦合实自由度的紧凑描述。当前结果建立了一个自洽的经典框架及其与已确立的相对论量子结构的极限对应关系；它们不构成完整的庞加莱协变量子场论，不推导自旋–统计关联，也不声称从线性狄拉克极限获得实验上可区分的预测。非线性DCF扇区、内部动力学以及可能的双粒子扩展被确定为未来研究的方向。手稿区分了三个理论层次：经典DCF本体论、条件性全Sp(1)扩展以及量子化双粒子扩展；这些层次在整个分析中始终保持明确分离。"
     },
     {
       "journal": "npjqi",
@@ -41060,7 +41090,9 @@
       ],
       "abstract": "Weak values provide a powerful framework for characterizing quantum systems. Their experimental extraction conventionally relies on weak conditioned von Neumann measurements, involving weak interactions and meter states that increase experimental complexity and often limit measurement efficiency. Here we introduce a method to fully characterize weak values in a generalized Mach–Zehnder interferometer employing neither meter states nor weak interactions. We experimentally demonstrate the technique in matter-wave interferometry. We identify anomalous weak values and, equivalently, negative quasiprobability distributions, which reflect the nonclassical behavior of the quantum system. The approach relies uniquely on intensity measurements at the output ports of the interferometer combined with controlled relative phase shifts between the paths. The absence of meter states enables considerable simplification of the setup and shorter measurement times, while preserving full access to weak values with comparable or increased accuracy. The scheme is directly applicable to a broad class of experiments involving two-level quantum systems.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "d26e0b33901544025e00bf04a61b77a88976344990fc137dcf60c4a08e54b486",
+      "abstract_zh": "弱值 为表征量子系统提供了强大的框架。其 实验提取 传统上依赖于弱条件冯·诺依曼测量，涉及弱相互作用和 测量仪器态，这增加了实验复杂性，并常常限制测量效率。在此，我们引入一种在广义马赫–曾德尔干涉仪中完全表征弱值的方法，既不使用测量仪器态，也不使用弱相互作用。我们在物质波干涉测量中实验演示了该技术。我们识别出反常弱值，并且等价地，识别出负准概率分布，它们反映了量子系统的非经典行为。该方法独特地依赖于干涉仪输出端口处的强度测量，并结合路径之间受控的相对相移。测量仪器态的缺失使得装置得以显著简化，测量时间更短，同时保持对弱值的完全获取，并具有相当或更高的精度。该方案可直接应用于涉及两能级量子系统的一大类实验。"
     },
     {
       "journal": "npjqi",
@@ -41130,7 +41162,9 @@
       ],
       "abstract": "Quantum systems are inevitably open, continually exchanging energy and information with the surrounding environment. This interaction leads to decoherence and decay of quantum states. In complex systems, formed by many particles, decay can become correlated and enhanced. A fundamental question then arises: what is the maximal decay rate of a large quantum system, and how does it scale with its size? Computing this rate exactly is as hard as finding the ground-state energy of a generic spin Hamiltonian—a notoriously intractable problem. Here we exploit this correspondence to establish rigorous and general upper and lower bounds on the maximal decay rate. These bounds are universal, as they hold for a broad class of Markovian many-body quantum systems. For many physically relevant systems, the bounds are asymptotically tight, resulting in exact scaling laws with system size. Specifically, for large atomic arrays in free space, these scalings depend only on the dimensionality of the array and are insensitive to details at short length scales. The scaling laws set fundamental limits on the decay rates of all quantum states, shed light on the behaviour of generic driven-dissipative systems, and may ultimately constrain the scalability of quantum processors and simulators based on atomic arrays.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "6b00d41f3b9c38ef44479a2ef39b011d5c4963dd1f0a5620b7dc5f6856876c86",
+      "abstract_zh": "量子系统不可避免地是开放的，不断与周围环境交换能量和信息。这种相互作用导致量子态的退相干和衰减。在由许多粒子组成的复杂系统中，衰减可能变得关联并增强。于是出现了一个基本问题：大型量子系统的最大衰减率是多少，以及它如何随其尺寸缩放？精确计算这一速率与寻找一般自旋哈密顿量的基态能量一样困难——这是一个出了名地难以处理的问题。在此，我们利用这种对应关系，为最大衰减率建立严格且普遍的上界和下界。这些界是普适的，因为它们适用于一大类马尔可夫多体量子系统。对于许多物理相关的系统，这些界是渐近紧致的，从而给出随系统尺寸变化的精确标度律。具体而言，对于自由空间中的大型原子阵列，这些标度仅取决于阵列的维度，而对短长度尺度上的细节不敏感。这些标度律为所有量子态的衰减率设定了基本限制，揭示了通用驱动-耗散系统的行为，并可能最终限制基于原子阵列的量子处理器和模拟器的可扩展性。"
     },
     {
       "journal": "epjqt",
@@ -41242,7 +41276,9 @@
       ],
       "abstract": "Quantum sensing provides new opportunities for virus detection by translating nanoscale biological interactions into measurable quantum observables. This work presents a framework for quantum sensing of viruses built upon semiconductor biosensing foundations, where viruses are treated as electrically polarizable particles characterized through their intrinsic electrical and dielectric properties. Extending this concept to nitrogen-vacancy (NV) centers in diamond, an electrically assisted sensing mechanism is proposed in which an applied electrical excitation polarizes the virus, producing localized electromagnetic perturbations that can interact with a nearby NV center. The resulting quantum response may be observed through differential Stark-modulated ODMR frequency shifts, electric-field-induced spin-phase responses, and complementary ODMR-contrast changes. Importantly, the applied electrical excitation may also directly perturb the NV center, requiring separation of the bias-induced sensor response from the additional virus-associated contribution. A bias-assisted differential measurement is therefore introduced, leading to a multidimensional virus-associated quantum signature. This signature provides a unified framework for virus detection and, following experimental calibration and validation, may potentially enable virus-type discrimination and quantification. By connecting established semiconductor-based electrical virus characterization with NV-center quantum observables, this work provides a theoretical and experimental pathway toward label-free quantum virus sensing while identifying the key challenges associated with nanoscale coupling, electrical bias, environmental noise, and experimental implementation.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "7aaf3427fbb779e8cd7b602990ee6de88c06e358fff47b1d73c9af64b0720477",
+      "abstract_zh": "量子传感通过将纳米尺度的生物相互作用转化为可测量的量子可观测量，为病毒检测提供了新机遇。本工作提出了一种建立在半导体生物传感基础之上的病毒量子传感框架，其中病毒被视为可通过其固有电学和介电特性加以表征的电可极化粒子。将该概念扩展至金刚石中的氮-空位（NV）中心，提出了一种电辅助传感机制，其中施加的电激励使病毒极化，产生可与附近NV中心相互作用的局域电磁扰动。由此产生的量子响应可通过差分斯塔克调制ODMR频移、电场诱导的自旋相位响应以及互补的ODMR对比度变化加以观测。重要的是，施加的电激励也可能直接扰動NV中心，因此需要将偏置诱导的传感器响应与额外的病毒相关贡献分离开来。为此引入了偏置辅助差分测量，从而获得多维度的病毒相关量子特征。该特征为病毒检测提供了统一框架，并在经过实验校准与验证后，可能有望实现病毒类型的判别与定量。通过将既有的基于半导体的电学病毒表征与NV中心量子可观测量相连接，本工作为实现无标记量子病毒传感提供了理论与实验路径，同时指出了与纳米尺度耦合、电偏置、环境噪声及实验实施相关的关键挑战。"
     },
     {
       "journal": "sciadv",
@@ -43619,96 +43655,6 @@
       "abstract": "Physics describes evolution, causal structure, and measurement outcomes, but lacks an accepted physical account of why one outcome-conditioned quantum situation is actual as the present. This article develops a conditional account within the reconstruction program, which places a premetric relational layer prior to spacetime dynamics. Conventional evolution specifies how states are related once a state space, time parameter, and dynamical law are supplied; continued admissible reconstruction addresses the prior realization question of which identities, laws, and successor records can remain physically well defined. The Indefinite Reconstruction Stability Principle requires readable structures and laws to survive admissible continuation and to ignore unobservable distinctions. A present is proposed to be the outcome-conditioned quantum read-out of an IRSP-stable, history-bearing reconstruction boundary. Because the underlying relational record need not factorize, its read-out is generally entangled. Admissible successors are represented by a quantum instrument; one stable record sector and its conditioned state constitute the next present without an external observer. A worked qubit measurement and a Bell-pair example connect this architecture to standard laboratory quantum science. Given an operational event-identity bridge, positivity, normalization, exclusive additivity, and a Hilbert-space read-out, Gleason representation fixes the Born form conditionally. Linear history composition implies no genuine third-order successor interference. Proper ancestry inheritance supplies conditional acyclicity, stable small-step channels recover standard effective dynamics, and spacelike confluence replaces a preferred global simultaneity surface. The result is a reconstructional architecture of present actuality with explicit premises and failure conditions, but no fitted collapse rate or microscopic actualization threshold.",
       "abstract_source": "Crossref",
       "license": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "journal": "sciadv",
-      "doi": "10.1126/sciadv.aee5141",
-      "title": "Repulsive inverse-distance interatomic interaction from many-body quantum electrodynamics",
-      "authors": [
-        "Loris Di Cairano",
-        "Matteo Gori",
-        "Reza Karimpour",
-        "Alexandre Tkatchenko"
-      ],
-      "url": "https://doi.org/10.1126/sciadv.aee5141",
-      "status": "published",
-      "date": "2026-08-28",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1126/sciadv.aee5141",
-      "tags": [
-        "量子物理"
-      ]
-    },
-    {
-      "journal": "prx",
-      "doi": "10.1103/cbrd-ssnm",
-      "title": "Quantum Thermal State Preparation for Near-Term Quantum Processors",
-      "authors": [
-        "Jerome Lloyd",
-        "Dmitry A. Abanin"
-      ],
-      "url": "https://doi.org/10.1103/cbrd-ssnm",
-      "status": "published",
-      "date": "2026-08-28",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1103/cbrd-ssnm",
-      "tags": [
-        "量子硬件",
-        "量子信息与基础"
-      ],
-      "abstract": "Preparation of quantum thermal states of many-body systems is a key computational challenge for quantum processors, with applications in physics, chemistry, and classical optimization. We provide a simple and efficient algorithm for thermal state preparation, combining engineered bath resetting and modulated system-bath coupling to derive a quantum channel approximately satisfying quantum detailed balance relations. We show that the fixed point σ ^ of the channel approximates the Gibbs state as ∥ σ ^ − σ ^ β ∥ ∼ θ 2 , where θ is the system-bath coupling and σ ^ β ∝ e − β H ^ S . We provide extensive numerics, for the example of the 2D quantum Ising model, confirming that the protocol successfully prepares the thermal state throughout the finite-temperature phase diagram, including near the quantum phase transition. Simulations for free-fermion systems provide further evidence for the accuracy of the protocol for large system sizes in the weak-coupling limit. Our algorithm provides a path to efficient quantum simulation of quantum-correlated states at finite temperature with current and near-term quantum processors.",
-      "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "journal": "prx",
-      "doi": "10.1103/3zmg-276c",
-      "title": "Observing the Spatial and Temporal Evolution of Exciton Wave Functions in Organic Semiconductors",
-      "authors": [
-        "Marcel Theilen, Siegfried Kaidisch, Monja Stettner, Sarah Zajusch, Eric Fackelman, Alexa Adamkiewicz, Robert Wallauer, Andreas Windischbacher, Christian S. Kern, Michael G. Ramsey, François C. Bocquet, Serguei Soubatch, F. Stefan Tautz, Ulrich Höfer, and Peter Puschnig"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/3zmg-276c",
-      "status": "published",
-      "date": "2026-08-28",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/prx.xml",
-      "tags": [
-        "量子模拟与多体"
-      ]
-    },
-    {
-      "journal": "prxquantum",
-      "doi": "10.1103/lrqp-pnl1",
-      "title": "Holographic Duality Between Bulk Topological Order and Boundary Mixed-State Order",
-      "authors": [
-        "Tsung-Cheng Lu, Yu-Jie Liu, Sarang Gopalakrishnan, and Yizhi You"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/lrqp-pnl1",
-      "status": "published",
-      "date": "2026-08-28",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/prxquantum.xml",
-      "tags": [
-        "量子模拟与多体"
-      ]
-    },
-    {
-      "journal": "sciadv",
-      "doi": "10.1126/sciadv.aef1257",
-      "title": "A quadratic-scaling algorithm with guaranteed convergence for quantum coupled-channel calculations",
-      "authors": [
-        "Hubert J. Jóźwiak",
-        "Md Muktadir Rahman",
-        "Timur V. Tscherbul"
-      ],
-      "url": "https://doi.org/10.1126/sciadv.aef1257",
-      "status": "published",
-      "date": "2026-08-28",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1126/sciadv.aef1257",
-      "tags": [
-        "量子信息与基础"
-      ]
     }
   ],
   "sources": [
@@ -43775,7 +43721,8 @@
     {
       "source": "qst",
       "kind": "crossref",
-      "ok": false
+      "ok": true,
+      "count": 40
     },
     {
       "source": "quantum",
@@ -43979,7 +43926,7 @@
       "source": "prresearch",
       "kind": "accepted",
       "ok": true,
-      "count": 28
+      "count": 27
     },
     {
       "source": "prapplied",
