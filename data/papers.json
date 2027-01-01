@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "papers": [
+    {
+      "journal": "prapplied",
+      "doi": "10.1103/9yqx-y9q5",
+      "title": "Three-wave-mixing vacuum squeezing in a SNAIL-based traveling-wave parametric amplifier with alternating flux polarity",
+      "authors": [
+        "Isita Chatterjee, Pegah Darvehi, Antonio Orsi, Anna Levochkina, Pasquale Mastrovito, Gwenael Le Gal, Arpit Ranadive, Giulio Cappelli, Alberto Porzio, Francesco Tafuri, Davide Massarotti, and Martina Esposito"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/9yqx-y9q5",
+      "status": "published",
+      "date": "2026-12-31",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/prapplied.xml",
+      "tags": [
+        "量子测量",
+        "量子信息与基础"
+      ]
+    },
     {
       "journal": "prb",
       "doi": "10.1103/c4ht-677j",
@@ -14,6 +31,23 @@
       "date_kind": "publisher_feed",
       "evidence": "https://feeds.aps.org/rss/recent/prb.xml",
       "tags": [
+        "量子信息与基础"
+      ]
+    },
+    {
+      "journal": "prapplied",
+      "doi": "10.1103/zzmx-vbbk",
+      "title": "Real-time heralded non-Gaussian teleportation resource-state generator",
+      "authors": [
+        "Joseph C. Chapman, Yanbao Zhang, Joseph M. Lukens, Alberto M. Marino, Eugene Dumitrescu, Yan Wang, and Nicholas A. Peters"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/zzmx-vbbk",
+      "status": "published",
+      "date": "2026-12-31",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/prapplied.xml",
+      "tags": [
+        "量子通信",
         "量子信息与基础"
       ]
     },
@@ -61,6 +95,23 @@
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "abstract_hash": "e548498e97221911ff897a3e90bd13ada65913676d99aeee4c4b98e31395cd0c",
       "abstract_zh": "哈密顿动力学的实验实现通常受到与环境相互作用产生的耗散噪声的影响。这引出了一个问题：仅利用对系统观测到的时间演化的访问，是否能够检测此类耗散的存在或缺失。我们考虑以下判定问题：在仅能黑箱访问由未知的时间无关林德布拉德算符 L 生成的时间演化通道 e t L 的条件下，判断该动力学是纯哈密顿的，还是包含在归一化弗罗贝尼乌斯范数下大小至少为 ϵ 的耗散。我们给出一个随机化程序，使用总演化时间 O ( ϵ − 1 ) 解决该任务，这在信息论上是最优的。该保证在以下假设下成立：林德布拉德生成元具有有界强度，且其耗散部分具有有界度的常数局域性。我们的工作为检测实验实现的量子动力学中的耗散噪声提供了一种实用方法。"
+    },
+    {
+      "journal": "prapplied",
+      "doi": "10.1103/rdjr-c5dp",
+      "title": "Linear-optical Bell-state measurement for rotation-symmetric cat codes",
+      "authors": [
+        "Issa Oe, Suguru Endo, and Rui Asaoka"
+      ],
+      "url": "https://link.aps.org/doi/10.1103/rdjr-c5dp",
+      "status": "published",
+      "date": "2026-12-31",
+      "date_kind": "publisher_feed",
+      "evidence": "https://feeds.aps.org/rss/recent/prapplied.xml",
+      "tags": [
+        "量子通信",
+        "量子信息与基础"
+      ]
     },
     {
       "journal": "prxquantum",
@@ -120,6 +171,24 @@
       "evidence": "https://feeds.aps.org/rss/recent/prb.xml",
       "tags": [
         "量子信息与基础"
+      ]
+    },
+    {
+      "journal": "aqt",
+      "doi": "10.1002/qute.70616",
+      "title": "Gaussian Reservoir Computing with a Hybrid Cavity Magnomechanical System",
+      "authors": [
+        "Hajar Assil",
+        "Abderrahim El Allati",
+        "Gian Luca Giorgi"
+      ],
+      "url": "https://doi.org/10.1002/qute.70616",
+      "status": "published",
+      "date": "2026-12-31",
+      "date_kind": "publication",
+      "evidence": "https://api.crossref.org/works/10.1002/qute.70616",
+      "tags": [
+        "量子研究"
       ]
     },
     {
@@ -1370,7 +1439,9 @@
       ],
       "abstract": "Quantum key distribution (QKD) networks represent a foundational step toward the future quantum internet and have become a focus of intensive research. By analogy with the architecture of classical optical networks, we can observe that the high-capacity backbone typically relies on complex external modulation, while the cost-sensitive access layer prefers simpler, more compact, and more economical direct modulation. As the cornerstone of quantum networks, today’s QKD networks share this backbone-access hierarchy, yet their implementations remain heavily reliant on external modulators, leaving a clear ecological niche unfilled for directly modulated QKD in the access layer. Here, we propose and experimentally demonstrate the first fully modulator-free, full-degree-of-freedom direct-modulation QKD architecture that fills this niche. The transmitter combines optical injection locking with coherent optical interference to achieve simultaneous phase and intensity control without external modulators, enabling arbitrary quantum-state preparation while preserving inherent compatibility with standard time-bin-encoding receivers. Built with relatively inexpensive laser diodes and passive optical components, our experimental implementation achieves a secure key rate of 4.78 kbps at 30 dB channel loss, matching the performance of conventional modulator-based systems. By filling the long-standing direct-modulation niche in the QKD ecosystem, this work delivers a practical solution to the access-layer deployment challenge and opens a viable new direction for compact, scalable QKD implementation.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "571fab62b2718dd254abbcd0b4c7f77d7202be155bf08169e34aa3d88ca1bc5d",
+      "abstract_zh": "量子密钥分发（QKD）网络是迈向未来量子互联网的基础性一步，已成为深入研究的焦点。类比经典光网络的架构，我们可以观察到，高容量骨干网通常依赖复杂的外部调制，而对成本敏感的接入层则更倾向于更简单、更紧凑、更经济的直接调制。作为量子网络的基石，当今的QKD网络同样具有这种骨干—接入分层结构，然而其实现仍严重依赖外部调制器，使得接入层中直接调制QKD的明确生态位始终未被填补。在此，我们提出并实验演示了首个完全无调制器、全自由度的直接调制QKD架构，填补了这一空白。该发射端将光注入锁定与相干光干涉相结合，无需外部调制器即可同时实现相位与强度控制，从而能够制备任意量子态，同时保持与标准时间仓编码接收端的固有兼容性。我们的实验实现采用相对廉价的激光二极管和无源光学元件构建，在30 dB信道损耗下实现了4.78 kbps的安全密钥率，与基于传统调制器的系统性能相当。通过填补QKD生态系统中长期存在的直接调制空白，本工作为接入层部署难题提供了实用解决方案，并为紧凑、可扩展的QKD实现开辟了一条可行新方向。"
     },
     {
       "journal": "npjqi",
@@ -1456,7 +1527,9 @@
       ],
       "abstract": "Collective coherent (CC) noise poses challenges for fault-tolerant error correction (FTEC), as it is not captured by conventional stochastic noise models. Constant-excitation (CE) codes are inherently immune to CC errors, but a fault-tolerant framework for operating these codes under circuit-level noise has not yet been established. Here, we develop an FTEC framework for CE CSS codes based on dual-rail concatenation. We show that conventional transversal CNOT gates violate the CE constraint and develop CE-preserving logical CNOT gates together with modified Shor- and Steane-type syndrome extraction schemes using zero-controlled NOT gates and CE-compatible ancilla states. We further develop an extended stabilizer simulation algorithm that tracks both stochastic and CC noise. Using this framework, we identify small distance-3 CE CSS codes demonstrate that the [[14, 1, 3]] code maintains robust performance under coherent noise. Our results establish a fault-tolerant framework for CE codes under circuit-level noise and demonstrate their potential for quantum processors affected by CC noise.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "c42b979f172f4e63da036cc38560aef0779f5e16810f0e7d9c7984e59cf3cd54",
+      "abstract_zh": "集体相干（CC）噪声对容错纠错（FTEC）构成挑战，因为传统随机噪声模型无法捕捉这种噪声。恒定激发（CE）码本质上对CC错误免疫，但尚未建立在电路级噪声下操作这些码的容错框架。在此，我们基于双轨级联为CE CSS码开发了一个FTEC框架。我们表明传统的横向CNOT门违反CE约束，并开发了保持CE的逻辑CNOT门，以及使用零控NOT门和CE兼容辅助态的改进型Shor型和Steane型伴随式提取方案。我们进一步开发了一种扩展的稳定子模拟算法，可同时追踪随机噪声和CC噪声。利用该框架，我们识别出小的距离-3 CE CSS码，并证明[[14, 1, 3]]码在相干噪声下保持稳健性能。我们的结果建立了电路级噪声下CE码的容错框架，并展示了其在受CC噪声影响的量子处理器中的潜力。"
     },
     {
       "journal": "npjqi",
@@ -1477,7 +1550,9 @@
       ],
       "abstract": "The measurement-device-independent quantum key distribution (MDI-QKD) protocol removes the trust condition from the inter repeaters, while its continuous-variable (CV) version, when proposed, benefited from its deterministic nature, compatibility with classical devices, and showed high rates for short-range local area networks (LANs). Whilst the theoretical backbone of the CV-MDI-QKD protocol is well established, its secure transmission range remains limited for practical LANs. In this study, we propose an enhanced scheme for the CV-MDI-QKD protocol by using Gottesman-Kitaev-Preskill (GKP) oscillator-to-oscillator codes, where both loss error and operation error are suppressed to below the break-even point, without any delays caused by classical heralding signals. Specifically, the proposed scheme, which correlates the noises of the data and ancilla via a pair of symplectic transforms, extracts the error syndromes from stabilizer measurements on the ancilla mode and informs the data mode for a corrective displacement. Numerical analysis shows the composable finite-size security of the protocol under the collective attack, encompassing noiseless and noisy GKP states, with both wired and wireless configurations. Besides, we demonstrate that the residual errors of the GKP code can be further reduced by the concatenation method but it has a trade-off between the number of layers and the finite GKP squeezing.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "79108b43e2353400445b86ca44c1ea6a4a20c602458a5c906021b348611951f6",
+      "abstract_zh": "测量设备无关量子密钥分发（MDI-QKD）协议消除了对中间中继器的信任条件，而其连续变量（CV）版本在提出时得益于其确定性特性、与经典设备的兼容性，并在短距离局域网（LAN）中展现出高速率。尽管CV-MDI-QKD协议的理论基础已充分建立，但其安全传输距离对于实际局域网仍然有限。在本研究中，我们提出一种增强的CV-MDI-QKD协议方案，采用Gottesman-Kitaev-Preskill（GKP）振荡器到振荡器编码，其中损耗误差和操作误差均被抑制到盈亏平衡点以下，且不会因经典宣告信号而产生任何延迟。具体而言，所提方案通过一对辛变换将数据模式和辅助模式的噪声相关联，从辅助模式上的稳定子测量中提取误差伴随式，并通知数据模式进行校正位移。数值分析表明，该协议在集体攻击下具有可组合的有限码长安全性，涵盖无噪声和有噪声GKP态，并适用于有线和无线配置。此外，我们证明GKP码的残余误差可通过级联方法进一步降低，但在层数与有限GKP压缩之间存在权衡。"
     },
     {
       "journal": "npjqi",
@@ -1558,7 +1633,9 @@
       ],
       "abstract": "Low-frequency excess noise serves as a sensitive probe of dissipation in quantum Hall effect (QHE) devices, providing an alternative path to verify the approach of the quantization condition. This work demonstrates the technical feasibility of performing low-frequency (100 mHz to tens of Hz) excess voltage noise measurements on metrology-grade GaAs and epitaxial graphene QHE devices within a cryogen-free dilution refrigerator, using a two-channel correlation spectrum analyzer. Outside the quantized regime, voltage spectra are dominated by flicker noise, which is strongly suppressed as the dissipationless state is established. Cross-correlation measurements between different voltage terminals provide data that can qualify physical models about the origin of $1/f$ 1 / f noise in graphene devices. The current setup achieves a quantization status assessment sensitivity of 10 −5 in relative deviation, highlighting its potential utility for assessing integrated circuits like quantum Hall array resistance standards, where direct access to the longitudinal resistance of the individual elements is unavailable.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "e911b6db5ab271fe5589ee88bcdabd410ad47ae09625ec804a1f9d334e14d529",
+      "abstract_zh": "低频过量噪声是量子霍尔效应（QHE）器件中耗散的一种灵敏探针，为验证量子化条件的逼近提供了另一条途径。本工作展示了在无制冷剂稀释制冷机中，使用双通道相关频谱分析仪对计量级GaAs和外延石墨烯QHE器件进行低频（100 mHz至数十Hz）过量电压噪声测量的技术可行性。在量子化区域之外，电压谱由闪烁噪声主导，随着无耗散状态的建立，该噪声被强烈抑制。不同电压端子之间的互相关测量提供了可用于验证石墨烯器件中\\(1/f\\)噪声起源物理模型的数据。当前装置实现了相对偏差为10⁻⁵的量子化状态评估灵敏度，凸显了其在评估诸如量子霍尔阵列电阻标准等集成电路方面的潜在效用，而在这类器件中无法直接获取单个元件的纵向电阻。"
     },
     {
       "journal": "aqt",
@@ -1620,7 +1697,9 @@
       ],
       "abstract": "Quantum simulation of molecular electronic structure is one of the most promising applications of quantum computing. However, achieving chemically accurate predictions for strongly correlated systems requires quantum phase estimation (QPE) on fault-tolerant quantum computing (FTQC) devices. Existing resource estimates for typical FTQC architectures suggest that such calculations demand millions of physical qubits, thereby placing them beyond the reach of near-term devices. Here, we investigate the feasibility of performing QPE for chemically relevant molecular systems in an early-FTQC regime, characterized by partial fault tolerance, constrained qubit budgets, and limited circuit depth. Our framework is based on single-ancilla, Trotter-based QPE implementations combined with partially randomized time evolution. Within this framework, we develop a novel Hamiltonian optimization strategy, termed unitary weight concentration, that reduces algorithmic cost by reshaping linear-combination-of-unitaries representations. Applying this framework to active-space models of iron-sulfur clusters, cytochrome P450 active sites, and CO 2 -utilization catalysts, we perform end-to-end resource estimation using the latest version of the space-time efficient analog rotation (STAR) architecture. Our results indicate that ground-state energy estimation for active spaces of approximately 20–50 spatial orbitals—well beyond the reach of classical full configuration interaction—is achievable using ∼ 10 5 physical qubits per processor, with run times on the order of days to weeks. These findings demonstrate that while full-fledged fault-tolerant quantum computers will be required for even larger molecular simulations, chemically meaningful quantum chemistry problems are already within reach in an experimentally relevant, early-FTQC regime.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "abstract_hash": "b2adb8ffd1f4169fa00bfe67264b877133c4e9946cb6b2e9d296d502607606b5",
+      "abstract_zh": "分子电子结构的量子模拟是量子计算最有前景的应用之一。然而，要对强关联体系实现化学精度预测，需要在容错量子计算（FTQC）设备上执行量子相位估计（QPE）。现有针对典型FTQC架构的资源估算表明，此类计算需要数百万个物理量子比特，因而超出了近期设备的能力范围。在此，我们研究了在早期FTQC阶段——其特征为部分容错、量子比特预算受限以及电路深度有限——对具有化学相关性的分子体系执行QPE的可行性。我们的框架基于单辅助比特、基于Trotter的QPE实现，并结合部分随机化的时间演化。在该框架内，我们提出了一种新颖的哈密顿量优化策略，称为酉权重集中，通过重塑线性组合酉算符表示来降低算法成本。将该框架应用于铁硫簇、细胞色素P450活性位点以及CO2利用催化剂的活性空间模型，我们使用最新版本的时空高效模拟旋转（STAR）架构进行了端到端资源估算。我们的结果表明，对于约20–50个空间轨道的活性空间——远超经典全组态相互作用的能力范围——其基态能量估计可在每个处理器约10^5个物理量子比特、运行时间为数天至数周的条件下实现。这些发现表明，尽管更大规模的分子模拟仍需要完全成熟的容错量子计算机，但在实验相关的早期FTQC阶段，具有化学意义的量子化学问题已经触手可及。"
     },
     {
       "journal": "npjqi",
@@ -1657,7 +1736,9 @@
       ],
       "abstract": "Starting points for silicon-based quantum devices can be δ -layers of dopants from group V in the periodic table. Deterministic doping leading to few-atom devices requires these layers to be ultrathin. A recent breakthrough has been to use arsenic rather than phosphorous as dopant, which together with optimized heat treatments has yielded δ -layers acting as quantum wells with widths down to 0.5 nm inferred from magneto-transport and angle-resolved photoemission, techniques sensitive to the conduction electrons only. These widths are considerably smaller than the resolution-limited chemical thickness of 2 nm from the standard measurement technique, namely secondary-ion mass spectroscopy, and so leaves open the question of whether the dopant layers are indeed as thin as the extent of the conduction electron wavefunctions perpendicular to the layers. Here, we present resonant-contrast X-ray reflectometry experiments and analysis—including both full modeling and a simple perturbation approach—to demonstrate that the sub-nm electronic thickness of the δ -layers corresponds to sub-nm chemical thickness. We take advantage of the change in the scattering factor of atoms as their core level resonances are scanned by varying the X-ray energy. In combination with X-ray fluorescence imaging, this enables non-destructive three-dimensional elemental characterization of nano-structured quantum devices.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "5f2a44ab7335d3b9faf5bc2d72f2fb76c4142385f358e4e09997ce49d2d82b06",
+      "abstract_zh": "硅基量子器件的起点可以是元素周期表中第V族掺杂剂的δ层。要实现通向少原子器件的确定性掺杂，这些层必须超薄。最近的一项突破是使用砷而非磷作为掺杂剂，结合优化的热处理，已获得可作为量子阱的δ层，其宽度低至0.5 nm，这是通过磁输运和角分辨光电子能谱推断得出的，这些技术仅对传导电子敏感。这些宽度远小于标准测量技术——二次离子质谱——所给出的受分辨率限制的化学厚度2 nm，因此留下了一个问题：掺杂层是否真的像垂直于层面的传导电子波函数延展范围那样薄。在此，我们展示共振对比X射线反射率实验及分析——包括完整建模和简单微扰方法——以证明δ层的亚纳米电子厚度对应于亚纳米化学厚度。我们利用了当通过改变X射线能量扫描原子核心能级共振时其散射因子的变化。结合X射线荧光成像，这实现了纳米结构量子器件的非破坏性三维元素表征。"
     },
     {
       "journal": "npjqi",
@@ -1758,7 +1839,9 @@
       ],
       "abstract": "The orbital, spin and valley degrees of freedom in silicon quantum dots (QDs) support many modes of spin qubit operation. However, it is generally challenging to probe the energy level spectrum over a large parameter space. We demonstrate a spectroscopic technique capable of mapping the energy level structure of a double quantum dot as a function of level detuning, interdot tunnel coupling, and magnetic field. In the one-electron regime, we directly observe the transition from the atom-like energy levels of isolated QDs to molecular-like bonding and anti-bonding states with increasing interdot tunnel coupling. We also resolve the Zeeman splitting of ground and excited valley states in a magnetic field. In the two-electron regime, we gain access to the detuning dependent singlet-triplet splitting. Our work may be extended to a broader class of systems, such as strong spin-orbit materials or proximitized QDs, allowing the direct extraction of various energy gaps.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "67842595817184d8eae7d078f4cb7a4ea45a4578005b1db38eb29c29784657b9",
+      "abstract_zh": "硅量子点（QDs）中的轨道、自旋和谷自由度支持多种自旋量子比特操作模式。然而，在大参数空间内探测能级谱通常具有挑战性。我们展示了一种光谱技术，能够绘制双量子点的能级结构随能级失谐、点间隧穿耦合和磁场的变化。在单电子区域，我们直接观察到随着点间隧穿耦合增加，从孤立量子点的类原子能级到类分子成键和反键态的转变。我们还分辨了磁场中基态和激发谷态的塞曼分裂。在双电子区域，我们获得了依赖于失谐的单重态-三重态分裂。我们的工作可扩展到更广泛的系统类别，例如强自旋轨道材料或近邻化量子点，从而能够直接提取各种能隙。"
     },
     {
       "journal": "ncomms",
@@ -1819,7 +1902,9 @@
       ],
       "abstract": "Accurate excited-state energies are essential for interpreting fluorescence and photochemical processes, yet variational quantum eigensolvers (VQEs) on noisy intermediate-scale quantum (NISQ) hardware have largely been confined to ground states. Subspace-search VQE (SSVQE) offers a NISQ-friendly route to excited states without ancilla-based overlap measurements, however it has lacked an experimental demonstration since it requires the coherent preparation and manipulation of multiple orthogonal basis states under a shared variational unitary. Here we realize SSVQE on a photonic platform by encoding orthogonal qudit states in the orbital angular momentum of single photons and optimizing a shared variational circuit. We estimate excited-state energies for a four-dimensional HeH + molecule and an eight-dimensional Heisenberg chain, thereby demonstrating scalable excited state eigensolving in a high-dimensional Hilbert space. Our results establish photonic qudits as a resource-efficient pathway to excited-state quantum simulation.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "d3322fc963029854ecea7b24ad5c2f3f248310f866c3b755d5bc8754dc60e033",
+      "abstract_zh": "精确的激发态能量对于解释荧光和光化学过程至关重要，然而在含噪中等规模量子（NISQ）硬件上的变分量子本征求解器（VQE）在很大程度上仍局限于基态。子空间搜索VQE（SSVQE）为激发态提供了一条对NISQ友好的途径，无需基于辅助比特的重叠测量，但自其提出以来一直缺乏实验演示，因为它需要在共享变分幺正变换下相干制备和操控多个正交基态。在此，我们通过将正交qudit态编码于单光子的轨道角动量并优化共享变分电路，在光子平台上实现了SSVQE。我们估计了四维HeH⁺分子和八维海森堡链的激发态能量，从而展示了在高维希尔伯特空间中可扩展的激发态本征求解。我们的结果确立了光子qudit作为激发态量子模拟的资源高效途径。"
     },
     {
       "journal": "npjqi",
@@ -1866,7 +1951,9 @@
       ],
       "abstract": "Label-free phase imaging of biological membranes faces a fundamental trade-off: achieving shot-noise-limited sensitivity demands high illumination power, but the resulting intense background saturates photodetectors, forcing attenuation that discards signal photons. Conventional weak-value amplification and classical dark-field imaging cannot resolve this limitation, as background and signal photons are filtered proportionally without intrinsic separation. Here we propose and theoretically prove that dark-field post-selection in a quantum weak measurement can circumvent this barrier. By projecting the probe onto a near-orthogonal polarization state, the strong static background is physically blocked while the weak, rapidly varying membrane potential signal is amplified into a detectable photon-number modulation. We rigorously derive the shot-noise-limited SNR for the post-selected scheme as $\\mathrm{SNR}_{q} = 2\\phi _{0}\\sqrt{N_{\\mathrm{total}}}$ SNR q = 2 ϕ 0 N total , independent of the post-selection angle, whereas the classical limit is clamped at $\\phi _{0}\\sqrt{N_{\\mathrm{sat}}}$ ϕ 0 N sat due to detector saturation. Through Qiskit quantum circuit simulation and Monte Carlo photon statistics, we demonstrate that the quantum advantage persists under realistic imperfections, with required extinction ratios and readout noise levels comfortably met by standard laboratory equipment. These results establish dark-field quantum weak measurement as a practical modality for label-free functional imaging that fundamentally overcomes the detector saturation bottleneck.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "0d9ba7aad0c628adac687248026bc8bba01e618e63830b51735381917779386d",
+      "abstract_zh": "生物膜的无标记相位成像面临一个根本性的权衡：要达到散粒噪声极限的灵敏度需要高照明功率，但由此产生的强背景会使光电探测器饱和，迫使进行衰减从而丢弃信号光子。传统的弱值放大和经典暗场成像无法解决这一局限，因为背景光子和信号光子被按比例滤除，而没有内在的分离。在此，我们提出并从理论上证明，量子弱测量中的暗场后选择可以绕过这一障碍。通过将探针投影到近正交偏振态上，强静态背景被物理阻挡，而微弱且快速变化的膜电位信号则被放大为可探测的光子数调制。我们严格推导了后选择方案的散粒噪声极限信噪比，即 $\\mathrm{SNR}_{q} = 2\\phi _{0}\\sqrt{N_{\\mathrm{total}}}$ SNR q = 2 ϕ 0 N total ，其与后选择角无关，而经典极限由于探测器饱和而被钳制在 $\\phi _{0}\\sqrt{N_{\\mathrm{sat}}}$ ϕ 0 N sat 。通过 Qiskit 量子电路模拟和蒙特卡罗光子统计，我们证明该量子优势在现实缺陷下依然存在，所需的消光比和读出噪声水平均可由标准实验室设备轻松满足。这些结果确立了暗场量子弱测量作为一种实用的无标记功能成像模态，从根本上克服了探测器饱和瓶颈。"
     },
     {
       "journal": "npjqi",
@@ -1941,7 +2028,9 @@
       ],
       "abstract": "The potential of quantum computers to outperform classical ones in practically useful tasks remains challenging in the near term due to scaling limitations and high error rates of current quantum hardware. While quantum error correction (QEC) offers a clear path towards fault tolerance, overcoming the scalability issues will take time. Early applications will likely rely on QEC combined with quantum error mitigation (QEM). We introduce a QEM scheme against both compilation errors and logical-gate noise that is circuit-, QEC code-, and compiler-agnostic. The scheme builds on quasi-probability methods and uses information about the circuit’s gates’ compilations to attain an unbiased estimation of noiseless expectation values incurring a constant sample-complexity overhead. Moreover, it features maximal circuit size and code distance both independent of the target precision, in contrast to strategies based on QEC alone. We formulate the mitigation procedure as a linear program, demonstrate its efficacy through numerical simulations, and illustrate it for estimating the Jones polynomials of knots. Our method significantly reduces quantum resource requirements for high-precision estimations, offering a practical route towards fault-tolerant quantum computation with precision-independent overheads for fixed circuit size and code distance.",
       "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "abstract_hash": "75c0579b6e69f25a8f56736d2258fb9281b4137cfb241b4dfab20ca0c0a43d8f",
+      "abstract_zh": "量子计算机在实际有用任务中超越经典计算机的潜力在近期仍面临挑战，原因在于当前量子硬件的扩展限制和高错误率。尽管量子纠错（QEC）为实现容错提供了清晰路径，但克服可扩展性问题仍需时日。早期应用很可能依赖于QEC与量子错误缓解（QEM）的结合。我们提出了一种同时针对编译错误和逻辑门噪声的QEM方案，该方案与电路、QEC码和编译器无关。该方案基于准概率方法，并利用电路门的编译信息来实现对无噪声期望值的无偏估计，且仅带来常数级的样本复杂度开销。此外，与仅基于QEC的策略相比，该方案的最大电路规模和码距均与目标精度无关。我们将缓解过程表述为线性规划，通过数值模拟证明了其有效性，并展示了其在估计纽结的琼斯多项式方面的应用。我们的方法显著降低了高精度估计的量子资源需求，为容错量子计算提供了一条实用路径，在固定电路规模和码距下具有与精度无关的开销。"
     },
     {
       "journal": "prapplied",
@@ -2824,6 +2913,33 @@
       "date_kind": "publication",
       "evidence": "https://api.crossref.org/works/10.1103/bks6-kjhc",
       "tags": [
+        "量子模拟与多体"
+      ]
+    },
+    {
+      "journal": "nphys",
+      "doi": "10.1038/s41567-026-03494-y",
+      "title": "Kinetically induced bound states in a frustrated Rydberg tweezer array",
+      "authors": [
+        "Mu Qiao",
+        "Romain Martin",
+        "Lukas Homeier",
+        "Ivan Morera",
+        "Bastien Gély",
+        "Lukas Klein",
+        "Yuki Torii Chew",
+        "Daniel Barredo",
+        "Thierry Lahaye",
+        "Eugene Demler",
+        "Antoine Browaeys"
+      ],
+      "url": "https://www.nature.com/articles/s41567-026-03494-y",
+      "status": "published",
+      "date": "2026-12-29",
+      "date_kind": "publisher_feed",
+      "evidence": "https://www.nature.com/nphys.rss",
+      "tags": [
+        "量子硬件",
         "量子模拟与多体"
       ]
     },
@@ -9646,7 +9762,7 @@
     {
       "journal": "pra",
       "doi": "10.1103/p1vh-2lnv",
-      "title": "Simulating generic single-qubit open-dynamics via polarization-frequency coupling in a photonic interferometer",
+      "title": "Simulating generic single-qubit open-system dynamics via polarization-frequency coupling in a photonic interferometer",
       "authors": [
         "Kalle Raikisto, Alberto Ferrara, Tom Kuusela, Rosario Lo Franco, and Jyrki Piilo"
       ],
@@ -16844,23 +16960,6 @@
       ]
     },
     {
-      "journal": "prapplied",
-      "doi": "10.1103/9yqx-y9q5",
-      "title": "Three-wave-mixing vacuum squeezing in a SNAIL-based traveling-wave parametric amplifier with alternating flux polarity",
-      "authors": [
-        "Isita Chatterjee, Pegah Darvehi, Antonio Orsi, Anna Levochkina, Pasquale Mastrovito, Gwenael Le Gal, Arpit Ranadive, Giulio Cappelli, Alberto Porzio, Francesco Tafuri, Davide Massarotti, and Martina Esposito"
-      ],
-      "url": "https://journals.aps.org/prapplied/accepted/e1076A6bFc015505268520f7db70fc6957152b97c",
-      "status": "accepted",
-      "date": "2026-12-09",
-      "date_kind": "accepted_feed",
-      "evidence": "https://feeds.aps.org/rss/accepted/prapplied.xml",
-      "tags": [
-        "量子测量",
-        "量子信息与基础"
-      ]
-    },
-    {
       "journal": "prb",
       "doi": "10.1103/mw4g-w16t",
       "title": "Single-site diagonal quantities capture off-diagonal quasi-long-range order",
@@ -16955,23 +17054,6 @@
       "evidence": "https://feeds.aps.org/rss/accepted/pra.xml",
       "tags": [
         "量子测量"
-      ]
-    },
-    {
-      "journal": "prapplied",
-      "doi": "10.1103/rdjr-c5dp",
-      "title": "Linear-optical Bell-state measurement for rotation-symmetric cat codes",
-      "authors": [
-        "Issa Oe, Suguru Endo, and Rui Asaoka"
-      ],
-      "url": "https://journals.aps.org/prapplied/accepted/30077Ab1H9810706750b53335db796c7f7820de04",
-      "status": "accepted",
-      "date": "2026-12-09",
-      "date_kind": "accepted_feed",
-      "evidence": "https://feeds.aps.org/rss/accepted/prapplied.xml",
-      "tags": [
-        "量子通信",
-        "量子信息与基础"
       ]
     },
     {
@@ -17637,22 +17719,6 @@
       "evidence": "https://feeds.aps.org/rss/accepted/prb.xml",
       "tags": [
         "量子信息与基础"
-      ]
-    },
-    {
-      "journal": "prapplied",
-      "doi": "10.1103/zzmx-vbbk",
-      "title": "Real-time heralded non-Gaussian teleportation resource-state generator",
-      "authors": [
-        "Joseph C. Chapman, Yanbao Zhang, Joseph M. Lukens, Alberto M. Marino, Eugene Dumitrescu, Yan Wang, and Nicholas A. Peters"
-      ],
-      "url": "https://journals.aps.org/prapplied/accepted/37077Y70Z821379e25cc55b262cbab9ccc5527d85",
-      "status": "accepted",
-      "date": "2026-12-08",
-      "date_kind": "accepted_feed",
-      "evidence": "https://feeds.aps.org/rss/accepted/prapplied.xml",
-      "tags": [
-        "量子通信"
       ]
     },
     {
@@ -44341,154 +44407,6 @@
       "tags": [
         "量子算法"
       ]
-    },
-    {
-      "journal": "aplq",
-      "doi": "10.1063/5.0349720",
-      "title": "Strong coupling between magnons and Anderson-localized microwave photons",
-      "authors": [
-        "Pei-Cheng Sun",
-        "Qi Hong",
-        "Zong-Heng Meng",
-        "Xin Zhang",
-        "Yifei Zhang",
-        "Zhiwei Guo",
-        "Yi-Pu Wang"
-      ],
-      "url": "https://doi.org/10.1063/5.0349720",
-      "status": "published",
-      "date": "2026-09-02",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1063/5.0349720",
-      "tags": [
-        "量子研究"
-      ],
-      "abstract": "Anderson localization turns disorder into mirror-free wave confinement. When such localized modes couple strongly to a tunable collective excitation, the disorder landscape can become a resource for light–matter control. Here, we demonstrate strong coupling between the Kittel magnon of a yttrium iron garnet sphere and Anderson-localized microwave photons in a one-dimensional split-ring-resonator lattice. The experiment progresses from an ordered lattice, where a movable magnon maps extended standing-wave amplitudes, to a single-defect lattice with enhanced local coupling, and finally to a disordered lattice hosting multiple localized modes. In the disordered device, a localized microwave mode exhibits a resolved 94 MHz avoided crossing, corresponding to g/2π = 47 MHz. Translating the YIG sphere reconstructs the spatial coupling landscape and shows that the coupling follows the local photonic wave function amplitude. These results establish magnon spectroscopy as a site-resolved probe of disordered microwave eigenstates and point toward programmable disorder for reconfigurable magnon–photon interfaces.",
-      "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "journal": "qmi",
-      "doi": "10.1007/s42484-026-00439-9",
-      "title": "Resource-efficient variational quantum classifier",
-      "authors": [
-        "Petr Ptáček",
-        "Paulina Lewandowska",
-        "Ryszard Kukulski"
-      ],
-      "url": "https://doi.org/10.1007/s42484-026-00439-9",
-      "status": "published",
-      "date": "2026-09-02",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1007/s42484-026-00439-9",
-      "tags": [
-        "量子物理"
-      ]
-    },
-    {
-      "journal": "prx",
-      "doi": "10.1103/jrn5-gv19",
-      "title": "Removing Nodal and Support-Mismatch Pathologies in Variational Monte Carlo via Blurred Sampling",
-      "authors": [
-        "Zhou-Quan Wan, Roeland Wiersema, and Shiwei Zhang"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/jrn5-gv19",
-      "status": "published",
-      "date": "2026-09-02",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/prx.xml",
-      "tags": [
-        "量子模拟与多体"
-      ]
-    },
-    {
-      "journal": "rmp",
-      "doi": "10.1103/4nng-bb9z",
-      "title": "Polarons in atomic gases and two-dimensional semiconductors",
-      "authors": [
-        "Pietro Massignan, Richard Schmidt, Grigori E. Astrakharchik, Ataç İmamoglu, Martin Zwierlein, Jan J. Arlt, and Georg M. Bruun"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/4nng-bb9z",
-      "status": "published",
-      "date": "2026-09-02",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/rmp.xml",
-      "tags": [
-        "量子模拟与多体"
-      ]
-    },
-    {
-      "journal": "epjqt",
-      "doi": "10.1140/epjqt/s40507-026-00562-3",
-      "title": "Extending the computational reach of quantum annealing using reverse annealing",
-      "authors": [
-        "Lucas Joshua Menger",
-        "Thomas Lippert",
-        "Manpreet Singh Jattana"
-      ],
-      "url": "https://doi.org/10.1140/epjqt/s40507-026-00562-3",
-      "status": "published",
-      "date": "2026-09-02",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1140/epjqt/s40507-026-00562-3",
-      "tags": [
-        "量子物理"
-      ],
-      "abstract": "Quantum annealing is a promising heuristic for combinatorial optimization, but on current hardware its solution quality degrades for larger and more complex problems due to noise and small energy gaps. Reverse annealing has been established as a refinement strategy, yet it remains unclear how problem characteristics, particularly the implemented quadratic unconstrained binary optimization (QUBO) matrix structure, influence refinement success and the optimal parameter regime. We find that combining forward and reverse annealing improves solution quality, with the magnitude of the improvement depending strongly on the problem class and corresponding QUBO size, while efficiency gains are tied to both annealing and problem-instance parameters. The benefits of reverse annealing increase with problem complexity and are strongest in regimes where forward annealing is increasingly limited. In these settings, reverse annealing yields larger efficiency gains than simply extending forward annealing times. We establish these results through a systematic experimental study on a D-Wave Advantage system, benchmarking reverse annealing across Max-Cut, Number Partitioning, and sparse clustering problems while varying reverse distance, pause duration, and annealing time. We identify optimal reverse annealing parameter regimes that depend on QUBO characteristics and are consistent with expected freeze-out behavior and with the energy-level-crossing structure observed for small representative instances. These findings demonstrate that reverse annealing is most valuable for large, high-complexity optimization problems and is likely to gain importance as quantum annealing hardware scales toward more realistic applications.",
-      "abstract_source": "Crossref",
-      "license": "https://creativecommons.org/licenses/by/4.0"
-    },
-    {
-      "journal": "prxquantum",
-      "doi": "10.1103/6j15-7mty",
-      "title": "Efficient Entanglement Purification Circuit Design for Dual-Species Atom Arrays",
-      "authors": [
-        "Bikun Li, Daniel Dilley, Alvin Gonzales, Thomas A. Hahn, Ryan White, Rotem Arnon, Hannes Bernien, Zain Saleem, and Liang Jiang"
-      ],
-      "url": "https://link.aps.org/doi/10.1103/6j15-7mty",
-      "status": "published",
-      "date": "2026-09-02",
-      "date_kind": "publisher_feed",
-      "evidence": "https://feeds.aps.org/rss/recent/prxquantum.xml",
-      "tags": [
-        "量子通信",
-        "量子信息与基础"
-      ]
-    },
-    {
-      "journal": "epjqt",
-      "doi": "10.1140/epjqt/s40507-026-00561-4",
-      "title": "Combination and access of quantum communication and 5G network",
-      "authors": [
-        "Xiuwei Chen",
-        "Dong Pan",
-        "Jianxing Guo"
-      ],
-      "url": "https://doi.org/10.1140/epjqt/s40507-026-00561-4",
-      "status": "published",
-      "date": "2026-09-02",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1140/epjqt/s40507-026-00561-4",
-      "tags": [
-        "量子通信"
-      ]
-    },
-    {
-      "journal": "qmi",
-      "doi": "10.1007/s42484-026-00435-z",
-      "title": "AI-driven drug discovery and personalized medicine: integrating quantum computing and next-generation technologies",
-      "authors": [
-        "Muhammad Mazhar Fareed",
-        "Sergey Shityakov"
-      ],
-      "url": "https://doi.org/10.1007/s42484-026-00435-z",
-      "status": "published",
-      "date": "2026-09-02",
-      "date_kind": "publication",
-      "evidence": "https://api.crossref.org/works/10.1007/s42484-026-00435-z",
-      "tags": [
-        "量子算法"
-      ]
     }
   ],
   "sources": [
@@ -44664,19 +44582,19 @@
       "source": "prl",
       "kind": "accepted",
       "ok": true,
-      "count": 29
+      "count": 30
     },
     {
       "source": "prx",
       "kind": "rss",
       "ok": true,
-      "count": 30
+      "count": 31
     },
     {
       "source": "prx",
       "kind": "accepted",
       "ok": true,
-      "count": 14
+      "count": 13
     },
     {
       "source": "prxquantum",
@@ -44694,7 +44612,7 @@
       "source": "pra",
       "kind": "rss",
       "ok": true,
-      "count": 63
+      "count": 62
     },
     {
       "source": "pra",
@@ -44712,7 +44630,7 @@
       "source": "nphys",
       "kind": "rss",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "source": "nphys",
@@ -44760,7 +44678,7 @@
       "source": "prresearch",
       "kind": "rss",
       "ok": true,
-      "count": 33
+      "count": 32
     },
     {
       "source": "prresearch",
@@ -44772,13 +44690,13 @@
       "source": "prapplied",
       "kind": "rss",
       "ok": true,
-      "count": 43
+      "count": 44
     },
     {
       "source": "prapplied",
       "kind": "accepted",
       "ok": true,
-      "count": 30
+      "count": 29
     },
     {
       "source": "prb",
